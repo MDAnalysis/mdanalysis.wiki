@@ -2,6 +2,7 @@
 GitHub does not provide a search for wikis (!) but you can install the [GitHub Wiki Search plugin](https://github.com/linyows/github-wiki-search) into your browser, which patches a search box into any GitHub wiki that you visit.
 
 First read
+* [Code of conduct](http://www.mdanalysis.org/pages/conduct/)
 * [Style Guide](https://github.com/MDAnalysis/mdanalysis/wiki/Style-Guide)
 
 Then look at (in no particular order)
