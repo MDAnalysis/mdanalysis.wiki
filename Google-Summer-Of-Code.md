@@ -4,8 +4,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2017](https://developers.google.
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
-<!-- uncomment once we are accepted again -->
-<!-- Start by reading the [MDAnalysis GSoC blog post](http://www.mdanalysis.org/2016/03/08/gsoc2016/). -->
+Start by reading the [MDAnalysis GSoC blog post](http://www.mdanalysis.org/2017/03/02/gsoc2017/) and then come back here.
 
 The application window opens on **March 20, 2017 at 12:00 (PDT)**.
 
