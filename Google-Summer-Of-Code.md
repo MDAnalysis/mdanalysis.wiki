@@ -6,7 +6,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2017](https://developers.google.
 
 Start by reading the [MDAnalysis GSoC blog post](http://www.mdanalysis.org/2017/03/02/gsoc2017/) and then come back here.
 
-The application window opens on **March 20, 2017 at 12:00 (PDT)**.
+The application window opens on **March 20, 2017 at 12:00 (PDT)** and closes on **April 3, 2017**.
 
 # Eligibility
 Eligibility requirements are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
