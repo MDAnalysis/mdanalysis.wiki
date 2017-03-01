@@ -35,6 +35,8 @@ So if you want to introduce yourself, discuss ideas or your application feel fre
 The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](http://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC student) agrees to follow the [Code of Conduct](http://www.mdanalysis.org/pages/conduct/).*
+
 ## Available mentors
 
 The following devs have expressed interest in mentoring for GSoC:
@@ -54,6 +56,8 @@ We also value general software design or development experience above specific l
 At the same time if you have experience with our tools (such as Python or Cython) or other molecular tools make sure to let us know about that as well.
 
 # Our Expectations from Students
+
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC student for MDAnalysis you agree to obey and uphold our [Code of Conduct](http://www.mdanalysis.org/pages/conduct/).
 
 **Communication**
 
