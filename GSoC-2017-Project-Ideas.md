@@ -48,7 +48,10 @@ In this project you would integrate the cell grid algorithm into MDAnalysis.
 **Mentors**: Richard, Jonathan
 **Intensity**: Moderate
 
-One of the strengths of MDAnalysis is its ability to support a wide range of different MD-formats. But we are still missing some like the new [TNG file format](http://onlinelibrary.wiley.com/doi/10.1002/jcc.23495/abstract) from Gromacs , [H5MD](https://github.com/pdebuyl/pyh5md) or the [HALMD](http://halmd.org/) format. Alternatively, you can also add a format that you want to use personally in MDAnalysis.
+One of the strengths of MDAnalysis is its ability to support a wide range of different MD-formats. The formats read/written by MDAnalysis typically offer a combination of XYZ coordinate data with other format-dependent attributes (forces, for instance). The But we are still missing some like the new [TNG file format](http://onlinelibrary.wiley.com/doi/10.1002/jcc.23495/abstract) from Gromacs , [H5MD](https://github.com/pdebuyl/pyh5md) or the [HALMD](http://halmd.org/) format. Alternatively, you can also add a format that you want to use personally in MDAnalysis. To tackle this you should definitely get acquainted with
+
+1. MD (Molecular Dynamics) simulations, and especially the type of structural data one gets from such simulations, and
+2. the MDAnalysis code base, with emphasis on the I/O part. For this (and as our requirement prior to application) you should solve one of the open MDAnalysis issues. Solving issue [#517](https://github.com/MDAnalysis/mdanalysis/issues/517) should help you get a feel for a part of the I/O code and at the same time get practice going through our git/github workflow.
 
 This project will familiarize you with working with and connecting different APIs,
 as well as giving insight into how modern portable data storage file formats work.
@@ -65,6 +68,8 @@ and so the project will also teach good practice in software testing.
 
 Software testing is extremely important to the MDAnalysis project, so that users of the package can be confident in the results of their analysis.
 With the current test package [nose, ceasing to be developed](http://nose.readthedocs.io/en/latest/#note-to-users) we have decided to move to using [py.test.](http://doc.pytest.org/en/latest/)
+
+We started a [wiki page](https://github.com/MDAnalysis/mdanalysis/wiki/Porting-tests-to-Pytest) where plans to outline the transition to pytest are tracked. There is also a thread on the [mailing-list](https://groups.google.com/forum/#!topic/mdnalysis-devel/uzTwpc8FiNs) about the topic.
 
 In this project, you will help migrate our existing test package to use py.test.
 You will learn about functional and unit testing in application to a modern scientific analysis framework.
