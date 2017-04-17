@@ -144,12 +144,15 @@ For the detailed NumPy syntax please look at the example files
 * When writing reST markup such as 
   ```reST
   some more docs bla bla
-  blah blah .... THE NEXT TWO BLANK LINES ARE IMPORTANT.
+
+  Notes
+  -----
+  THE NEXT TWO BLANK LINES ARE IMPORTANT.
 
 
   .. versionaddedd:: 0.16.0
   ```
-  then make sure that there are **at least two blank lines above** the reST; otherwise the sphinx/napoleon parser does not render correctly.
+  then make sure that there are **at least two blank lines above** the reST after a numpy heading; otherwise the sphinx/napoleon parser does not render correctly.
 * Do not use "Example" or "Examples" as a normal section heading (e.g. in module level docs): *only* use it as a [NumPy doc Section](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#id5). It will never be rendered as a normal section and will mess up sectioning.
 
 
