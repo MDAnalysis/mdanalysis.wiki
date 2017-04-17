@@ -136,7 +136,7 @@ For the detailed NumPy syntax please look at the example files
 * http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
 
 ### Notes on writing doc strings
-* If you include any maths, make the string a **raw string** by prefixing with 
+* If you include any maths, make the string a [**raw string**](https://docs.python.org/3/reference/lexical_analysis.html#string-and-bytes-literals) by prefixing with `r`, e.g.,
   ```python
   r"""some :math:`\nu^2 / \rho` with backslashes"""
   ```
