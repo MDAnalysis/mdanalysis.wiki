@@ -130,6 +130,30 @@ def func(arg1, arg2):
     """
     return True
 ```
+
+For the detailed NumPy syntax please look at the example files
+* https://github.com/numpy/numpy/blob/master/doc/example.py
+* http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
+
+### Notes on writing doc strings
+* If you include any maths, make the string a **raw string** by prefixing with 
+  ```python
+  r"""some :math:`\nu^2 / \rho` with backslashes"""
+  ```
+  Otherwise the `\n` and `\r` will be rendered as ASCII escape sequences.
+* When writing reST markup such as 
+  ```reST
+  some more docs bla bla
+  blah blah .... THE NEXT TWO BLANK LINES ARE IMPORTANT.
+
+
+  .. versionaddedd:: 0.16.0
+  ```
+  then make sure that there are **at least two blank lines above** the reST; otherwise the sphinx/napoleon parser does not render correctly.
+* Do not use "Example" or "Examples" as a normal section heading (e.g. in module level docs): *only* use it as a [NumPy doc Section](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#id5). It will never be rendered as a normal section and will mess up sectioning.
+
+
+
 ### Writing docs for abstract Base Classes
 
 MDAnalysis contains a number of abstract base classes like `analysis.base.AnalysisBase`. The API of a
