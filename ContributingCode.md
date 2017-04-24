@@ -42,7 +42,7 @@ If you prefer to not be listed then we will certainly honor your preference.
 
 Note that by pulling your changes, the source code itself is still associated with your name: Anyone looking at the source will be able to see that this was _your_ contribution to this open source project.
 
-Please feel free to ask questions either on the mailing list or through the comments at the bottom of the page.
+Please feel free to ask questions on the [developer mailing list](http://developers.mdanalysis.org).
 
 ## Test cases ##
 Whenever you contribute a new feature or fix/enhance existing code then you should create an appropriate [test case](UnitTests) (also known as UnitTests) that exercises your code. This is very important because
