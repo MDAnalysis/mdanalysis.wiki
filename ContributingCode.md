@@ -21,6 +21,7 @@ If you are not listed as a _committer_ under [Project People](https://github.com
 
   1. File a **pull request** on the [Pull requests tracker](https://github.com/MDAnalysis/mdanalysis/pulls).
 
+       * pull requests should be made against the *develop* branch
        * describe the nature of the code you're contributing
        * link to the branch on your clone
        * add any other important information
