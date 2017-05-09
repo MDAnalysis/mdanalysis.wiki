@@ -29,7 +29,7 @@ The [MDAnalysis Tutorial](http://www.mdanalysis.org/MDAnalysisTutorial/) serves 
 
 See the **[Online Documentation](https://pythonhosted.org/MDAnalysis/index.html)** for more information on how to use MDAnalysis and the [TableOfContents](TableOfContents) for a general overview of the available documentation on the Wiki. The [paper on MDAnalysis](#Citation) contains a high-level description of the structure and philosophy of the library together with examples of its use.
 
-MDAnalysis also comes with [example scripts](https://github.com/MDAnalysis/mdanalysis/tree/master/package/examples) and fairly general [analysis modules](https://github.com/MDAnalysis/mdanalysis/tree/master/package/MDAnalysis/analysis), available as [MDAnalysis.analysis](https://pythonhosted.org/MDAnalysis/documentation_pages/analysis_modules.html) — you can use this code as a starting point for your own analysis scripts.
+MDAnalysis also comes with [example scripts](https://github.com/MDAnalysis/mdanalysis/tree/master/package/examples) and fairly general [analysis modules](https://github.com/MDAnalysis/mdanalysis/tree/master/package/MDAnalysis/analysis), available as [MDAnalysis.analysis](http://docs.mdanalysis.org/documentation_pages/analysis_modules.html) — you can use this code as a starting point for your own analysis scripts.
 
 Finally, you can also ask for advice or help on the [mdnalysis-discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list. If you find **bugs** or want to **request enhancements** please [file a report](ReportingProblems) in the [Issue Tracker](https://github.com/MDAnalysis/mdanalysis/issues).
 
