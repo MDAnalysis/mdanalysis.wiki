@@ -31,4 +31,5 @@ Then look at (in no particular order)
 * [Using TopologyAttributes](https://github.com/MDAnalysis/mdanalysis/wiki/Working-with-TopologyAttributes)
 
 ## Website and repository management ##
+* [OAuth tokens for doc deployment](OAuth-tokens-for-doc-deployment)
 * [Moving the Project to GitHub](https://github.com/MDAnalysis/mdanalysis/wiki/MoveToGitHub)  
