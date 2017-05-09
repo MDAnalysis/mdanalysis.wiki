@@ -1,5 +1,6 @@
 # Useful Links for Developing MDAnalysis #
-GitHub does not provide a search for wikis (!) but you can install the [GitHub Wiki Search plugin](https://github.com/linyows/github-wiki-search) into your browser, which patches a search box into any GitHub wiki that you visit.
+
+*Searching*: GitHub does not provide a search for wikis itself (!) but you can install the [GitHub Wiki Search plugin](https://github.com/linyows/github-wiki-search) into your browser, which patches a search box into any GitHub wiki that you visit. Or use the *Search This Repository* functionality at the top of the page and look under the *Wiki* tab.
 
 First read
 * [Code of conduct](http://www.mdanalysis.org/pages/conduct/)
