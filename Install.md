@@ -18,8 +18,8 @@ pip install MDAnalysisTests
 If you have questions with the installation, please ask on the [mdnalysis-discussion mailing list](http://groups.google.com/group/mdnalysis-discussion).
 
 # Other ways to install #
-* [Installing from binary packages](Installing from binary packages)
-* [Installing from source](Installing from source)
+* [Installing from binary packages](Installing-from-binary-packages)
+* [Installing from source](Installing-from-source)
 
 # Developers #
 Read the [[Guide for Developers]], which includes special installation instructions.
