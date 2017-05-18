@@ -11,7 +11,7 @@ To install the latest stable release, use [pip](http://www.pip-installer.org/en/
 ```
 pip install MDAnalysis
 ```
-To run the test cases and examples, also install the [unit tests](UnitTests) (about 70 MiB in size):
+To run the test cases and examples, also install the [unit tests](UnitTests) (about 40 MiB in size):
 ```
 pip install MDAnalysisTests
 ```
