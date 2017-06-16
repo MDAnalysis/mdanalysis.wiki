@@ -2,22 +2,7 @@
 
 **MDAnalysis** allows one to read molecular dynamics trajectories and access the atomic coordinates through [numpy](http://numpy.scipy.org/) arrays. This provides a flexible and relatively fast framework for complex analysis tasks. In addition, [CHARMM-style](http://www.charmm.org/html/documentation/c34b1/select.html) atom [selection commands](https://pythonhosted.org/MDAnalysis/documentation_pages/selections.html#selection-commands) are implemented. Trajectories can also be manipulated (for instance, fit to a reference structure) and written out.
 
-A typical usage pattern is to iterate through a trajectory and analyze coordinates for every frame. In the following [example](Examples) the end-to-end distance of a protein and the radius of gyration of the backbone atoms are calculated:
-
-```python
-import MDAnalysis
-from MDAnalysis.tests.datafiles import PSF,DCD   # test trajectory
-import numpy.linalg
-u = MDAnalysis.Universe(PSF,DCD)                 # always start with a Universe
-nterm = u.s4AKE.N[0]   # can access structure via segid (s4AKE) and atom name
-cterm = u.s4AKE.C[-1]  # ... takes the last atom named 'C'
-bb = u.select_atoms('protein and backbone')  # a selection (a AtomGroup)
-for ts in u.trajectory:     # iterate through all frames
-  r = cterm.pos - nterm.pos # end-to-end vector from atom positions
-  d = numpy.linalg.norm(r)  # end-to-end distance
-  rgyr = bb.radius_of_gyration()  # method of a AtomGroup; updates with each frame
-  print "frame = {}: d = {} Angstroem, Rgyr = {} Angstroem".format(ts.frame, d, rgyr)
-```
+A typical usage pattern is to iterate through a trajectory and analyze coordinates for every frame. 
 
 ## Availability and Installing ##
 
