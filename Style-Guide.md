@@ -84,12 +84,17 @@ We are striving to keep module dependencies small and lightweight (i.e., easily 
 
 Any module from the standard library can be used, as well as the following nonstandard libraries:
 
+   * `six`
    * `numpy`
    * `biopython`
    * `gridDataFormats`
    * `networkx`
+   * `mmtf-python`
+   * `joblib`
+   * `scipy`
+   * `matplotlib`
 
-because these packages are always installed. (Note that `scipy` is optional and not guaranteed to be installed, see below).
+because these packages are always installed.
 
 If you must depend on a new external package, first discuss its use on the [developer mailing list](http://developers.mdanalysis.org) or as part of the issue/PR. 
 
@@ -98,11 +103,11 @@ If you must depend on a new external package, first discuss its use on the [deve
 The core of MDAnalysis contains all packages that are not in `MDAnalysis.analysis` or `MDAnalysis.visualization`. Only packages in the [[List of core module dependencies|Style-Guide#list-of-core-module-dependencies]] can be imported.
 
 #### Modules in `MDAnalysis.analysis` and `MDAnalysis.visualization`
-Modules under `MDAnalysis.analysis` are considered independent. Each can have its own set of dependencies. We strive to keep them small as well but module authors are in principle free to import what they need. These dependencies beyond the core dependencies are **optional dependencies** (and should be listed in `setup.py` under *analysis*).
+Modules under `MDAnalysis.analysis` are considered independent. Each can have its own set of dependencies. We strive to keep them small as well but module authors are in principle free to import what they need. These dependencies beyond the core dependencies are **optional dependencies** (and should be listed in `setup.py` under *analysis*). (See also [#1159](/MDAnalysis/mdanalysis/issues/1159) for a discussion.)
 
-A user who does not have a specific optional package installed must still be able to import everything else in MDAnalysis. An analysis module may simply raise an `ImportError` if a package is missing but it is recommended that it should print and log an *error message* notifying the user that a specific additional package needs to be installed to use this module.
+A user who does not have a specific optional package installed must still be able to import everything else in MDAnalysis. An analysis module *may* simply raise an `ImportError` if a package is missing but it is recommended that it should print and log an *error message* notifying the user that a specific additional package needs to be installed to use this module.
 
-If a large portion of the code in the module does not depend on a specific optional module then you should guard the import at the top level with a `try/except`, print and log a *warning*, and only raise an `ImportError` in the specific function or method that would depend on the missing module. (Example: see `scipy.sparse` in `MDAnalysis.analysis.distances` in PR [[#708|https://github.com/MDAnalysis/mdanalysis/pull/708]])
+If a large portion of the code in the module does not depend on a specific optional module then you should guard the import at the top level with a `try/except`, print and log a *warning*, and only raise an `ImportError` in the specific function or method that would depend on the missing module.
 
 
 ## Writing Docstrings
