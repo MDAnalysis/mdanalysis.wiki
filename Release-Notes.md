@@ -1,5 +1,5 @@
 Release notes for each release of MDAnalysis are linked below:
-* [[0.16.2|ReleaseNotes0160]]
+* [[0.16.2|ReleaseNotes0162]]
 * [[0.16.0|ReleaseNotes0160]]
 * [[0.15.0|ReleaseNotes0150]]
 * [[0.14.0|ReleaseNotes0140]]
