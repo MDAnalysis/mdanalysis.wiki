@@ -15,7 +15,7 @@ Additional labels for pre-release and build metadata are available as extensions
 
 The [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) lists important changes for each release.
 
-_MAJOR_,  _MINOR_, _PATCH_  number are integers that increase monotonically. Pre-releases are labeled with the postfix -rc1, -rc2, etc.
+_MAJOR_,  _MINOR_, _PATCH_  number are integers that increase monotonically.
 
 The **release number** is set in [setup.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/setup.py) _and_ in `MDAnalysis.__version__` (MDAnalysis/version.py), e.g.
 ```
@@ -118,7 +118,8 @@ The **tag format** is the string **release-** followed by **major.minor.patch**.
 ## Upload to PyPi ##
 * upload the source distribution tar balls of MDAnalysis and MDAnalysisTests to the python package index (e.g. using 
 ```
-python setup.py sdist bdist bdist_egg upload
+twine upload -r pypi dist/MDAnalysis-0.16.2.tar.gz 
+
 ```
 (you need to have run `python setup.py register` at least once before).
 * [build the docs and upload to PyPi](#Update_docs_on_PyPI)
