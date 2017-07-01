@@ -16,3 +16,6 @@ Analysis classes in MDAnalysis.analysis are supposed to follow the "[Bauhaus](ht
    - take an optional `ax` keyword argument for a matplotlib [`Axes`](http://matplotlib.org/api/axes_api.html) instance and plot into the user provided `Axes` or if `ax=None` it should use [`pyplot.gca`](http://matplotlib.org/api/pyplot_api.html#matplotlib.pyplot.gca) to get the current used axes.
    - return the `Axes` that was plotted into.
 4. A method to save results is *optional* but if present, it *must* be named `save()`.
+   This method should only be used if you have to write custom data formats like xvg to
+   allow the data to be handled by other tools. It should not be used to write a simple numpy array.
+   For a numpy array the user should choose his own preferred method `np.save`/`np.savetxt`/...
