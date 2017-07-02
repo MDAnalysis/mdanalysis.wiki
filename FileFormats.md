@@ -5,7 +5,7 @@ Notes on file formats.
 
 (From PR [#1155](https://github.com/MDAnalysis/mdanalysis/pull/1155#issuecomment-276473084))
 
-Updated table from https://github.com/MDAnalysis/mdanalysis/issues/187#issuecomment-89474316, taking @peastman's https://github.com/mdtraj/mdtraj/pull/1163#issuecomment-237360771 into account that NAMD 2.9 (at least) stores time in DCD files in AKMA units (see [NAMD file formats](http://www.ks.uiuc.edu/Research/namd/2.9/ug/node11.html); in NAMD 2.5 this was [not well defined](http://www.ks.uiuc.edu/Research/namd/2.5/ug/node13.html#SECTION00061400000000000000))
+Updated table from [#187](https://github.com/MDAnalysis/mdanalysis/issues/187#issuecomment-89474316), taking @peastman's [mdtraj/mdtraj#1163](https://github.com/mdtraj/mdtraj/pull/1163#issuecomment-237360771) into account that NAMD 2.9 (at least) stores time in DCD files in AKMA units (see [NAMD file formats](http://www.ks.uiuc.edu/Research/namd/2.9/ug/node11.html); in NAMD 2.5 this was [not well defined](http://www.ks.uiuc.edu/Research/namd/2.5/ug/node13.html#SECTION00061400000000000000))
 
 [NAMD 2.9 DCD format](http://www.ks.uiuc.edu/Research/namd/2.9/ug/node11.html):
 > The timestep is stored in the DCD file in NAMD internal units and must be multiplied by TIMEFACTOR=48.88821 to convert to fs. Positions in DCD files are stored in Å.
