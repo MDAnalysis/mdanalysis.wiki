@@ -24,6 +24,7 @@ Then look at (in no particular order)
 * [Writing a new topology reader](Writing-a-Topology-Reader)
 * [Guide to new topology format](Guide-to-new-Topology-format)
 * [Topology data structures](TopologyDataStructures)
+* [File formats](FileFormats)
 * [Semantic Versioning](SemanticVersioning)
 * [Extensions and Python 3](List-of-extensions)
 
