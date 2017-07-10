@@ -12,25 +12,32 @@ Then look at (in no particular order)
 * [Working on the MDAnalysis core](CoreDevelopment)
 * [Distributed development with git](DistributedDevelopment)
 * [Workflow and conventions](DevelopmentWorkflow)
-* [Preparing a release](PreparingReleases)
 * [Testing](UnitTests)
 * [Source Code Management](Source)
 * [Writing documentation](WritingDocumentation)
 * [Trying the development branch](DevelopmentBranch)
 
 ## Developer docs:  ##
-* [Online docs (development branch)](http://www.mdanalysis.org/mdanalysis/)
-* [Trajectory API](http://pythonhosted.org/MDAnalysis/documentation_pages/coordinates/init.html?highlight=trajectory%20api#trajectory-api)
-* [Writing a new topology reader](Writing-a-Topology-Reader)
-* [Guide to new topology format](Guide-to-new-Topology-format)
-* [Topology data structures](TopologyDataStructures)
-* [File formats](FileFormats)
-* [Semantic Versioning](SemanticVersioning)
+The [online docs (development branch)](http://www.mdanalysis.org/mdanalysis/) for the development branch are updated with every merge into develop. Check these docs (and make sure that your own documentation changes look ok). 
+
+* Trajectory API
+   * [Trajectory API](http://pythonhosted.org/MDAnalysis/documentation_pages/coordinates/init.html?highlight=trajectory%20api#trajectory-api)
+   * [File formats](FileFormats)
+* Topology API
+   * [Writing a new topology reader](Writing-a-Topology-Reader)
+   * [Guide to new topology format](Guide-to-new-Topology-format)
+   * [Topology data structures](TopologyDataStructures)
+   * **New Topology Docs** (since 0.16.0, aka "#363")
+     * [changes in the new topology system](Issue363-Changes)
+     * [Using TopologyAttributes](Working-with-TopologyAttributes)
+* [MDAnalysis.analysis API](MDAnalysis.analysis-user-interface)
 * [Extensions and Python 3](List-of-extensions)
 
-## New Topology Docs: ##
-* [Upcoming changes](Issue363-Changes)
-* [Using TopologyAttributes](Working-with-TopologyAttributes)
+For maintainers/release managers
+* [Preparing a release](PreparingReleases)
+* [Semantic Versioning](SemanticVersioning)
+
+
 
 ## Website and repository management ##
 * [OAuth tokens for doc deployment](OAuth-tokens-for-doc-deployment)
