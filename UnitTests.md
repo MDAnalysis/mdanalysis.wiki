@@ -1,3 +1,7 @@
+**WARNING: This page is outdated and needs to be rewritten for `pytest`. (2017-08-01)** (see Issue [#1489](https://github.com/MDAnalysis/mdanalysis/issues/1489)
+
+-----
+
 The unit tests and the test data are bundled together in the package **MDAnalyisTests-_release_**. In order to run the tests, this package must be installed in addition to MDAnalysis.
 
 The tests also rely on the `nose` and `numpy` packages, and require both to run.
