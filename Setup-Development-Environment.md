@@ -42,29 +42,4 @@ This sets the number of files to 4096.
 
 
 # Testing
-
-* To run the unit-tests
-
-```
-cd testsuite/MDAnalysisTests
-./mda_nosetests
-```
-
-* Run specific tests
-
-```
-./mda_nosetests test_analysis.py
-./mda_nosetests test_analysis.py:TestContactMatrix
-```
-
-* test with coverage
-
-```
-./mda_nosetest --with-coverage --cover-erase --cover-package=MDAnalsysis
-```
-
-If you also want to get a HTML output of the coverage report
-
-```
-./mda_nosetest --with-coverage --cover-erase --cover-package=MDAnalsysis --cover-html --cover-html-dir=coverage
-```
+See [[UnitTests]]
