@@ -10,8 +10,7 @@ pip install --upgrade MDAnalysisTests
 
 or via **conda**
 ```
-conda config --add channels conda-forge
-conda install MDAnalysisTests
+conda install -c conda-forge MDAnalysisTests
 ```
 or download the tar file, unpack, and run `python setup.py install`.
 
@@ -32,7 +31,7 @@ It is recommended that you run the tests from the [git source repository](Source
 cd testsuite/MDAnalysisTests
 pytest  --disable-pytest-warnings
 ```
-Note: We use the `--disable-pytest-warnings`  only while running a lot of tests/files. There are a lot of useful warnings and you might need the flag only when you run a large number of tests.
+Note: We use the `--disable-pytest-warnings` when the whole testsuite is running since we have a lot of false positives when we warn users about missing topology attributes. When running single tests or only single modules consider running the tests with warnings enabled. This allows you to see if you trigger any uncatched deprecation warnings or other warnings in libraries we use.
 
 Running the tests serially can take some time, depending on the performance of your computer. (You can speed this up by running tests in parallel using pytest-xdist - explained in the plugin section)
 
@@ -55,21 +54,23 @@ This is very useful when you add a new test and want to check if it passes.
 
 ### Plugins
 
-* **pytest-xdist** - This can be used to run the tests in parallel.
+* **[pytest-xdist](https://github.com/pytest-dev/pytest-xdist)** - This can be used to run the tests in parallel.
     ```
     pip install pytest-xdist
     pytest --disable-pytest-warnings --numprocesses 4
     ```
     You can try increasing the number of processes to speed up the test run depending on you machine.
 
-* **pytest-cov** This can be used to generate the coverage report locally.
+* **[pytest-cov](https://github.com/pytest-dev/pytest-cov)** This can be used to generate the coverage report locally.
     ```
     pip install pytest-cov
-    pytest --cov=MDAnalysis --cov-report html
+    pytest --cov=MDAnalysis
     ```
     Note: You can use the `--numprocesses` flag with the above command too.
-
-    This will create a `htmlcov` folder (in the directory you run the command from) and there will be an `index.html` file in this folder, Open this file in your browser and you will be able to see the coverage.
+    This will print the coverage statistic for every module in MDAnalysis at the end of a run. To get detailed line by  
+    line statistics you can add the `--cov-report=html` flag. This will create a `htmlcov` folder (in the directory 
+    you run the command from) and there will be an `index.html` file in this folder, open this file in your browser 
+    and you will be able to see overall statistics and detailed line coverage for each file.
 
 
 ## Data ##
@@ -91,7 +92,7 @@ The simulation data used in tests are all released under the same license as MDA
 
 The tests are in a separate package, together with any data files required for running the tests (see [Issue 87](http://issues.mdanalysis.org/87) for details). Whenever you _add a new feature_ to the code you _should also add a test case_ (ideally, in the same git commit so that the code and the test case are treated as one unit).
 
-The unit tests use the [unittest module](http://docs.python.org/library/unittest.html) together with [pytest](https://docs.pytest.org/en/latest/). See the examples in the [MDAnalysisTests](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests) package.
+The unit tests use [pytest](https://docs.pytest.org/en/latest/). See the examples in the [MDAnalysisTests](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests) package.
 
 The [SciPy testing guidelines](http://projects.scipy.org/numpy/wiki/TestingGuidelines#id11) are a good howto for writing test cases.
 
