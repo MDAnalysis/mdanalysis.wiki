@@ -1,0 +1,1 @@
+To be written, see https://github.com/MDAnalysis/mdanalysis/issues/1444
