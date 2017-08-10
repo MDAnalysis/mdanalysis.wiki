@@ -4,24 +4,26 @@
 * **Do not** use anything from `numpy.testing` that depends on `nose`. eg - `assert_raises`
 * The testsuite follows the same directory structure as the package.
 
+This style guide is meant to be concise and allow developers to quickly learn which constructs to use and which ones to avoid. The rationale for these choices is discussed in issue [#1444](https://github.com/MDAnalysis/mdanalysis/issues/1444).
+
 # Conventions followed
 
 ## Assertions
 
 * Use plain `assert` statements for comparing single values. 
-  eg - to check the length of an iterable `foo`, do `assert len(foo) == expected_length`
+  E.g., to check the length of an iterable `foo`, do `assert len(foo) == expected_length`
 
 * To check equality for a single value up to a certain precision, use `assert_almost_equals` from `numpy.testing`. **Do not** manually round off the value and use plain assert statements. **Do not** use `pytest.approx`
 
 * To compare an iterable, use `assert_equal` from `numpy.testing`. **Do not** iterate over and compare every single value.
 
-* To compare an iterable upto a certain precision, use `assert_almost_equals` from `numpy.testing`.
+* To compare an iterable up to a certain precision, use `assert_almost_equals` from `numpy.testing`.
 
-* **Do not** use `assert_array_equal` or `assert_array_almost_equal` from `numpy.testing` to compare array/array-like data srtuctures. Instead, use `assert_equal` or `assert_almost_equal`
+* **Do not** use `assert_array_equal` or `assert_array_almost_equal` from `numpy.testing` to compare array/array-like data structures. Instead, use `assert_equal` or `assert_almost_equal`.
 
 ## Grouping
 
-* Use classes to group tests if it makes sense (eg. If the test class will be inherited by another test class and the code can be reused). We prefer subclassing over parametrizing classes (for examples, have a look at the topology module).
+* Use classes to group tests if it makes sense (e.g., if the test class will be inherited by another test class and the code can be reused). We prefer subclassing over parametrizing classes (for examples, have a look at the topology module).
 
 * For everything else, use plain functions.
 
