@@ -92,24 +92,31 @@ The simulation data used in tests are all released under the same license as MDA
 
 The tests are in a separate package, together with any data files required for running the tests (see [Issue 87](http://issues.mdanalysis.org/87) for details). Whenever you _add a new feature_ to the code you _should also add a test case_ (ideally, in the same git commit so that the code and the test case are treated as one unit).
 
-The unit tests use [pytest](https://docs.pytest.org/en/latest/). See the examples in the [MDAnalysisTests](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests) package.
+Add a test for
+* new functionality
+* fixed issues (typically named `test_IssueXX` or referencing the issue in the doc string (to avoid regression)
+* anything you think worthwhile – the more the better!
 
 The [SciPy testing guidelines](http://projects.scipy.org/numpy/wiki/TestingGuidelines#id11) are a good howto for writing test cases.
 
-Conventions for MDAnalysis
-  * Relative import statements are now banned from unit testing modules (see [Issue #189](/MDAnalysis/mdanalysis/issues/189) for details)
-  * using `os.chdir()` is banned because it can break the tests in really weird ways (see [Issue #556](https://github.com/MDAnalysis/mdanalysis/issues/556)): use `with tempdir.in_tempdir()` or something similar
-  * Test input data is stored in  [MDAnalysisTests/data](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests/data).
-    * Keep files small if possible; for trajectories 10 frames or less are sufficient.
-    * Add the file name of test data files to [MDAnalysisTests/datafiles.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/datafiles.py) (see the code for details).
-    * Add the file(s) or a glob pattern to the `package_data` in [setup.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/setup.py); otherwise the file will not be included in the python package.
-    * If you use data from a published paper then add a reference to _this wiki page_ and the doc string in [MDAnalysisTests/\_\_init\_\_.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/__init__.py).
-  * Tests are currently organized by top-level module. Each file containing tests must start with `test_` by convention (unittest works). Tests itself also have to follow the appropriate naming conventions. See the docs above or the source.
-  * Add a test for
-    * new functionality
-    * fixed issues (typically named `test_IssueXX` or referencing the issue in the doc string (to avoid regression)
-    * anything you think worthwhile – the more the better!
+## Requirements for tests in MDAnalysisTests
 
+### General ###
+* The unit tests use [pytest](https://docs.pytest.org/en/latest/). See the examples in the [MDAnalysisTests](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests) package.
+* Tests **must** follow the [[Style Guide: Tests]]
+* Tests are  organized by top-level module. Each file containing tests must start with `test_` by convention. Tests itself also have to follow the appropriate naming conventions. See the docs above or the source.
+
+
+### Banned code constructs ###
+* **Relative import statements are  banned** from unit testing modules (see [Issue #189](/MDAnalysis/mdanalysis/issues/189) for details)
+* using `os.chdir()` is banned because it can break the tests in really weird ways (see [Issue #556](https://github.com/MDAnalysis/mdanalysis/issues/556)): use `with tempdir.in_tempdir()` or something similar
+
+### Test data ###
+* Test input data is stored in  [MDAnalysisTests/data](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests/data).
+* Keep files small if possible; for trajectories 10 frames or less are sufficient.
+* Add the file name of test data files to [MDAnalysisTests/datafiles.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/datafiles.py) (see the code for details).
+* Add the file(s) or a glob pattern to the `package_data` in [setup.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/setup.py); otherwise the file will not be included in the python package.
+* If you use data from a published paper then add a reference to _this wiki page_ and the doc string in [MDAnalysisTests/\_\_init\_\_.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/__init__.py).
 
 # Changes with releases #
 
