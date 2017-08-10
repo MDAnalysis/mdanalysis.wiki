@@ -1,7 +1,7 @@
 # General Info
 
-* We use `pytest` along with `numpy` (specifically the `numpy.testing` module) to write test cases for MDAnalysis.
-* **Do not** use anything from `numpy.testing` that depends on `nose`. eg - `assert_raises`
+* We use [`pytest`](https://docs.pytest.org/) along with `numpy` (specifically the [`numpy.testing`](https://docs.scipy.org/doc/numpy/reference/routines.testing.html) module) to write test cases for MDAnalysis.
+* **Do not** use anything from `numpy.testing` that depends on `nose` such as `assert_raises`.
 * The testsuite follows the same directory structure as the package.
 
 This style guide is meant to be concise and allow developers to quickly learn which constructs to use and which ones to avoid. The rationale for these choices is discussed in issue [#1444](https://github.com/MDAnalysis/mdanalysis/issues/1444).
