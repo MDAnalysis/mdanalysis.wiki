@@ -31,7 +31,7 @@ It is recommended that you run the tests from the [git source repository](Source
 cd testsuite/MDAnalysisTests
 pytest  --disable-pytest-warnings
 ```
-Note: We use the `--disable-pytest-warnings` when the whole testsuite is running since we have a lot of false positives when we warn users about missing topology attributes. When running single tests or only single modules consider running the tests with warnings enabled. This allows you to see if you trigger any uncatched deprecation warnings or other warnings in libraries we use.
+Note: We use the `--disable-pytest-warnings` when the whole testsuite is running since we have a lot of false positives when we warn users about missing topology attributes. When running single tests or only single modules consider running the tests with warnings enabled. This allows you to see if you trigger any un-caught deprecation warnings or other warnings in libraries we use.
 
 Running the tests serially can take some time, depending on the performance of your computer. (You can speed this up by running tests in parallel using pytest-xdist - explained in the plugin section)
 
@@ -109,7 +109,7 @@ The [SciPy testing guidelines](http://projects.scipy.org/numpy/wiki/TestingGuide
 
 ### Banned code constructs ###
 * **Relative import statements are  banned** from unit testing modules (see [Issue #189](/MDAnalysis/mdanalysis/issues/189) for details)
-* using `os.chdir()` is banned because it can break the tests in really weird ways (see [Issue #556](https://github.com/MDAnalysis/mdanalysis/issues/556)): use `with tempdir.in_tempdir()` or something similar
+* using `os.chdir()` is banned because it can break the tests in really weird ways (see [Issue #556](https://github.com/MDAnalysis/mdanalysis/issues/556)): use the `with tmpdir.as_cwd()` context manager of the `tmpdir` fixture (see [Temporary files and directories](https://github.com/MDAnalysis/mdanalysis/wiki/Style-Guide%3A-Tests#temporary-files-and-directories) in the Style Guide for Tests).
 
 ### Test data ###
 * Test input data is stored in  [MDAnalysisTests/data](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests/data).
