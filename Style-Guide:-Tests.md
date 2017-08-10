@@ -58,4 +58,4 @@ Use pytest's inbuilt `tmpdir` fixture
 
 ## Fixtures
 
-* Use fixtures as much as possible to reuse "resources" between test methods/functions. The rule of thumb is to use the largest possible scope for the fixture. 
+* Use fixtures as much as possible to reuse "resources" between test methods/functions (example: [universe fixture](https://github.com/MDAnalysis/mdanalysis/issues/1444#issuecomment-314167579)). The rule of thumb is to use the largest possible scope for the fixture. 
