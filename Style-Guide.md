@@ -215,6 +215,7 @@ Follow [[git commits|Style-Guide:-git-commits]].
 * Functional tests of individual methods of classes or functions are preferred but "integration tests" that test most of the functionality in a single test are also acceptable.
 * We strive for test coverage > 90% — check the coverage of testing when the PR is automatically tested.
 * Try to test exceptions (i.e. that your code fails in predictable ways, see [[#597|https://github.com/MDAnalysis/mdanalysis/issues/597]]).
+* Tests **must** follow the [[Style Guide: Tests]]
 
 See [[Writing Tests|UnitTests#writing-test-cases]] (but that needs to be cleaned up) on more background and details on how to structure tests and how to include data files.
 
