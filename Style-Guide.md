@@ -123,9 +123,9 @@ def func(arg1, arg2):
     Parameters
     ----------
     arg1 : int
-        Description of arg1
+        Description of `arg1`
     arg2 : str
-        Description of arg2
+        Description of `arg2`
 
     Returns
     -------
