@@ -9,7 +9,6 @@ First read
 Then look at (in no particular order)
 * [Setup Development Environment](Setup-Development-Environment)
 * [Contributing code](ContributingCode)
-
 * [Testing](UnitTests)
 * [Writing documentation](WritingDocumentation)
 
