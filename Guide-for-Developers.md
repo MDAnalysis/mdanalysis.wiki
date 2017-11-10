@@ -9,13 +9,16 @@ First read
 Then look at (in no particular order)
 * [Setup Development Environment](Setup-Development-Environment)
 * [Contributing code](ContributingCode)
-* [Working on the MDAnalysis core](CoreDevelopment)
-* [Distributed development with git](DistributedDevelopment)
 * [Workflow and conventions](DevelopmentWorkflow)
 * [Testing](UnitTests)
-* [Source Code Management](Source)
 * [Writing documentation](WritingDocumentation)
+
+
+**OLD**
 * [Trying the development branch](DevelopmentBranch)
+* [Source Code Management](Source)
+* [Working on the MDAnalysis core](CoreDevelopment)
+* [Distributed development with git](DistributedDevelopment)
 
 ## Developer docs:  ##
 The [online docs (development branch)](http://www.mdanalysis.org/mdanalysis/) for the development branch are updated with every merge into develop. Check these docs (and make sure that your own documentation changes look ok). 
