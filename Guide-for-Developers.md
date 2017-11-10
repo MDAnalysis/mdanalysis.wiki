@@ -31,7 +31,7 @@ The [online docs (development branch)](http://www.mdanalysis.org/mdanalysis/) fo
      * [changes in the new topology system](Issue363-Changes)
      * [Using TopologyAttributes](Working-with-TopologyAttributes)
 * [MDAnalysis.analysis API](MDAnalysis.analysis-user-interface)
-* [Extensions and Python 3](List-of-extensions)
+
 
 For maintainers/release managers
 * [Preparing a release](PreparingReleases)
