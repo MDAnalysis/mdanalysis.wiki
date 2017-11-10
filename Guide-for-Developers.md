@@ -12,11 +12,6 @@ Then look at (in no particular order)
 * [Testing](UnitTests)
 * [Writing documentation](WritingDocumentation)
 
-
-**OLD**
-
-* [Source Code Management](Source)
-
 ## Developer docs:  ##
 The [online docs (development branch)](http://www.mdanalysis.org/mdanalysis/) for the development branch are updated with every merge into develop. Check these docs (and make sure that your own documentation changes look ok). 
 
