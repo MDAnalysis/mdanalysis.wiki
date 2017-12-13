@@ -30,7 +30,7 @@ In `ipython` one can use the question mark operator
   MDAnalysis.Universe?
 ```
 Interactive use is not always convenient, though, and hence [Issue 26](http://issues.mdanalysis.org/26) called for proper documentation.
-As of Jan 2011, the **[Online Documentation](http://docs.mdanalysis.org/index.html)** is available, too.
+As of Jan 2011, the **[Online Documentation](https://docs.mdanalysis.org/index.html)** is available, too.
 This page should help developers write good documentation that can be easily processed into online docs.
 
 # Guidelines #
@@ -108,17 +108,17 @@ As an example see `analysis.base.AnalysisBase`
 
 # Location of documentation #
   * Code is documented through Python doc strings (see [PEP 257](http://www.python.org/dev/peps/pep-0257/) for good conventions); thus each Python file should contain some documentation.
-  * The [Online Documentation](http://docs.mdanalysis.org/index.html) is generated from [reStructuredText](http://docutils.sourceforge.net/rst.html) in [doc/sphinx/source/documentation\_pages](https://github.com/MDAnalysis/mdanalysis/tree/develop/package/doc/sphinx/source/documentation_pages).
+  * The [Online Documentation](https://docs.mdanalysis.org/index.html) is generated from [reStructuredText](http://docutils.sourceforge.net/rst.html) in [doc/sphinx/source/documentation\_pages](https://github.com/MDAnalysis/mdanalysis/tree/develop/package/doc/sphinx/source/documentation_pages).
   * The wiki should not duplicate documentation; if it's important for a user of the library then it has to be in the docs.
 
 # Format: sphinx reStructuredText #
 
 ## Sphinx basics ##
-We are using [reStructuredText](http://docutils.sourceforge.net/rst.html) ("rst" or "reST") in the Python code and in the [Online Documentation](http://docs.mdanalysis.org/index.html). The reST is processed with [sphinx](http://sphinx.pocoo.org/) to generate HTML or PDF. Thus, the docs should use reST with the sphinx autodoc extensions:
+We are using [reStructuredText](http://docutils.sourceforge.net/rst.html) ("rst" or "reST") in the Python code and in the [Online Documentation](https://docs.mdanalysis.org/index.html). The reST is processed with [sphinx](http://sphinx.pocoo.org/) to generate HTML or PDF. Thus, the docs should use reST with the sphinx autodoc extensions:
   * sphinx [reST Primer](http://sphinx.pocoo.org/rest.html)
   * sphinx [autodoc extension](http://sphinx.pocoo.org/ext/autodoc.html)
 
-Note that each page of the  [Online Documentation](http://docs.mdanalysis.org/index.html) has a link to the _Source_ of the page. You can look at it in order to find out how a particular page has been written in reST and copy the approach for your own documentation.
+Note that each page of the  [Online Documentation](https://docs.mdanalysis.org/index.html) has a link to the _Source_ of the page. You can look at it in order to find out how a particular page has been written in reST and copy the approach for your own documentation.
 
 ## NumPy style
 
@@ -167,7 +167,7 @@ def rotate(self, R):
 or else you will get problems with backslashes in unexpected places (see [Stackoverflow: Mathjax expression in sphinx python not rendering correctly](http://stackoverflow.com/questions/16468397/mathjax-expression-in-sphinx-python-not-rendering-correclty")).
 
 # Generating the docs #
-The documentation n HTML format lives in `package/doc/html`. HTML is the primary format in which we provide the docs. Documentation for *releases* is hosted on PyPi and is accessible at http://docs.mdanalysis.org. The documentation for the *development branch* is hosted as [GitHub pages](https://pages.github.com/) in the *gh-pages* branch and is available at http://devdocs.mdanalysis.org.
+The documentation in HTML format lives in `package/doc/html`. HTML is the primary format in which we provide the docs. Documentation for *releases* is accessible at https://docs.mdanalysis.org (and is stored in the repository [MDAnalysis/docs](https://github.com/MDAnalysis/docs)). The documentation for the *development branch* is hosted as [GitHub pages](https://pages.github.com/) in the *gh-pages* branch and is available at http://devdocs.mdanalysis.org.
 
 * release docs are built by a maintainer and uploaded to PyPi
 * development docs are built automatically by Travis CI (see issue [#386](/MDAnalysis/mdanalysis/issues/386) for details)
@@ -187,11 +187,4 @@ You should point your browser to the file `doc/html/html/index.html` and look th
 If *any fixes in the restructured text* are needed, *put them in their own commit* (and do not include any generated files under `docs/html`) — `git add FILE` and `git commit --amend` is your friend when piling more and more small reST fixes onto a single "fixed reST" commit.
 
 ## Distribute docs for releases ###
-Currently we manually upload a zip file of the docs to PyPi as described under [PreparingReleases: Update docs on PyPI](PreparingReleases#Update_docs_on_PyPI).
-
-Or the following might also work
-```
-python setup.py build_sphinx upload_docs
-```
-
-
+Run the [`maintainer/deploy_master_docs.sh`](https://github.com/MDAnalysis/mdanalysis/blob/develop/maintainer/deploy_master_docs.sh) script from the top level. This should build the docs and push them to the repository [MDAnalysis/docs](https://github.com/MDAnalysis/docs). They are served as GitHub pages (from the master branch of this repo) and they appear as https://www.mdanalysis.org/docs.
