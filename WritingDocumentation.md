@@ -167,7 +167,7 @@ def rotate(self, R):
 or else you will get problems with backslashes in unexpected places (see [Stackoverflow: Mathjax expression in sphinx python not rendering correctly](http://stackoverflow.com/questions/16468397/mathjax-expression-in-sphinx-python-not-rendering-correclty")).
 
 # Generating the docs #
-The documentation n HTML format lives in `package/doc/html`. HTML is the primary format in which we provide the docs. Documentation for *releases* is hosted on PyPi and is accessible at https://pythonhosted.org/MDAnalysis (and also http://docs.mdanalysis.org). The documentation for the *development branch* is hosted as [GitHub pages](https://pages.github.com/) in the *gh-pages* branch and is available at http://devdocs.mdanalysis.org.
+The documentation n HTML format lives in `package/doc/html`. HTML is the primary format in which we provide the docs. Documentation for *releases* is hosted on PyPi and is accessible at http://docs.mdanalysis.org. The documentation for the *development branch* is hosted as [GitHub pages](https://pages.github.com/) in the *gh-pages* branch and is available at http://devdocs.mdanalysis.org.
 
 * release docs are built by a maintainer and uploaded to PyPi
 * development docs are built automatically by Travis CI (see issue [#386](/MDAnalysis/mdanalysis/issues/386) for details)
