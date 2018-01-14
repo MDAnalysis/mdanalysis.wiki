@@ -1,13 +1,13 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2016" alt="Google Summer of Code 2017" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2016" alt="Google Summer of Code 2018" align="right"/>
 
-MDAnalysis is hosting  **[Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/) students**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2018](https://developers.google.com/open-source/gsoc/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
 Start by reading the [MDAnalysis GSoC blog post](http://www.mdanalysis.org/2017/03/02/gsoc2017/) and then come back here.
 
-The application window opens on **March 20, 2017 at 12:00 (PDT)** and closes on **April 3, 2017**.
+The application window opens on **March 12, 2018 at 12:00 (PDT)** and closes on **March 27, 2018**.
 
 # Eligibility
 Eligibility requirements are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
