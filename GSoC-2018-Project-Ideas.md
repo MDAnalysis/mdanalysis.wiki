@@ -14,7 +14,7 @@ You can find the list of all available mentors for MDAnalysis [here](https://git
 
 # Improve distance search 
 
-**Mentors**: Manuel, Richard
+**Mentors**: Richard, Jonathan
 **Intensity**: Hard
 
 Analysis of molecular dynamics simulations typically involves calculations of based upon atoms which are spatially close to each other.  For example a radial distribution function is often only interesting up to distances of around 1.6 nm.
@@ -25,3 +25,13 @@ To greatly improve the efficiency of this operation, we can first decompose the 
 One domain decomposition algorithm is [cell grids](https://github.com/richardjgowers/cellgrid).
 
 In this project you would integrate the cell grid algorithm into MDAnalysis. 
+
+
+# On-the-fly trajectory transformation
+
+**Mentors**: Richard, Jonathan
+**Intensity**: Easy
+
+The analysis and visualization of molecular simulation trajectories often requires to transform the raw coordinates. Such transformations can be about centering a molecule in the box, aligning a molecule, or prevent molecular complexes to be broken through the periodic box. Frequently, it is not one, but multiple transformations that must be applied to each frame. Some of these transformations are implemented in MDAnalysis, but they must be applies manually and often saved on disk before [analyses](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) can be used, or before the trajectory can be visualize with a third party library such as [nglview](https://github.com/arose/nglview).
+
+The student will be asked to implement a way to declare a transformation pipeline that will be applied on-the-fly on a trajectory at reading time. See [issue 786](https://github.com/MDAnalysis/mdanalysis/issues/786) for the discussion on the feature.
