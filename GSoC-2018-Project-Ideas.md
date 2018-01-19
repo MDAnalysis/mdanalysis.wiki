@@ -3,7 +3,8 @@ A list of projects ideas for [[Google Summer of Code 2018|Google-Summer-Of-Code]
 
 The currently proposed projects are:
 
-2. [[Improve distance search|GSoC-2017-Project-Ideas#improve-distance-search]]
+1. [[Improve distance search|GSoC-2017-Project-Ideas#improve-distance-search]]
+2. [[On-the-fly trajectory transformation|GSoC-2017-Project-Ideas#on-the-fly-trajectory-transformation]]
 
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](http://developers.mdanalysis.org).
