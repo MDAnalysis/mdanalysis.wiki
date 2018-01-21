@@ -13,25 +13,20 @@ You can find the list of all available mentors for MDAnalysis [here](https://git
 
 ------
 
-# Improve distance search 
+# Improve distance search methods
 
 **Mentors**: Richard, Jonathan
-**Intensity**: Hard
 
-Analysis of molecular dynamics simulations typically involves calculations of based upon atoms which are spatially close to each other.  For example a radial distribution function is often only interesting up to distances of around 1.6 nm.
-The naive approach to calculate this is to calculate the distance between each pair of atoms, however as the size of the system grows the number of useful pair distances decreases while the computational cost scales as N^2.
+Analysis of molecular dynamics simulations typically involves calculations based upon atoms which are spatially close to each other.  For example a radial distribution function is often only interesting up to distances of around 1.6 nm.  The naive approach to calculate this is to calculate the distance between each pair of atoms, however when analysing larger systems the number of useful pair distances decreases while the computational cost scales as N^2.
 
-To greatly improve the efficiency of this operation, we can first decompose the total simulation volume into smaller cells.  We can then calculate the distances between atom pairs in neighbouring cells. If atoms are not in neighbouring cells we already know that the distance is to large to be interesting. A theoretical description of this algorithm can be found in [this book Appendix F](http://www.amazon.de/Understanding-Molecular-Simulation-Applications-Computational/dp/0122673514%3FSubscriptionId%3DAKIAILSHYYTFIVPWUY6Q%26tag%3Dduckduckgo-ffnt-de-21%26linkCode%3Dxm2%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0122673514)
-
-One domain decomposition algorithm is [cell grids](https://github.com/richardjgowers/cellgrid).
-
-In this project you would integrate the cell grid algorithm into MDAnalysis. 
-
+To greatly improve the efficiency of this operation, we can first sort the coordinates into an intermediate data structure.  
+Examples of possible data structures include [KDTrees](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/MDAnalysis/lib/pkdtree.py)
+and domain decomposition methods as described in [this book, Appendix F.](http://www.amazon.de/Understanding-Molecular-Simulation-Applications-Computational/dp/0122673514%3FSubscriptionId%3DAKIAILSHYYTFIVPWUY6Q%26tag%3Dduckduckgo-ffnt-de-21%26linkCode%3Dxm2%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0122673514)
+In this project you would investigate the efficiency of different distance search methods and implement useful methods as part of the distance search API within MDAnalysis.lib.distances.
 
 # On-the-fly trajectory transformation
 
 **Mentors**: Richard, Jonathan
-**Intensity**: Easy
 
 The analysis and visualization of molecular simulation trajectories often requires to transform the raw coordinates. Such transformations can be about centering a molecule in the box, aligning a molecule, or prevent molecular complexes to be broken through the periodic box. Frequently, it is not one, but multiple transformations that must be applied to each frame. Some of these transformations are implemented in MDAnalysis, but they must be applies manually and often saved on disk before [analyses](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) can be used, or before the trajectory can be visualize with a third party library such as [nglview](https://github.com/arose/nglview).
 
