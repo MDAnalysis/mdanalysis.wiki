@@ -21,8 +21,7 @@ Analysis of molecular dynamics simulations typically involves calculations based
 
 To greatly improve the efficiency of this operation, we can first sort the coordinates into an intermediate data structure.  
 Examples of possible data structures include [KDTrees](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/MDAnalysis/lib/pkdtree.py)
-and domain decomposition methods as described in [this book, Appendix F.](http://www.amazon.de/Understanding-Molecular-Simulation-Applications-Computational/dp/0122673514%3FSubscriptionId%3DAKIAILSHYYTFIVPWUY6Q%26tag%3Dduckduckgo-ffnt-de-21%26linkCode%3Dxm2%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0122673514)
-In this project you would investigate the efficiency of different distance search methods and implement useful methods as part of the distance search API within MDAnalysis.lib.distances.
+and domain decomposition methods as described in [this book, Appendix F.](http://www.amazon.de/Understanding-Molecular-Simulation-Applications-Computational/dp/0122673514%3FSubscriptionId%3DAKIAILSHYYTFIVPWUY6Q%26tag%3Dduckduckgo-ffnt-de-21%26linkCode%3Dxm2%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0122673514)  In this project you would investigate the efficiency of different distance search methods and implement useful methods as part of the distance search API within MDAnalysis.lib.distances.
 
 # On-the-fly trajectory transformation
 
