@@ -1,6 +1,7 @@
 MDAnalysis 0.17.0 release
 
 * release date: 01/24/18 
+* [release announcement](https://www.mdanalysis.org/2018/01/30/release-0.17.0/)
 
 # CHANGELOG
 ## Enhancements
