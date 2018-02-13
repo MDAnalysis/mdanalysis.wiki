@@ -104,6 +104,21 @@ requirements listed here the [requirements of the PSF](https://wiki.python.org/m
 
   Talk to us on the [mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you need suggestions.
 -->
+### Close an issue of MDAnalysis
+
+You must have *at least one commit in the development branch of
+MDAnalysis* in order to be eligible, i.e.. you must demonstrate that
+you have been seriously engaged with the MDAnalysis project.
+
+We have a list of [easy bugs] to work on in our issue tracker on
+GitHub. We also appreciate if you write more tests or update/improve
+our documentation. To start developing for MDAnalysis have a look at
+our [guide for developers][dev-guide] and write us on the
+[mailing list] if you have more questions about setting up a
+development environment.
+
+
+
 ### Dividing your project
 
 We require that all of our students have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
@@ -126,3 +141,6 @@ Since this is a hard requirement we as mentors will also have an eye on that and
 To get a feeling for the code and get some experience with our code you can go and tackle some of our easy bugs. Look at the code that you want to change, check if it follows our coding guidelines. Do some research on the API's you want to use, plan what classes you will add and how their public API will look. Write down your algorithms in pseudo code. The better your research is and the better you plan ahead the easier it will be to judge how long a given task will take. For your time estimates you should also consider that you can do less stuff during exams and try to be a bit conservative. If you have never done anything like GSoC before you will tend to underestimate the time to complete a task. We know that giving these estimates is not easy and that also professionals have problems with it. Having a good plan, knowing its weak and strong points will help a lot. 
 
 
+[easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
+[dev-guide]: https://github.com/MDAnalysis/mdanalysis/wiki/Guide-for-Developers
+[mailing list]: {{site.mailinglists.developer.url}}
