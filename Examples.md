@@ -48,8 +48,8 @@ Note:
 PQR files contain the atomic partial charges. If you want to know the charge on each residue (e.g. in order to check the actual protonation state assigned by [pdb2pqr](http://www.poissonboltzmann.org/pdb2pqr)) then you can do this quickly (e.g. in the ipython shell):
 ```python
 u = MDAnalysis.Universe("protein.pqr")
-for r in u.residues:
-  print("%s %d     %+4.2f" % (r.name, r.id, r.total_charge())
+for resname, resid, q in zip(u.residues.resnames, u.residues.resids, u.residues.charges):
+  print("%s %d     %+4.2f" % (resname, resid, q))
 ```
 This will print the residue and the total charge for all residues.
 
