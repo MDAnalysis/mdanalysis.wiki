@@ -62,11 +62,8 @@ def rescharges(u, filename=None, epsilon=0.01):
         import sys
         out = sys.stdout
     resq = []
-    for r in u.residues:
-        q = r.total_charge()
-        record = (r.name, r.id, q)
-        resq.append(record)
-        out.write("%s %d     %+4.2f\n" % record)
+    for resname, resid, q in zip(u.residues.resnames, u.residues.resids, u.residues.charges):
+        out.write("%s %d     %+4.2f" % (resname, resid, q))
     if filename is not None:
         out.close()
     return resq
