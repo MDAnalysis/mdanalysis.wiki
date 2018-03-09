@@ -1,3 +1,9 @@
+----
+
+**NOTE: This page may contain outdated code. You can edit the wiki to correct it. And/or ask on the [user mailinglist](https://groups.google.com/forum/#!forum/mdnalysis-discussion).** (It is difficult to maintain the wiki in sync with the standard documentation https://docs.mdanalysis.org so we apologize for any inconsistencies here. Please contribute!) — @orbeckst 2018-03-09
+
+-----
+
 Add your own examples either to the page itself or in the comments at the bottom of the page.
 
 ## Frame-based analysis ##
