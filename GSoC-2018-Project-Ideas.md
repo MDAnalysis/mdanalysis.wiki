@@ -20,7 +20,7 @@ You can find the list of all available mentors for MDAnalysis [here](https://git
 Analysis of molecular dynamics simulations typically involves calculations based upon atoms which are spatially close to each other.  For example a radial distribution function is often only interesting up to distances of around 1.6 nm.  The naive approach to calculate this is to calculate the distance between each pair of atoms, however when analysing larger systems the number of useful pair distances decreases while the computational cost scales as N^2.
 
 To greatly improve the efficiency of this operation, we can first sort the coordinates into an intermediate data structure.  
-Examples of possible data structures include [KDTrees](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/MDAnalysis/lib/pkdtree.py)
+Examples of possible data structures include [KDTrees](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/MDAnalysis/lib/pkdtree.py), [Octrees](https://en.wikipedia.org/wiki/Octree)
 and domain decomposition methods as described in [this book, Appendix F.](http://www.amazon.de/Understanding-Molecular-Simulation-Applications-Computational/dp/0122673514%3FSubscriptionId%3DAKIAILSHYYTFIVPWUY6Q%26tag%3Dduckduckgo-ffnt-de-21%26linkCode%3Dxm2%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0122673514)  In this project you would investigate the efficiency of different distance search methods and implement useful methods as part of the distance search API within MDAnalysis.lib.distances.
 
 # On-the-fly trajectory transformation
