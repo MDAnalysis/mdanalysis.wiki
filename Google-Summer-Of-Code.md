@@ -12,7 +12,7 @@ The application window opens on **March 12, 2018 at 12:00 (PDT)** and closes on 
 # Eligibility
 Eligibility requirements are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
 * You must be at least 18 years of age.
-* You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited) (or have accepted an offer to attend an eligible college or university stating for a semester/grading period starting on or before September 15, 2018).
+* You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited) (or have accepted an offer to attend an eligible college or university stating for a semester/grading period starting on or before April 23, 2018).
 * You must be eligible to work in the country you will reside in during the program.
 * You have not already been accepted as a Student in GSoC more than once.
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
