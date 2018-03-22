@@ -2,6 +2,8 @@ MDAnalysis is currently not officially supported on Windows (see Issue [#450](ht
 
 ## How to install MDAnalysis in *Bash on Ubuntu on Windows*
 
+Note (March 2018): since MDAnalysis release 0.17.0 one can use Python 3 and so the need for installing Python 2.7 (mentioned below) is not there anymore. 
+
 ### Information
 Using Windows 10 with the Anniversary Update (Version 1607, Build 14379.5), it's possible to install MDAnalysis inside the  [Windows Subsystem for Linux](https://msdn.microsoft.com/commandline/wsl/about).
 
