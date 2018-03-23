@@ -39,8 +39,11 @@ Also note
 The first frame in CHARMM DCD is `istart/nsavc` where `nsavc` is the integrator time steps per saved time step and `istart` the number of integrator timesteps *before* the first saved frame. The CHARMM docs (Example under [TRAJECTORY](https://www.charmm.org/charmm/documentation/by-version/c42b1/params/doc/dynamc/#Trajectory) command) imply that the [DYNAmics](https://www.charmm.org/charmm/documentation/by-version/c42b1/params/doc/dynamc/#Syntax) command does indeed start saving *after* the coordinates with the initial conditions:
 
 > Example. Assume that the three files traj1.trj, traj2.trj and traj3.trj were created using the following dyanmics commands: 
->         dyna start nstep 1000 nsavc 100 ! saves 10 frames (100, 200, ...1000) 
->         dyna restart nstep 10000 nsavc 100 ! saves 100 frames (1100, 1200, ...10100) 
->         dyna restart nstep 10000 nsavc 100 ! saves 100 frames (10200, 10300, ...20100) 
+```
+dyna start nstep 1000 nsavc 100 ! saves 10 frames (100, 200, ...1000) 
+...
+```
+From the comments it is clear that the first frame starts at integrator time step 100 and thus should be labeled as "frame 1". Other simulation packages such as Gromacs also write the initial frame to the trajectory and hence a Gromacs XTC or TRR file starts at frame 0.
+
 
 More discussion see [PR #1832](https://github.com/MDAnalysis/mdanalysis/pull/1832) and [PR #1767](https://github.com/MDAnalysis/mdanalysis/pull/1767).
