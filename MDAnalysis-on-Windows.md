@@ -5,8 +5,12 @@ MDAnalysis is currently not officially supported on Windows (see Issue [#450](ht
 *Note (March 2018): since MDAnalysis release 0.17.0 one can use Python 3 and so installing Python 2.7 (mentioned below) is not needed anymore.*
 
 ### Information
-Using Windows 10 with the Anniversary Update (Version 1607, Build 14379.5), it's possible to install MDAnalysis inside the  [Windows Subsystem for Linux](https://msdn.microsoft.com/commandline/wsl/about).
+Using Windows 10 with the Anniversary Update (Version 1607, Build 14379.5), it's possible to install MDAnalysis inside the  [Windows Subsystem for Linux](https://msdn.microsoft.com/commandline/wsl/about). One can install MDAnalysis either by ``pip`` or ``conda`` by following the steps described in the [quick start guide](http://www.mdanalysis.org/pages/installation_quick_start/).
 
+#### Python 3
+Using the latest MDAnalysis 0.17.0, Python 3 is full supported and should install without problems inside the [Windows Subsystem for Linux](https://msdn.microsoft.com/commandline/wsl/about).
+
+#### Python 2.7
 With the Anniversary Update, Ubuntu 14.04 is installed. As Python 2.7 never made it into the official repository, one either has to install [Python 2.7 from source](https://www.python.org/downloads/source/) or overcome this issue by installing [Anaconda (Python 2.7)](https://anaconda.org/).
 Using a current Insider Preview build of Windows 10 (Build >14901), it's possible to update the Ubuntu installation to 16.04. This comes with a pre-installed Python 2.7.
 
@@ -15,5 +19,5 @@ Having Python 2.7 installed (either the normal library or via Anaconda), one can
 ### Steps to get MDAnalysis running on Windows 10
 
 1. Follow [this guide](https://msdn.microsoft.com/de-de/commandline/wsl/install_guide) to activate *Bash on Ubuntu on Windows*
-2. Having Ubuntu 14.04, install [Anaconda (Python 2.7)](https://anaconda.org/). With Ubuntu 16.04, Python 2.7 is already installed.
+2. **Only if you want Python 2.7**: Having Ubuntu 14.04, install [Anaconda (Python 2.7)](https://anaconda.org/). With Ubuntu 16.04, Python 2.7 is already installed.
 3. Follow the [quick start guide](http://www.mdanalysis.org/pages/installation_quick_start/) to install MDAnalysis via ``conda`` or ``pip``.
