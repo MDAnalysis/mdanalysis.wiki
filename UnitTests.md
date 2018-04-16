@@ -16,7 +16,7 @@ or download the tar file, unpack, and run `python setup.py install`.
 
 Run the tests by invoking
 ```
-python -c 'from MDAnalysisTests import run; run()'
+pytest --pyargs MDAnalysisTests
 ```
 
 All tests should pass (i.e. no **FAIL**, **ERROR**); *SKIPPED* or *XFAIL* are ok. For anything that fails or gives an error [ask on the user mailing list](http://users.mdanalysis.org) or [raise an issue](/MDAnalysis/mdanalysis/issues).
@@ -33,7 +33,7 @@ pytest  --disable-pytest-warnings
 ```
 Note: We use the `--disable-pytest-warnings` when the whole testsuite is running since we have a lot of false positives when we warn users about missing topology attributes. When running single tests or only single modules consider running the tests with warnings enabled. This allows you to see if you trigger any un-caught deprecation warnings or other warnings in libraries we use.
 
-Running the tests serially can take some time, depending on the performance of your computer. (You can speed this up by running tests in parallel using pytest-xdist - explained in the plugin section)
+Running the tests serially can take some time, depending on the performance of your computer. (You can speed this up by running tests in parallel using pytest-xdist - explained in the [plugin section](#plugins))
 
 To run specific tests just specify the path to the test file:
 ```
