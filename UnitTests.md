@@ -14,10 +14,11 @@ conda install -c conda-forge MDAnalysisTests
 ```
 or download the tar file, unpack, and run `python setup.py install`.
 
-Run the tests by invoking
+Run the tests by invoking (`--disable-pytest-warnings` suppresses a large number of harmless warnings)
 ```
-pytest --pyargs MDAnalysisTests
+pytest --disable-pytest-warnings --pyargs MDAnalysisTests
 ```
+(See [Plugins](#plugins) for how to use the `pytest-xdist` plugin to run tests in parallel on a multicore machine.)
 
 All tests should pass (i.e. no **FAIL**, **ERROR**); *SKIPPED* or *XFAIL* are ok. For anything that fails or gives an error [ask on the user mailing list](http://users.mdanalysis.org) or [raise an issue](/MDAnalysis/mdanalysis/issues).
 
