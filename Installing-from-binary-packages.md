@@ -3,7 +3,7 @@ For some platforms, MDAnalysis can be installed directly in pre-compiled form. (
 # Anaconda
 * *Fully supported, since 0.15.0*
 * Currently only Linux 64 bit supported.
-* Python 3.4+ and Python 2.7 supported (Linux and macOS)
+* Python 3.4+ (since 0.17.0) and Python 2.7 supported (Linux and macOS)
 
 Install the current anaconda package according to the [conda docs](https://docs.continuum.io/anaconda/install). Users can either install by one step:
 
