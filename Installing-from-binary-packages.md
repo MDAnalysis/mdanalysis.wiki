@@ -8,7 +8,7 @@ For some platforms, MDAnalysis can be installed directly in pre-compiled form. (
 Install the current anaconda package according to the [conda docs](https://docs.continuum.io/anaconda/install). Users can either install by one step:
 
 ```bash
-conda install -c https://conda.anaconda.org/conda-forge mdanalysis
+conda install -c conda-forge mdanalysis
 ```
 
 Or two steps, first add the conda-forge anaconda channel, (this has to be done once):
