@@ -74,7 +74,9 @@ For the detailed NumPy syntax please look at the example files
   ```python
   r"""some :math:`\nu^2 / \rho` with backslashes"""
   ```
-  Otherwise the `\n` and `\r` will be rendered as ASCII escape sequences.
+  Otherwise the `\n` and `\r` will be rendered as ASCII escape sequences that _break lines without you noticing it_ and you will get either of the following two errors that won't make any sense:
+  * [Explicit markup ends without a blank line; unexpected unindent](http://developer.mantidproject.org/Standards/DocumentationGuideForDevs.html#explicit-markup-ends-without-a-blank-line-unexpected-unindent)
+  * [Inline interpreted text or phrase reference start-string without end-string](http://developer.mantidproject.org/Standards/DocumentationGuideForDevs.html#inline-interpreted-text-or-phrase-reference-start-string-without-end-string)
 * When writing reST markup such as 
   ```reST
   some more docs bla bla
