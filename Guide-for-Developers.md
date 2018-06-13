@@ -12,7 +12,7 @@ Then look at (in no particular order)
 * [Testing](UnitTests)
 * [Writing documentation](WritingDocumentation)
 
-## Developer docs:  ##
+## Developer docs  ##
 The [online docs (development branch)](http://www.mdanalysis.org/mdanalysis/) for the development branch are updated with every merge into develop. Check these docs (and make sure that your own documentation changes look ok). 
 
 * Trajectory API
@@ -37,3 +37,6 @@ For maintainers/release managers
 ## Website and repository management ##
 * [OAuth tokens for doc deployment](OAuth-tokens-for-doc-deployment)
 * [Moving the Project to GitHub](MoveToGitHub)
+
+## Benchmarking and Performance ##
+* [benchmark with `asv` (wiki)](https://github.com/MDAnalysis/benchmarks/wiki)
