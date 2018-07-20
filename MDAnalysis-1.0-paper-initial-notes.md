@@ -95,5 +95,5 @@ Some suggestions
 - [Software X](https://www.journals.elsevier.com/softwarex/) (max 6 pages) [Open Access](https://www.elsevier.com/about/policies/open-access-licenses)
 
 
-## Topics
+
 
