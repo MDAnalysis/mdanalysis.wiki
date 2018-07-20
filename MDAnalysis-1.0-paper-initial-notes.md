@@ -55,6 +55,7 @@ Dealing with MD data in a unified is the core task in MDAnalysis, therefore we s
 
 - hierarchy of containers (Atom, AtomGroup, Residue, ResidueGroup, Segment, SegmentGroup) + fragments; indexing, slicing, groupby
 - selection language
+- set operations with groups
 - updating AtomGroup
 - highlighting some AtomGroup or Residue methods
 
@@ -72,6 +73,15 @@ What do we use under the hood?
 - development (CI, testing, PR/review/merge)
 - broad community (mailing lists, issue tracker), conferences, workshops
 - code of conduct
+
+### Example uses
+Highlights from the literature 
+
+– something that was accomplished with the help of MDAnalysis, e.g., scientific question answered
+- other packages/tools that use MDAnalysis
+
+### Conclusions
+summary and future work and plans
 
 
 ## Authorship model
