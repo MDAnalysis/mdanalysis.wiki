@@ -78,7 +78,7 @@ What do we use under the hood?
 ### Example uses
 Highlights from the literature 
 
-– something that was accomplished with the help of MDAnalysis, e.g., scientific question answered
+- something that was accomplished with the help of MDAnalysis, e.g., scientific question answered
 - other packages/tools that use MDAnalysis
 
 ### Conclusions
@@ -86,14 +86,25 @@ summary and future work and plans
 
 
 ## Authorship model
-We need to decide on how we want to deal with authorship.
-- select few (core developers with recent contributions)
-- all core developers, past and present
-- anyone who has contributed
+We need to decide on how we want to deal with authorship. A few potential models:
+1. recent core developers (core developers with recent contributions; example: [SciPy papers](https://github.com/scipy/scipy-articles) such as the [SciPy 1.0](https://github.com/scipy/scipy-articles/tree/master/scipy-1.0) major paper draft)
+2. all core developers (past and present)
+3. anyone who has contributed (example: Astropy 2.0 paper ([arXiv:1801.02634](https://arxiv.org/abs/1801.02634), see also [Khmer 2.0](http://f1000research.com/articles/4-900/v1) and C. Titus Brown's rationale [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html))
+
+### Notes on authorship
 
 @orbeckst feels that authorship should require at a minimum
 1. code contributions (commits to develop/master)
 2. participation in paper writing
+3. approving the paper and committing to be accountable for the work (e.g., if you're the author of an analysis module, commit to fixing any issues that might come up)
+
+The widely used [ICMJE guidelines on authorship](http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) suggests that authorship be based on
+1. Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work; AND
+2. Drafting the work or revising it critically for important intellectual content; AND
+3. Final approval of the version to be published; AND
+4. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. 
+
+@orbeckst feels that for software, almost all contributions are important and it is not straightforward to always measure the impact of code contributions; certainly not by line of codes or number of PRs. See also [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html).
 
 ## Journal
 The journal prescribes the length of the article. 
