@@ -63,7 +63,7 @@ Dealing with MD data in a unified is the core task in MDAnalysis, therefore we s
 What do we use under the hood?
 
 - distance calculations
-  - choose optimal algorithms (eg PR [#2035](https://github.com/MDAnalysis/mdanalysis/pull/2035) and much of @aushsuhane's work — see also his notebooks and gis [GSOC summary](https://gist.github.com/ayushsuhane/fd114cda20e93b0f61a8acb6d25d3276))
+  - choose optimal algorithms (eg PR [#2035](https://github.com/MDAnalysis/mdanalysis/pull/2035) and much of @aushsuhane's work — see also his notebooks and his [GSOC summary](https://gist.github.com/ayushsuhane/fd114cda20e93b0f61a8acb6d25d3276))
 - RMSD (just mention QCPROT)
 - PBC treatment (hopefully consistent...)
   - user interface
