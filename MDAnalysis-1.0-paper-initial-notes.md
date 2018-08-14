@@ -88,7 +88,7 @@ summary and future work and plans
 ## Authorship model
 We need to decide on how we want to deal with authorship. A few potential models:
 1. recent core developers (core developers with recent contributions; example: [SciPy papers](https://github.com/scipy/scipy-articles) such as the [SciPy 1.0](https://github.com/scipy/scipy-articles/tree/master/scipy-1.0) major paper draft)
-2. all core developers (past and present)
+2. all core developers (past and present) (e.g. MDAnalysis 2011 paper)
 3. anyone who has contributed (example: Astropy 2.0 paper ([arXiv:1801.02634](https://arxiv.org/abs/1801.02634), see also [Khmer 2.0](http://f1000research.com/articles/4-900/v1) and C. Titus Brown's rationale [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html))
 
 ### Notes on authorship
