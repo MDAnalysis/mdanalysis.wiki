@@ -182,6 +182,11 @@ Then one generates the html docs with
 python setup.py build_sphinx -E
 ```
 This generates and updates the files in `doc/html`.
+If the above command fails with an `ImportError`, run
+```
+python setup.py build_ext --inplace
+```
+and retry.
 
 ## Checking ####
 You should point your browser to the file `doc/html/html/index.html` and look through the docs, in particular any pages that you tinkered with. It is typical to go through multiple cycles of fix, rebuild the docs, check and fix again.
