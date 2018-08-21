@@ -2,8 +2,8 @@ We are slowly moving towards MDAnalysis 1.0. This release will freeze the API (u
 
 This wiki page should act as initial starting point for gathering ideas and hashing out the broad structure. Once we get started in earnest, we will create a separate repository.
 
-1. [Paper content](#paper_content)
-2. [Authorship model](#authorship_model)
+1. [Paper content](#paper-content)
+2. [Authorship model](#authorship-model)
 3. [Journal](#journal)
 
 ## Paper content
