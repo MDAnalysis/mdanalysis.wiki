@@ -80,10 +80,13 @@ What do we use under the hood?
 - code of conduct
 
 ### Example uses
+
 Highlights from the literature 
 
 - something that was accomplished with the help of MDAnalysis, e.g., scientific question answered
 - other packages/tools that use MDAnalysis
+
+@richardjgowers - I think this is where MDA has really changed recently.  I'm increasingly seeing cool applications built on top of MDA, which is hopefully because we've made a nice format-agnostic API.  So I'd be interested in making this section prominent, a mini-review of MDA apps?
 
 ### Conclusions
 summary and future work and plans
