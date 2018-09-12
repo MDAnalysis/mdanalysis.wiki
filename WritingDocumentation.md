@@ -41,7 +41,7 @@ When writing Python code, you should always add a doc string to each public (use
  * class
  * method
  
-We use the [numpy-style doc strings](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) for classes, methods and functions. They are nice to read as normal text and are converted by sphinx to normal ReST through [napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/index.html). When you add a new module you should include a docstring with a short sentence describing what the module does or a long document including examples and references. A typical function doc string looks like the following.
+We use the [numpy-style doc strings](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) for classes, methods and functions. They are nice to read as normal text and are converted by sphinx to normal ReST through [napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/index.html). When you add a new module you should include a docstring with a short sentence describing what the module does or a long document including examples and references. A typical function doc string looks like the following.
 
 ```python
 def func(arg1, arg2):
@@ -89,7 +89,7 @@ For the detailed NumPy syntax please look at the example files
   .. versionaddedd:: 0.16.0
   ```
   then make sure that there are **at least two blank lines above** the reST after a numpy heading; otherwise the sphinx/napoleon parser does not render correctly.
-* Do not use "Example" or "Examples" as a normal section heading (e.g. in module level docs): *only* use it as a [NumPy doc Section](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#id5). It will never be rendered as a normal section and will mess up sectioning.
+* Do not use "Example" or "Examples" as a normal section heading (e.g. in module level docs): *only* use it as a [NumPy doc Section](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standardt). It will never be rendered as a normal section and will mess up sectioning.
 
 
 
@@ -124,7 +124,7 @@ Note that each page of the  [Online Documentation](https://docs.mdanalysis.org/i
 
 ## NumPy style
 
-As outlined in the [[Style Guide|Style-Guide#writing-docstrings]], we use [NumPy-style](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) format for the reST strings.
+As outlined in the [[Style Guide|Style-Guide#writing-docstrings]], we use [NumPy-style](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) format for the reST strings.
 
 ### Numpy Style Gotchas
 
