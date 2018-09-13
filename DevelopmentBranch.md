@@ -54,7 +54,7 @@ The following uses `python setup.py install` to mean "install the package in whi
 ## Pre-requisites for development ##
 In order to build from develop you need
 * working C/C++ compiler
-* Python 2.7.x
+* Python 2.7.x or Python ≥ 3.4
 * Python packages already installed
   * `cython`
   * `numpy`
