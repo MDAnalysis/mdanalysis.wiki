@@ -65,7 +65,7 @@ The library lives in the [mdanalysis/package](https://github.com/MDAnalysis/mdan
 cd package
 python setup.py install
 ```
-(Ideally, this should also install additional dependencies but you might want to install numpy, scipy, biopython, netcdf4/hdf5 libraries through your operating systems package management system or use something like the [Enthought Python Distribution](https://www.enthought.com/products/epd/).)
+(Ideally, this should also install additional dependencies but you might want to install numpy, scipy, biopython, netcdf4/hdf5 libraries through your operating systems package management system or use the [anaconda](https://www.anaconda.com/) distribution.)
 
 ## Install the test cases ##
 The UnitTests are stored together with test data in [mdanalysis/testsuite](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite).
