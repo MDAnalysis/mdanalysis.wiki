@@ -60,18 +60,18 @@ In order to build from develop you need
   * `numpy`
 
 ## Install the MDAnalysis library ##
+Use [``pip``](https://pip.pypa.io/en/stable/) to build and install; see the docs for ``pip`` on how to customize installation.
+
 The library lives in the [mdanalysis/package](https://github.com/MDAnalysis/mdanalysis/tree/develop/package) directory.
 ```
-cd package
-python setup.py install
+pip install package/
 ```
 (Ideally, this should also install additional dependencies but you might want to install numpy, scipy, biopython, netcdf4/hdf5 libraries through your operating systems package management system or use the [anaconda](https://www.anaconda.com/) distribution.)
 
 ## Install the test cases ##
 The UnitTests are stored together with test data in [mdanalysis/testsuite](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite).
 ```
-cd testsuite
-python setup.py install
+pip install testsuite/
 ```
 
 # Running tests #
