@@ -75,16 +75,7 @@ python setup.py install
 ```
 
 # Running tests #
-More details can be found under [[UnitTests]]. In order to run _all tests_ (which takes 5-10 Minutes on a single core) you would do (after installing library and test cases):
-```
-cd testsuite/MDAnalysisTests
-./mda_nosetests -v
-```
-
-To run individual tests (e.g. you're only interested in the latest addition of the AMBER netcdf trajectory format)
-```
-./mda_nosetests -v test_coordinates:TestNCDFReader  test_coordinates:TestTRJReader test_coordinates:TestNCDFWriter
-```
+More details can be found under [[UnitTests]]. 
 
 You want to see all tests pass and no ERROR or FAIL (unless the test is marked with "knownfailure").
 
