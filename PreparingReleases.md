@@ -45,17 +45,11 @@ Releases should exist on the _master_ branch:
   * Update local repository (`git pull`) and make sure that there are no conflicts.
   * Update [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) with the release number and summarize important changes. Add all authors that contributed to this release. See the file itself for guidelines and formatting.
   * Commit updated tree `git commit`
-  * Set `RELEASE` in `setup.py`  and `MDAnalysis.__version__` (MDAnalysis/version.py); note that there is a `setup.py` in the MDAnalysis package _and_ the [MDAnalysisTests](MDAnalysisTests) testsuite!). There's a script `maintain/change_release.sh` that typically does the job:
+  * Set `RELEASE` in `setup.py`  and `MDAnalysis.__version__` (MDAnalysis/version.py); note that there is a `setup.py` in the MDAnalysis package _and_ the [MDAnalysisTests](MDAnalysisTests) testsuite!). 
 
-```
-./maintainer/change_release.sh 0.9.0
-```
-
+Note:
   * Make sure to add and commit the changes!
-  * Test if the distribution (MDAnalysis and MDAnalysisTests) builds successfully and run the UnitTests:
-```
-./maintainer/run_tests.sh
-```
+  * Test if the distribution (MDAnalysis and MDAnalysisTests) builds successfully and run [[UnitTests]]
   * Fix code so that all tests are passed (except for known failures). Note that if you worked on any of the **[Cython](http://cython.org/)** code then you should check that the new code was also compiled (monitor the output from `python setup.py build`).
 
 > <font size='1'>
@@ -72,7 +66,6 @@ Releases should exist on the _master_ branch:
 ```
 # MDAnalysis
 cd package
-rm -f setup.cfg
 python setup.py sdist
 
 # MDAnalysisTests
@@ -129,25 +122,29 @@ twine upload -r pypi dist/MDAnalysis-0.16.2.tar.gz
 ## Update/create a release page on the wiki ##
 Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (using the [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) as a reference). Also add it to the [Release Notes](Release-Notes).
 
-## Update docs on PyPI ##
-Since 0.7.4 there's also a [MDAnalysis page on PyPi](http://pypi.python.org/pypi/MDAnalysis/) (the Python Package Index).
+## Update docs  ##
+The docs for a release are displayed at https://www.mdanalysis.org/docs/. They exist in their own repository. Currently, the master docs are still built manually:
+```
+git checkout master && git pull
+pip install package/
+pip install testsuite/
+cd package && python setup.py build_sphinx
+cd ..
 
-For full releases we have the documentation at http://packages.python.org/MDAnalysis/ . It is updated by building and then _zipping_ the html docs and uploading manually:
+# You need a OAUTH token that gives commit access to the MDAnalysis/docs repo
+export GH_TOKEN=<secret>
+
+./maintainer/deploy_master_docs.sh
 ```
-cd package/doc/sphinx
-make html
-cd ../html
-zip -r ../pypidoc.zip *
-```
-Then _upload documentation_ (the file `pypidoc.zip`) via the [MDAnalysis: Edit](http://pypi.python.org/pypi?%3Aaction=pkg_edit&name=MDAnalysis) page.
 
 ## Update release on anaconda ##
+conda packages are built on conda-forge.
 
-Update the release version and build the package in one vagrant box from [this repo](https://github.com/kain88-de/vagrant-manylinux-template).
+Update the forks of the feedstocks under MDAnalysis GitHub org. Then update the metadata as necessary.
 
-```
-anaconda upload -u MDAnalysis /path/to/build/package/mdanalysis-version-py27_0.tar.bz
-```
+1. Create a PR from https://github.com/MDAnalysis/mdanalysis-feedstock for https://github.com/conda-forge/mdanalysis-feedstock
+2. Create a PR from https://github.com/MDAnalysis/mdanalysistests-feedstock to https://github.com/conda-forge/mdanalysistests-feedstock
+
 
 # Test data #
 
