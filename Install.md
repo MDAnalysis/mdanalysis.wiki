@@ -1,16 +1,16 @@
-MDAnalysis is supported on
+MDAnalysis is supported on Python 2.7.x and Python 3.4+ under
 - **Linux**
 - **Mac OS X**
+- **Windows** (only Python 3.4+)
 
 and the instructions below are for supported operating systems.
-
-However, some users also had success with installing on Windows. This is not currently officially supported but hints on how to make it work are listed under [[MDAnalysis on Windows]].
 
 # Installing MDAnalysis #
 To install the latest stable release, use [pip](http://www.pip-installer.org/en/latest/index.html):
 ```
 pip install MDAnalysis
 ```
+(For Windows notes see [[MDAnalysis on Windows]].)
 To run the test cases and examples, also install the [unit tests](UnitTests) (about 40 MiB in size):
 ```
 pip install MDAnalysisTests
