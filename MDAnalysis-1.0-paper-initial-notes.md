@@ -56,8 +56,9 @@ Dealing with MD data in a unified is the core task in MDAnalysis, therefore we s
       - download from PDB with `fetch_mmtf()`
     - possibly some benchmarks on reading/writing?
 - selection writers (brief)
-- auxiliaries
-- on-the-fly transformations
+- **augmenting trajectories**
+  - auxiliaries
+  - on-the-fly transformations
 
 #### Atom selection and working with AtomGroups
 
