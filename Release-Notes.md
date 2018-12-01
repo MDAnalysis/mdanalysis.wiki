@@ -1,15 +1,40 @@
-Release notes for each release of MDAnalysis are linked below:
+Release notes for each release of MDAnalysis are linked below. MDAnalysis uses [semantic versioning](https://semver.org/), i.e., the release numbers indicate the severity and impact of changes to the code.
+
+# 0.19.x
+* [[0.19.2|ReleaseNotes0192]]
+* [[0.19.1|ReleaseNotes0191]]
+* [[0.19.0|ReleaseNotes0190]]
+
+# 0.18.x
 * [[0.18.0|ReleaseNotes0180]]
+
+# 0.17.x
 * [[0.17.0|ReleaseNotes0170]]
+
+# 0.16.x
 * [[0.16.2|ReleaseNotes0162]]
 * [[0.16.1|ReleaseNotes0161]]
 * [[0.16.0|ReleaseNotes0160]]
+
+# 0.15.x
 * [[0.15.0|ReleaseNotes0150]]
+
+# 0.14.x
 * [[0.14.0|ReleaseNotes0140]]
+
+# 0.13.x
 * [[0.13.0|ReleaseNotes0130]]
+
+# 0.12.x
 * [[0.12.1|ReleaseNotes0121]]
 * [[0.12.0|ReleaseNotes0120]]
+
+# 0.11.x
 * [[0.11.0|ReleaseNotes0110]]
+
+# Pre 0.11.x
+(The API changed in many incompatible ways between 0.10.0 and 0.11.0 so pre-0.11.x MDAnalysis behaves different in many ways. The `ten2eleven` fixer tool can help to [[migrate old MDAnalysis scripts|Migrating-MDAnalysis-code-with-ten2eleven.py]].)
+
 * [[0.10.0|ReleaseNotes0100]]
 * [[0.9.2|ReleaseNotes092]]
 * [[0.9.1|ReleaseNotes091]]
