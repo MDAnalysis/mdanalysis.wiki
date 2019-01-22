@@ -1,18 +1,19 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2016" alt="Google Summer of Code 2018" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
 
-MDAnalysis is hosting  **[Google Summer of Code 2018](https://developers.google.com/open-source/gsoc/) students**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2019](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
-Start by reading the [MDAnalysis GSoC blog post](http://www.mdanalysis.org/2017/03/02/gsoc2017/) and then come back here.
+Start by reading the [MDAnalysis GSoC blog post](UPDATE_ME) and then come back here.
 
-The application window opens on **March 12, 2018 at 12:00 (PDT)** and closes on **March 27, 2018**.
+The application window opens on  **March 25, 2019** and closes on **April 9, 2019** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
+
 
 # Eligibility
-Eligibility requirements are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
+[Eligibility requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
 * You must be at least 18 years of age.
-* You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited) (or have accepted an offer to attend an eligible college or university stating for a semester/grading period starting on or before April 23, 2018).
+* You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited).
 * You must be eligible to work in the country you will reside in during the program.
 * You have not already been accepted as a Student in GSoC more than once.
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
@@ -23,31 +24,30 @@ You are more than welcome to contact us before submitting your application, we w
 
 So if you want to introduce yourself, discuss ideas or your application feel free to write a mail to either the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list or the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list.
 
-# Project Ideas 2018
+# Project Ideas 2019
+[Project Ideas](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
 
-[Project Ideas](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2018-Project-Ideas)
 
 **Previous Years**
 
-[Project Ideas 2017](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
-
-[Project Ideas 2016](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
+- [Project Ideas 2018](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2018-Project-Ideas)
+- [Project Ideas 2017](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
+- [Project Ideas 2016](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
 
 # Who are we?
 
-The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, professors and researchers actively using this software.
+The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](http://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC student) agrees to follow the [Code of Conduct](http://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC student) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
 
 ## Available mentors
 
-The following devs have expressed interest in mentoring for GSoC:
+The following devs have expressed interest in mentoring for GSoC in 2019:
 
-- [Manuel](https://github.com/mnmelo)
 - [Richard](https://github.com/richardjgowers)
 - [Jonathan](https://github.com/jbarnoud)
-
+- [Oliver](https://github.com/orbeckst)
 
 # Am I experienced enough?
 
@@ -60,7 +60,7 @@ At the same time if you have experience with our tools (such as Python or Cython
 
 # Our Expectations from Students
 
-We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC student for MDAnalysis you agree to obey and uphold our [Code of Conduct](http://www.mdanalysis.org/pages/conduct/).
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC student for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
 
 **Communication**
 
@@ -88,15 +88,12 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
-### Requirements for an Application
 <!--
-We are a taking part in GSoC as under the [Python software foundation](https://www.python.org/psf/) umbrella. This means next to the 
-requirements listed here the [requirements of the PSF](https://wiki.python.org/moin/SummerOfCode/2016#How_do_I_Apply.3F) apply.
+### Requirements for an Application
 
-- Introduce yourself on the [mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Tell us what you plan to work on during 
-   the summer or what you have already done with MDAnalysis
+- Introduce yourself on the [mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Tell us what you plan to work on during  the summer or what you have already done with MDAnalysis
 - Checkout the source and run the tests from the source code (If you don't manage to setup the virtual environment don't be embarrassed to ask for help)
-- Work through the [tutorial](http://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
+- Work through the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
 - Author at least one commit in the MDAnalysis develop branch. For instance, you could
   * fix an [easy bug](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy)
   * write a new test
@@ -104,6 +101,7 @@ requirements listed here the [requirements of the PSF](https://wiki.python.org/m
 
   Talk to us on the [mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you need suggestions.
 -->
+
 ### Close an issue of MDAnalysis
 
 You must have *at least one commit in the development branch of
@@ -123,8 +121,6 @@ development environment.
 
 We require that all of our students have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
-A good example for this is the project to port MDAnalysis to python 3. Here each extension and submodule give a natural sub project that you can tackle one after the other. For other it might not be that easy to find suitable sub-tasks but you can always ask us on the mailing list for help.
-
 During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull request will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
 
 Since this is a hard requirement we as mentors will also have an eye on that and check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
@@ -143,4 +139,4 @@ To get a feeling for the code and get some experience with our code you can go a
 
 [easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
 [dev-guide]: https://github.com/MDAnalysis/mdanalysis/wiki/Guide-for-Developers
-[mailing list]: {{site.mailinglists.developer.url}}
+[mailing list]: https://groups.google.com/forum/#!forum/mdnalysis-discussion
