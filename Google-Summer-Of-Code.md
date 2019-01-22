@@ -5,7 +5,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2019](https://summerofcode.withg
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
-Start by reading the [MDAnalysis GSoC blog post](UPDATE_ME) and then come back here.
+<!-- Start by reading the [MDAnalysis GSoC blog post](UPDATE_ME) and then come back here. -->
 
 The application window opens on  **March 25, 2019** and closes on **April 9, 2019** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
 
