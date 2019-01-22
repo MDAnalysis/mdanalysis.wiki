@@ -1,4 +1,4 @@
-img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2019" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2019" align="right"/>
 A list of projects ideas for [[Google Summer of Code 2019|Google-Summer-Of-Code]].
 
 The currently proposed projects are:
