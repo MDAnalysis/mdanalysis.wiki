@@ -48,6 +48,7 @@ The following devs have expressed interest in mentoring for GSoC in 2019:
 - [Richard](https://github.com/richardjgowers)
 - [Jonathan](https://github.com/jbarnoud)
 - [Oliver](https://github.com/orbeckst)
+- [Micaela](https://github.com/micaela-matta)
 
 # Am I experienced enough?
 
