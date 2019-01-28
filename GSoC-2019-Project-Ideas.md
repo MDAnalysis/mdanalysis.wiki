@@ -5,7 +5,7 @@ The currently proposed projects are:
 
 1. Implement Cython Ascii parsers
 2. Periodic boundary handling
-3. ???
+3. Implement support for the TNG format
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://developers.mdanalysis.org).
 
@@ -39,3 +39,12 @@ This project would be a good way to build skills in:
  - Dealing with 3 dimensional position data
  - Writing numerical Cython functions
  - Test driven development
+
+## Implement support for the TNG format
+
+The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. MDAnalysis, however, cannot read or write TNG files. We started to work on the bases of that support with the PyTNG library, but most of the work remains to be done.
+
+This project would be a good way to build skills in:
+  - Connecting a C library to python using Cython
+  - Dealing with binary file formats
+  - Test driven development
