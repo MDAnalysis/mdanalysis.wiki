@@ -10,7 +10,7 @@ Labels: python, molecular dynamics, analysis, DCD, CHARMM, LAMMPS, NAMD, Gromacs
 [[Install]]  
 [[Release Notes|Release Notes]]  
 [[Guide for Developers|Guide-for-Developers]]  
-[[Google Summer of Code|Google-Summer-of-Code]]
+[[Google Summer of Code|Google-Summer-of-Code]]  
 [[Google Season of Docs|Google-Season-of-Docs]]
 
 [Code of Conduct](https://www.mdanalysis.org/pages/conduct)
