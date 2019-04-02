@@ -5,9 +5,19 @@ MDAnalysis is supported on Python 2.7.x and Python 3.4+ under
 
 and the instructions below are for supported operating systems.
 
+If you have questions with the installation, please ask on the [mdnalysis-discussion mailing list](http://groups.google.com/group/mdnalysis-discussion).
+
 # Installing MDAnalysis #
-To install the latest stable release, use [pip](http://www.pip-installer.org/en/latest/index.html):
+## Anaconda
+Install the current anaconda package according to the [conda docs](https://docs.continuum.io/anaconda/install):
+
+```bash
+conda install -c conda-forge mdanalysis mdanalysistests
 ```
+
+## pip 
+To install the latest stable release, use [pip](http://www.pip-installer.org/en/latest/index.html):
+```bash
 pip install MDAnalysis
 ```
 (For Windows notes see [[MDAnalysis on Windows]].)
@@ -15,7 +25,7 @@ To run the test cases and examples, also install the [unit tests](UnitTests) (ab
 ```
 pip install MDAnalysisTests
 ```
-If you have questions with the installation, please ask on the [mdnalysis-discussion mailing list](http://groups.google.com/group/mdnalysis-discussion).
+
 
 # Other ways to install #
 * [Installing from binary packages](Installing-from-binary-packages)
