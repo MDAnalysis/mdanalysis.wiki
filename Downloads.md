@@ -5,6 +5,10 @@ Releases are also made available on the [Github releases page](https://github.co
 
 Alternatively, clone the [MDAnalysis git repository](http://code.google.com/p/mdanalysis/source/checkout) and take the _master_ branch.
 
+## Anaconda
+* [conda-forge/mdanalysis](http://anaconda.org/conda-forge/mdanalysis)
+* [conda-forge/mdanalysistests](http://anaconda.org/conda-forge/mdanalysistests)
+
 ## Binary distributions ##
 <!-- 
 We provide binary packages (deb, rpm) for
