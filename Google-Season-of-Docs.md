@@ -21,6 +21,7 @@ NumFocus will apply as an umbrella org for Google Season of Docs. MDAnalysis is 
 
    - MDAnalysis has continually participated in GSoC since 2016 (first under the PSF and then under the NumFOCUS umbrella). We mentored 5 students so far who all successfully completed the program and all contributed useful features to the project (2018 (2 students, see [Release 0.19.x](https://www.mdanalysis.org/2018/12/01/release-0.19.x/), 2017 (1 student, see [Release 0.17.0](https://www.mdanalysis.org/2018/01/30/release-0.17.0/), 2016 (2 students, see [release 0.16.0](https://www.mdanalysis.org/2017/04/10/release-0.16.0/))). 
    - Our mentors have experience in introducing students to the code base and know how to explain the scientific motivation for the project to students who are not involved in molecular simulations. The latter is important for GSoD because a technical writer needs to understand what motivates our users and what they are looking for. We will teach the writer how to use MDAnalysis (with the help of our [basic tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/), our [Workshop materials](https://www.mdanalysis.org/WorkshopHackathon2018/) and [example Jupyter notebooks](http://nbviewer.jupyter.org/github/MDAnalysis/binder-notebook/tree/master/notebooks/) (also available as [live binder notebooks](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks)) so that she or he is in a better position to evaluate existing examples and collaborate with the developers to develop better examples. We know how important it is to maintain ongoing communication and will be responsive via issue tracker/email/zoom teleconference.
+   - We know that new developers need to have some guidelines on what the rules are that everyone else follows. We have been creating [developer documentation](https://github.com/MDAnalysis/mdanalysis/wiki/Guide-for-Developers) on the [wiki](https://github.com/MDAnalysis/mdanalysis/wiki), including the [Code Style Guide](https://github.com/MDAnalysis/mdanalysis/wiki/Style-Guide) and [Documentation Guidelines](https://github.com/MDAnalysis/mdanalysis/wiki/WritingDocumentation), which also describe how to build and preview the documentation.
 
 ## Project ideas
 Please fill out your ideas list describing in some detail the project(s) that you envision a technical writer could work on during the program:
@@ -28,6 +29,24 @@ Similar to GSoC, the quality of the ideas list will matter most in terms of whet
 Empty .md docs have been created already; find your project's here: https://github.com/numfocus/gsod/tree/master/2019 
 Remember: most likely, the writer you get will initially not be familiar with your project. You will need to teach them the basics to use it and start the documentation work. Keep this in mind when composing your ideas list.
 Google provides examples of ideas in the instructions: https://developers.google.com/season-of-docs/docs/project-ideas
-Timeline
 
+Feedback from our users indicates that they like to use MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html)  are generally cited as excellent examples of documentation. 
+
+1. [restructure docs for user-friendliness](https://github.com/MDAnalysis/mdanalysis/issues/1175): 
+   1. introduction with examples (more like a tutorial)
+   2. API docs (similar to the current docs at https://www.mdanalysis.org/docs/)
+   3. developer docs (notes for developers, can be technical/arcane)
+2. improve tutorials
+   - split https://www.mdanalysis.org/MDAnalysisTutorial/ into introductory and intermediate level and extend as necessary
+   - add tutorials that include the notebooks from https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks via the [nbsphinx](https://nbsphinx.readthedocs.io/en/0.4.2/) extension
+3. short *Howto* mini-tutorials
+   - developers need to identify a small number of "FAQ" cases that would make for good small self-contained Howto
+   - examples
+     - B-factor coloring
+     - PDB file manipulation (e.g. adding ChainIDs)
+     - selections with updating AtomGroups
+     - trajectory conversion
+     - RMSD analysis
+     - RMSF analysis
+     - dihedral analysis
 
