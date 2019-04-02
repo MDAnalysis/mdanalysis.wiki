@@ -1,11 +1,10 @@
 ### Project Information
 [About](https://www.mdanalysis.org/about/)       
 [GNU GPL v2 code license](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)  
-Labels: python, molecular dynamics, analysis, DCD, CHARMM, LAMMPS, NAMD, Gromacs, computer simulation, atoms, coordinates, trajectory, XTC, Library, object-oriented  
 [Core Developers](https://github.com/orgs/MDAnalysis/teams/coredevs)
 
 ### Essentials ###
-[Code of Conduct](https://www.mdanalysis.org/pages/conduct) 
+[Code of Conduct](https://www.mdanalysis.org/pages/conduct)   
 [[Downloads]]  
 [[Install]]  
 [[Release Notes|Release Notes]]  
