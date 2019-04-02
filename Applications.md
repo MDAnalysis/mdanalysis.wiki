@@ -30,11 +30,11 @@ Each application should come with documentation that explains how to use it afte
 
 # Developer information #
 
-The **applications/** top level directory of the MDAnalysis repository contains self-contained Python packages that make use of MDAnalysis as their primary dependency. Each package should be installable on its own but make use of dependency mechanisms to automatically install MDAnalysis (and other required packages).
+An "application" is a self-contained Python package that make use of MDAnalysis as their primary dependency. Each package should be installable on its own but make use of dependency mechanisms to automatically install MDAnalysis (and other required packages).
 
 The idea is that an interested user can easily install a particular application without having to worry too much about MDAnalysis itself.
 
-As a developer, you should pick a good name and store your complete package in a directory of that name. Typically, you will be only one working on this directory but because of the open source nature of the whole MDAnalysis project, other users might also start contributing. It is up to you to communicate with users on how to coordinate development.
+As a developer, you should pick a good name and store your complete package in a repository of that name. You can create a repository under the MDAnalysis org. Typically, you will be only one working on this repository but because of the open source nature of the whole MDAnalysis project, other users might also start contributing. It is up to you to communicate with users on how to coordinate development.
 
 Each application should contain
 
@@ -45,8 +45,9 @@ Each application should contain
     * usage information and an example
     * data to execute the example
     * citation information (if applicable)
+  a LICENSE file; note that your license *must be compatible with GPL v2* (or GPL v3 if you choose to use MDAnalysis under GPL v3).
 
 If you want your application hosted with MDAnalysis then get in touch
 on the [developer mailing list](https://groups.google.com/forum/?fromgroups#!forum/mdnalysis-devel).
 
-Source code tarballs and possibly egg archives can be hosted on the download page. Adding the application to the [Python Package Index (PyPi)](https://pypi.python.org/pypi) is encouraged.
+Adding the application to the [Python Package Index (PyPi)](https://pypi.python.org/pypi) is encouraged.
