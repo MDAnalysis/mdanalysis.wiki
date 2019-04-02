@@ -5,7 +5,7 @@ Labels: python, molecular dynamics, analysis, DCD, CHARMM, LAMMPS, NAMD, Gromacs
 [Core Developers](https://github.com/orgs/MDAnalysis/teams/coredevs)
 
 ### Essentials ###
-[Code of Conduct](https://www.mdanalysis.org/pages/conduct)
+[Code of Conduct](https://www.mdanalysis.org/pages/conduct) 
 [[Downloads]]  
 [[Install]]  
 [[Release Notes|Release Notes]]  
