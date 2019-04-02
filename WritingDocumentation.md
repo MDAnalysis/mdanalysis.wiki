@@ -20,13 +20,13 @@ See also
 <!-- markdown-toc end -->
 
 MDAnalysis has a lot of documentation in the Python doc strings. In the Python interpreter one can simply say
-```
+```python
   import MDAnalysis
   help(MDAnalysis)
   help(MDAnalysis.Universe)
 ```
 In `ipython` one can use the question mark operator
-```
+```python
   MDAnalysis.Universe?
 ```
 Interactive use is not always convenient, though, and hence [Issue 26](http://issues.mdanalysis.org/26) called for proper documentation.
@@ -134,7 +134,7 @@ As outlined in the [[Style Guide|Style-Guide#writing-docstrings]], we use [NumPy
   to reference the first name. In that case you have to split the names across
   multiple lines. See below for an example
 
-  ```
+  ```reST
   Parameters
   ----------
   n_atoms, n_residues : int
@@ -143,18 +143,18 @@ As outlined in the [[Style Guide|Style-Guide#writing-docstrings]], we use [NumPy
 
 ## Mathematics ##
 We are using MathJax with sphinx so you can write LaTeX code in math tags, e.g.
-```
+```reST
 #<SPACE if there is text above equation>
 .. math::
    e^{i\pi} = -1
 ```
 or inline
-```
+```reST
 We make use of the identity :math:`e^{i\pi} = -1` to show...
 ```
 
 Note that you should _always_ make doc strings with math code **raw** python strings **by prefixing them with the letter "r"**:
-```
+```python
 def rotate(self, R):
     r"""Apply a rotation matrix *R* to the selection's coordinates.
 
@@ -178,12 +178,12 @@ In order to **generate the documentation**, one has to have [sphinx](http://sphi
 
 ## Running sphinx #####
 Then one generates the html docs with
-```
+```bash
 python setup.py build_sphinx -E
 ```
 This generates and updates the files in `doc/html`.
 If the above command fails with an `ImportError`, run
-```
+```bash
 python setup.py build_ext --inplace
 ```
 and retry.
