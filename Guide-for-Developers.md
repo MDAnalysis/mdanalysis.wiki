@@ -32,7 +32,10 @@ For maintainers/release managers
 * [Preparing a release](PreparingReleases)
 * [Semantic Versioning](SemanticVersioning)
 
-
+## Continuous integration
+Notes on configuring our CI providers.
+* [Travis CI](Travis-CI)
+* [AppVeyor](AppVeyor)
 
 ## Website and repository management ##
 * [OAuth tokens for doc deployment](OAuth-tokens-for-doc-deployment)
