@@ -30,6 +30,10 @@ Empty .md docs have been created already; find your project's here: https://gith
 Remember: most likely, the writer you get will initially not be familiar with your project. You will need to teach them the basics to use it and start the documentation work. Keep this in mind when composing your ideas list.
 Google provides examples of ideas in the instructions: https://developers.google.com/season-of-docs/docs/project-ideas
 
+The list of ideas for GSoD is maintained at https://github.com/numfocus/gsod/blob/master/2019/MDAnalysis_ideas_list.md (perform a PR). 
+
+----
+
 Feedback from our users indicates that they like to use MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html)  are generally cited as excellent examples of documentation. 
 
 1. [restructure docs for user-friendliness](https://github.com/MDAnalysis/mdanalysis/issues/1175): 
