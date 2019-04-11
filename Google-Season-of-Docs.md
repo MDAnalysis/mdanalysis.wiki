@@ -38,6 +38,7 @@ Feedback from our users indicates that they like to use MDAnalysis but wished th
 
 1. [restructure docs for user-friendliness](https://github.com/MDAnalysis/mdanalysis/issues/1175): 
    1. introduction with examples (more like a tutorial)
+   2. refactor docs away from how the source code is organised, into how the user interacts with the code (https://github.com/MDAnalysis/mdanalysis/pull/1827)
    2. API docs (similar to the current docs at https://www.mdanalysis.org/docs/)
    3. developer docs (notes for developers, can be technical/arcane)
 2. improve tutorials
@@ -53,4 +54,8 @@ Feedback from our users indicates that they like to use MDAnalysis but wished th
      - RMSD analysis
      - RMSF analysis
      - dihedral analysis
-
+4. more diagrams (pictures) on how different coordinate calculations are organised.
+   - eg difference between distance_array and self_distance_array
+   - how calc_bonds works
+   - how periodic boundaries work
+   - (time permitting) how specific analysis classes work, eg a hydrogen bond, rmsd etc..
