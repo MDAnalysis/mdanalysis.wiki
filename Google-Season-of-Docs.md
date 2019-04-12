@@ -85,7 +85,7 @@ We also want to **include more diagrams, pictures, and graphs** to make clearer 
 
 ### How-to Library
 
-We wand to create a library of short *how-tos* (mini-tutorials) that quickly show to obtain a specific result. The ideal format are Jupyter Notebooks with runnable code. We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
+We wand to create a library of short *how-tos* (mini-tutorials) that quickly demonstrate how to obtain a specific result. The ideal format are Jupyter Notebooks with runnable code. We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
 
 1. Developers need to identify a small number of *FAQ* cases that would make for good small self-contained how-tos
 2. Initial selection of examples
