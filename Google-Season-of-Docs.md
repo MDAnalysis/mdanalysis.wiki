@@ -83,11 +83,11 @@ For this and other documents we want to start adding example Jupyter notebooks (
 
 We also want to **include more diagrams, pictures, and graphs** to make clearer what the relationships between different parts of the code are and what output might look like.
 
-### Howto Library
+### How-to Library
 
-We wand to create a library of short *HowTos* (mini-tutorials) that quickly show to obtain a specific result. The ideal format are Jupyter Notebooks with runnable code. We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
+We wand to create a library of short *how-tos* (mini-tutorials) that quickly show to obtain a specific result. The ideal format are Jupyter Notebooks with runnable code. We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
 
-1. Developers need to identify a small number of *FAQ* cases that would make for good small self-contained HowTos
+1. Developers need to identify a small number of *FAQ* cases that would make for good small self-contained how-tos
 2. Initial selection of examples
      - B-factor coloring
      - PDB file manipulation (e.g., adding ChainIDs)
@@ -97,7 +97,7 @@ We wand to create a library of short *HowTos* (mini-tutorials) that quickly show
      - RMSF analysis
      - dihedral analysis
 3. Jupyter notebooks need to be written that solve these problems. These notebooks should use example data and should be executable on binder. They can use either data files from MDAnalysisTests or MDAnalysisData.
-4. For each case, a short HowTo document (in restructured text and processed with sphinx) needs to be written that 
+4. For each case, a short how-to document (in restructured text and processed with sphinx) needs to be written that 
    - links to installation instructions and introductory tutorials (basically: all the things one needs to know)
    - integrates the notebook in the documentation via the [nbsphinx](https://nbsphinx.readthedocs.io/en/0.4.2/) extension so that there's no need to leave the docs and switch to a notebook viewer.
 
