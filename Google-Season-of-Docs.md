@@ -47,6 +47,13 @@ __Project name:__ Make it easy for new users to analyze _their_ data
 
 __Description:__ MDAnalysis is a Python library that provides an abstract and object-oriented interface to data from particle-based simulations (primarily molecular dynamics simulations), which are widely used for simulating diverse systems such as the interaction of drugs with biomolecules or new materials. MDAnalysis is widely used in the scientific community and is written by scientists for scientists. Feedback from our users indicates that they like using MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html) are generally cited as excellent examples of documentation and, taking these as examples, we would like to improve our documentation to make it more accessible and more immediately useful for new users. 
 
+At the moment, the primary sources of information for users are
+- the package documentation https://www.mdanalysis.org/docs
+- the [basic tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)
+- [example Jupyter notebooks](http://nbviewer.jupyter.org/github/MDAnalysis/binder-notebook/tree/master/notebooks/) (also available as [live binder notebooks](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks))
+- [Workshop materials](https://www.mdanalysis.org/WorkshopHackathon2018/)
+- two [videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos) from conference presentations
+
 We identified four areas for improvement (in rank order of priority):
 
 ### Restructure docs
