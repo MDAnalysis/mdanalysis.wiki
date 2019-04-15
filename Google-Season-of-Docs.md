@@ -41,7 +41,9 @@ __website:__ https://www.mdanalysis.org/
 
 __repository:__ https://github.com/MDAnalysis/mdanalysis
 
-__email:__ mdnalysis-devel@googlegroups.com
+__email:__ <mdnalysis-devel@googlegroups.com> (all developers)
+
+__mentors:__ Oliver Beckstein <orbeckst@gmail.com> (primary contact) and Richard Gowers (<richardjgowers@gmail.com>)
 
 __Project name:__ Make it easy for new users to analyze _their_ data  
 
@@ -94,9 +96,16 @@ For this and other documents we want to start adding example Jupyter notebooks (
 
 We also want to **include more diagrams, pictures, and graphs** to make clearer what the relationships between different parts of the code are and what output might look like.
 
+-----
+The project suggestions below will _not be included_ in the first proposal so that we can focus on our two initial priorities and present a stronger proposal.
+-----
+
 ### How-to Library
 
-We wand to create a library of short *how-tos* (mini-tutorials) that quickly demonstrate how to obtain a specific result. The ideal format are Jupyter Notebooks with runnable code. We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
+We want to create a library of short *how-tos* (mini-tutorials) that quickly demonstrate how to obtain a specific result. 
+The ideal format are Jupyter Notebooks with runnable code but reading notebooks can be cumbersome on the web. Therefore, the notebooks will be integrated with normal documentation in restructured text.
+
+We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
 
 1. Developers need to identify a small number of *FAQ* cases that would make for good small self-contained how-tos
 2. Initial selection of examples
@@ -108,9 +117,10 @@ We wand to create a library of short *how-tos* (mini-tutorials) that quickly dem
      - RMSF analysis
      - dihedral analysis
 3. Jupyter notebooks need to be written that solve these problems. These notebooks should use example data and should be executable on binder. They can use either data files from MDAnalysisTests or MDAnalysisData.
-4. For each case, a short how-to document (in restructured text and processed with sphinx) needs to be written that 
+4. For each case, a short how-to document needs to be written  (in restructured text and processed with sphinx) that 
    - links to installation instructions and introductory tutorials (basically: all the things one needs to know)
    - integrates the notebook in the documentation via the [nbsphinx](https://nbsphinx.readthedocs.io/en/0.4.2/) extension so that there's no need to leave the docs and switch to a notebook viewer.
+
 
 ### Background and Algorithms
 
