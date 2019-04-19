@@ -1,65 +1,17 @@
-NumFocus will apply as an umbrella org for Google Season of Docs. MDAnalysis is interested in the program. As part of the NumFocus application we need to contribute the following (by April 14).
+MDAnalysis is applying for Google's [Google Season of Docs](https://developers.google.com/season-of-docs/) 2019. For the "big picture" overview see our [GSoD blog post](https://www.mdanalysis.org/blog/) (TODO) and a separate page for the other [GSoD 2019 application materials](GSoD-application-2019). _This_ page lists our project ideas for 2019. 
 
-# Deadlines
-* NumFocus: April 14
-* https://developers.google.com/season-of-docs/docs/timeline
+## Motivation
 
-## MDAnalysis contribs to NumFOCUS proposal
+MDAnalysis is a Python library that provides an abstract and object-oriented interface to data from particle-based simulations (primarily molecular dynamics simulations), which are widely used for simulating diverse systems such as the interaction of drugs with biomolecules or new materials. MDAnalysis is widely used in the scientific community and is written by scientists for scientists. Feedback from our users indicates that they like using MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html) are generally cited as excellent examples of documentation and, taking these as examples, we would like to improve our documentation to make it more accessible and more immediately useful for new users. 
 
-1. List previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, please mention this. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs.
-   - We have not had any technical writers work on the MDAnalysis docs.
-
-2. Summarize your project's approach to documentation work: How does new documentation get written? How does existing documentation get reviewed and/or updated? How are documentation tasks shared among contributors? Is there anyone in the project in charge of documentation?
-   - Developers write Python doc strings (API docs) and, where applicable, module-level overview and example docs.
-   - During code review on a pull request, docs are also reviewed.
-   - Docs are updated when code is updated or in response to user comments. Missing or outdated docs are logged on the [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and tagged with the [Component-Docs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3AComponent-Docs) label.
-   - API docs are reasonably complete because developers have to write them for all public-facing code according to our [documentation guidelines](https://github.com/MDAnalysis/mdanalysis/wiki/WritingDocumentation#guidelines). PRs are not merged without docs.
-   - Documentation writers should follow the [Writing Documentation](https://github.com/MDAnalysis/mdanalysis/wiki/WritingDocumentation) style guide and rules.
-   - Core developers share the responsibility for the documentation.
-
-3. Let us know whether you have participated in GSoC before. If yes, describe your achievements in that program and explain how this experience may influence the way you work in Season of Docs.
-   - MDAnalysis has continually participated in GSoC since 2016 (first under the PSF and then under the NumFOCUS umbrella). We mentored 5 students so far who all successfully completed the program and all contributed useful features to the project (2018: 2 students, see [Release 0.19.x](https://www.mdanalysis.org/2018/12/01/release-0.19.x/); 2017: 1 student, see [Release 0.17.0](https://www.mdanalysis.org/2018/01/30/release-0.17.0/); 2016: 2 students, see [release 0.16.0](https://www.mdanalysis.org/2017/04/10/release-0.16.0/)). 
-   - Our mentors have experience in introducing students to the code base and know how to explain the scientific motivation for the project to students who are not involved in molecular simulations. The latter is important for GSoD because a technical writer needs to understand what motivates our users and what they are looking for. We will teach the writer how to use MDAnalysis (with the help of our [basic tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/), our [Workshop materials](https://www.mdanalysis.org/WorkshopHackathon2018/) and [example Jupyter notebooks](http://nbviewer.jupyter.org/github/MDAnalysis/binder-notebook/tree/master/notebooks/) (also available as [live binder notebooks](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks)) so that she or he is in a better position to evaluate existing examples and collaborate with the developers to develop better examples. We know how important it is to maintain ongoing communication and will be responsive via issue tracker/email/zoom teleconference.
-   - We know that new developers need to have some guidelines on what the rules are that everyone else follows. We have therefore created a [developer documentation](https://github.com/MDAnalysis/mdanalysis/wiki/Guide-for-Developers) on the [wiki](https://github.com/MDAnalysis/mdanalysis/wiki), including the [Code Style Guide](https://github.com/MDAnalysis/mdanalysis/wiki/Style-Guide) and [documentation guidelines](https://github.com/MDAnalysis/mdanalysis/wiki/WritingDocumentation), which also describe how to build and preview the documentation.
-
-## Project ideas
-Please fill out your ideas list describing in some detail the project(s) that you envision a technical writer could work on during the program:
-Similar to GSoC, the quality of the ideas list will matter most in terms of whether we are accepted. We recommend you focus on one or two ideas and give detailed information on them. 
-Empty .md docs have been created already; find your project's here: https://github.com/numfocus/gsod/tree/master/2019 
-Remember: most likely, the writer you get will initially not be familiar with your project. You will need to teach them the basics to use it and start the documentation work. Keep this in mind when composing your ideas list.
-Google provides examples of ideas in the instructions: https://developers.google.com/season-of-docs/docs/project-ideas
-
-The list of ideas for GSoD is maintained at https://github.com/numfocus/gsod/blob/master/2019/MDAnalysis_ideas_list.md (perform a PR). 
-
-----
-
-__Name:__ MDAnalysis
-
-__Description:__ Scientific Python library for the analysis of molecular dynamics simulations in biophysics, chemistry, materials sciences.
-
-__website:__ https://www.mdanalysis.org/
-
-__repository:__ https://github.com/MDAnalysis/mdanalysis
-
-__email:__ <mdnalysis-devel@googlegroups.com> (all developers)
-
-__mentors:__ Oliver Beckstein <orbeckst@gmail.com> (primary contact) and Richard Gowers (<richardjgowers@gmail.com>)
-
-__Project name:__ Make it easy for new users to analyze _their_ data  
-
-__Description:__ MDAnalysis is a Python library that provides an abstract and object-oriented interface to data from particle-based simulations (primarily molecular dynamics simulations), which are widely used for simulating diverse systems such as the interaction of drugs with biomolecules or new materials. MDAnalysis is widely used in the scientific community and is written by scientists for scientists. Feedback from our users indicates that they like using MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html) are generally cited as excellent examples of documentation and, taking these as examples, we would like to improve our documentation to make it more accessible and more immediately useful for new users. 
-
-At the moment, the primary sources of information for users are
-- the package documentation https://www.mdanalysis.org/docs
-- the [basic tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)
-- the most recent scientific article on MDAnalysis: R. J. Gowers et al. _MDAnalysis: A Python package for the rapid analysis of molecular dynamics simulations._ _In_ S. Benthall and S. Rostrup, editors, _Proceedings of the 15th Python in Science Conference_, pages 98-105, Austin, TX, 2016. SciPy, doi:[10.25080/majora-629e541a-00e](https://doi.org/10.25080/majora-629e541a-00e).
-- [example Jupyter notebooks](http://nbviewer.jupyter.org/github/MDAnalysis/binder-notebook/tree/master/notebooks/) (also available as [live binder notebooks](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks))
-- [Workshop materials](https://www.mdanalysis.org/WorkshopHackathon2018/)
-- two [videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos) from conference presentations
+## Goal
+Our goal for GSoD is to **make it easy for new users to analyze _their_ data**. We want to accomplish this goal by
+1. providing a quick introduction to the essentials of using MDAnalysis through (1) overview documentation and (2) tutorials that address common areas of interest of users;
+2. connecting the introductory docs to the API docs so that users can easily learn and explore by themselves.  
 
 We identified two areas for improvement (in rank order of priority):
 
-### Restructure docs
+## Restructure docs
 
 We want to **restructure our docs for user-friendliness** [issue #1175](https://github.com/MDAnalysis/mdanalysis/issues/1175) and refactor docs away from how the source code is organized into how the user interacts with the code (started in [PR #1827](https://github.com/MDAnalysis/mdanalysis/pull/1827)). We envision a split into three major blocks:
 
@@ -75,7 +27,7 @@ The documentation is written in _restructured text_ and automatically processed 
 We would like to maintain the ability to automatically build the docs and continue working in the sphinx framework outlined above. A technical writer would be trained in working with our current development process where changes to this documentation would be handled like other changes to the code base. This means that the writer would use git for version control and submit pull requests to the GitHub repository. As part of the standard review process, the mentors (and other developers and community members) would give rapid feedback on the contribution of the writer. Once a PR is approved, it will be merged and the docs will be autogenerated and immediately available.
 
 
-### Improve and expand tutorials
+## Improve and expand tutorials
 
 We have one "official" [introductory tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) and [various other tutorials](https://www.mdanalysis.org/pages/learning_MDAnalysis/#tutorials) but it is initially confusing to new users what they should look at and it is too long. We need to provide a better "road map" for new users and clearly lay out tutorials for different levels and with clear learning goals. 
 
@@ -105,44 +57,14 @@ For this and other documents we want to start adding example Jupyter notebooks (
 
 We also want to **include more diagrams, pictures, and graphs** to make clearer what the relationships between different parts of the code are and what output might look like.
 
------
-The project suggestions below will _not be included_ in the first proposal so that we can focus on our two initial priorities and present a stronger proposal.
------
+## Background
 
-### How-to Library
+MDAnalysis is a Python library that provides an abstract and object-oriented interface to data from particle-based simulations (primarily molecular dynamics simulations), which are widely used for simulating diverse systems such as the interaction of drugs with biomolecules or new materials. MDAnalysis is widely used in the scientific community and is written by scientists for scientists. Feedback from our users indicates that they like using MDAnalysis but wished that the documentation were easier to read and had more examples. The docs for [scikit-learn](https://scikit-learn.org/stable/index.html) and the [PyTorch tutorials](https://pytorch.org/tutorials/index.html) are generally cited as excellent examples of documentation and, taking these as examples, we would like to improve our documentation to make it more accessible and more immediately useful for new users. 
 
-We want to create a library of short *how-tos* (mini-tutorials) that quickly demonstrate how to obtain a specific result. 
-The ideal format are Jupyter Notebooks with runnable code but reading notebooks can be cumbersome on the web. Therefore, the notebooks will be integrated with normal documentation in restructured text.
-
-We already have a few [example notebooks](https://github.com/MDAnalysis/binder-notebook/tree/master/notebooks) that can [run on Binder](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks) but we are not covering a sufficient range of examples, and examples might be outdated. Ideally we would regularly test if the notebooks still work.
-
-1. Developers need to identify a small number of *FAQ* cases that would make for good small self-contained how-tos
-2. Initial selection of examples
-     - B-factor coloring
-     - PDB file manipulation (e.g., adding ChainIDs)
-     - selections with updating AtomGroups
-     - trajectory conversion
-     - RMSD analysis
-     - RMSF analysis
-     - dihedral analysis
-3. Jupyter notebooks need to be written that solve these problems. These notebooks should use example data and should be executable on binder. They can use either data files from MDAnalysisTests or MDAnalysisData.
-4. For each case, a short how-to document needs to be written  (in restructured text and processed with sphinx) that 
-   - links to installation instructions and introductory tutorials (basically: all the things one needs to know)
-   - integrates the notebook in the documentation via the [nbsphinx](https://nbsphinx.readthedocs.io/en/0.4.2/) extension so that there's no need to leave the docs and switch to a notebook viewer.
-
-
-### Background and Algorithms
-
-Loosely connected to the introductory section of the tutorial, we would like to compile a more extensive and in-depth document on the algorithms and data structures. This would be more scholarly and could conceivably be expanded to a paper on fundamentals of analyzing molecular dynamics simulations. It would require more diagrams and graphs and more emphasis on citations. Topics to be included:
-
-1. algorithms for distance calculations, including treatment of periodic boundaries: difference between `distance_array` and `self_distance_array` as well as `capped_distance_array`; how `calc_bonds` works.
-2. Treatment of periodic boundaries in different contexts; wrapping/unwrapping of molecules
-3. algorithms for commonly performed analyses
-   - hydrogen bonds and hydrogen bond correlations
-   - RMSD
-   - RMSF
-   - contacts
-   - dihedrals and Ramachandran plots
-   - PCA
-   - radial distribution functions and volumetric densities
-
+At the moment, the primary sources of information for users are
+- the package documentation https://www.mdanalysis.org/docs
+- the [basic tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)
+- the most recent scientific article on MDAnalysis: R. J. Gowers et al. _MDAnalysis: A Python package for the rapid analysis of molecular dynamics simulations._ _In_ S. Benthall and S. Rostrup, editors, _Proceedings of the 15th Python in Science Conference_, pages 98-105, Austin, TX, 2016. SciPy, doi:[10.25080/majora-629e541a-00e](https://doi.org/10.25080/majora-629e541a-00e).
+- [example Jupyter notebooks](http://nbviewer.jupyter.org/github/MDAnalysis/binder-notebook/tree/master/notebooks/) (also available as [live binder notebooks](https://mybinder.org/v2/gh/MDAnalysis/binder-notebook/master?filepath=notebooks))
+- [Workshop materials](https://www.mdanalysis.org/WorkshopHackathon2018/)
+- two [videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos) from conference presentations
