@@ -9,8 +9,10 @@ Our goal for GSoD is to **make it easy for new users to analyze _their_ data**. 
 1. providing a quick introduction to the essentials of using MDAnalysis through (1) overview documentation and (2) tutorials that address common areas of interest of users;
 2. connecting the introductory docs to the API docs so that users can easily learn and explore by themselves.  
 
-## Objectives (GSoD 2019)
-From our two [priority areas](#priority-areas) we propose four projects. The column _effort_ is a rough estimate of what percentage of one GSoD could be spent on this project.
+## Projects (GSoD 2019)
+From our two [priority areas](#priority-areas) we propose four projects. 
+
+The column **effort** is a rough estimate of what percentage of one GSoD could be spent on this project. Technical writers can combine a lower effort project (as an introductory project) with one of the high-effort projects. Projects with effort ranges are modular in that we can work on different independent sub-components and thus tailor the effort.
 
 
 | project | name | effort | description | related material | mentors |
