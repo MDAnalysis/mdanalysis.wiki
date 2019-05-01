@@ -1,4 +1,4 @@
-MDAnalysis is applying for Google's [Google Season of Docs](https://developers.google.com/season-of-docs/) 2019. For the "big picture" overview see our [GSoD blog post](https://www.mdanalysis.org/2019/04/23/gsod2019/) and a separate page for the other [GSoD 2019 application materials](GSoD-application-2019). _This_ page lists our project ideas for 2019. 
+MDAnalysis is participating in Google's [Google Season of Docs](https://developers.google.com/season-of-docs/) 2019. For the "big picture" overview see our [GSoD blog post](https://www.mdanalysis.org/2019/04/23/gsod2019/) and a separate page for the other [GSoD 2019 application materials](GSoD-application-2019). _This_ page lists our project ideas for 2019. 
 
 ## Motivation
 
