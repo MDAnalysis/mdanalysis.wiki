@@ -51,6 +51,8 @@ The following devs have expressed interest in mentoring for GSoC in 2019:
 - [Oliver](https://github.com/orbeckst)
 - [Micaela](https://github.com/micaela-matta)
 
+(For Mentors: see the [[Mentoring GSoC]] resource.)
+
 # Am I experienced enough?
 
 The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated student who is willing to learn is more valuable than anything else.
