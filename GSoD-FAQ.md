@@ -29,6 +29,14 @@ Note
 
 Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 
+## Do you want to see my work?
+Yes, please! 
+
+* When you introduce yourself, tell us how you successfully communicated technical ideas.
+* Provide links to your work and add context – tell us, what you've done in the specific linked work and what you are particularly proud of or what you think worked well.
+* Tell us about your technical experience (e.g., use of molecular dynamics simulations, use of MDAnalysis or other related software).
+
+
 # Choosing projects
 Projects are listed in the [Project Ideas List](Google-Season-of-Docs#projects-gsod-2019) together with approximate estimates of effort.
 
