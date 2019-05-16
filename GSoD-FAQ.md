@@ -5,6 +5,16 @@ Please read
 * [Project ideas page](Google-Season-of-Docs)
 * [Google's Program Rules](https://developers.google.com/season-of-docs/terms/program-rules)
 
+We grouped questions and answers in broad categories:
+
+1. [Contact](#contact)
+2. [Choosing projects](#choosing-projects)
+3. [Preparation](#preparation)
+
+If you have questions that are not answered here [contact](#contact) us on the developer mailing list and ask. We are happy to answer your questions.
+
+-----
+
 # Contact
 ## How do I contact MDAnalysis?
 All communication regarding GSoD is carried out publicly on the developer mailing list  https://groups.google.com/forum/#!forum/mdnalysis-devel. The email address is **mdnalysis-devel@googlegroups.com**.
