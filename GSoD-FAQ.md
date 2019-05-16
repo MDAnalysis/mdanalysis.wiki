@@ -1,0 +1,37 @@
+Frequently Asked Questions for [[Google Season of Docs]] with MDAnalysis.
+
+Please read
+* [GSoD 2019 with MDAnalysis blog post](https://www.mdanalysis.org/2019/05/01/gsod2019/)
+* [Project ideas page](Google-Season-of-Docs)
+* [Google's Program Rules](https://developers.google.com/season-of-docs/terms/program-rules)
+
+# Contact
+## How do I contact MDAnalysis?
+All communication regarding GSoD is carried out publicly on the developer mailing list  https://groups.google.com/forum/#!forum/mdnalysis-devel. The email address is **mdnalysis-devel@googlegroups.com**.
+
+Note
+1. Initial emails are screened by moderators so first posting will only happen after a delay of a few hours.
+2. **All replies go to the mailing list and not your private email address.** 
+3. Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+
+## I never got a reply to my email!
+**All replies go to the [developer mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) and not your private email address.**
+
+Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+
+# Choosing projects
+Projects are listed in the [Project Ideas List](Google-Season-of-Docs#projects-gsod-2019) together with approximate estimates of effort.
+
+## Can I do multiple projects?
+Yes, we envisaged that technical writers would do one of the shorter projects as a "starter project" and one of the longer ones for the remainder of the time. Ultimately you will have to write a proposal that shows convincingly how you will accomplish the work that you proposed.
+
+# Preparation
+## What should I do for a successful proposal?
+
+Become familiar with MDAnalysis: What is it used for, how is it used.
+
+Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch the [SciPy 2016 talk on MDAnalysis](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos). 
+
+Work through the [MDAnalysis Tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)  and get a feel for how MDAnalysis is used (and take notes of things you would improve – we know that our docs need improving, hence GSoD!)
+
+We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people and we doubt anyone could write documentation for it without actually trying to use it. We are happy to [help answer questions](#contact) as you go along. We are also happy to work with you on refining your project ideas, based on your experience.
