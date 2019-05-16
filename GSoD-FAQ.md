@@ -78,6 +78,8 @@ Remember, we are happy to work with you to make your proposal great and a good f
 
 
 ## What are your evaluation criteria?
+We will first assess your proposal following the [recommended GSoD critera](https://developers.google.com/season-of-docs/docs/project-selection#assess-proposal) (style, logic, layout, etc).
+
 Ultimately, your proposal has to convince us of the following:
 
 1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have *impact*).
