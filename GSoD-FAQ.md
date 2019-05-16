@@ -48,6 +48,11 @@ No, you don't have to pick from the list. We are open to your own project propos
 
 We suggest that you discuss your idea with us so that we can give you more insight into where your idea would fit into the broader requirements of the MDAnalysis project. You can also start with our project ideas and modify. In any case, we're happy to refine your idea together with you.
 
+## Can I just do the *(3) Quickstart Guide* project?
+No, we don't think that this project on its own is sufficient for a whole GSoD. We estimated its effort to be about 25% of the total time.
+
+If you think you can substantially broaden it then you might be able to make a full proposal work. Ultimately, your proposal has to convince us that you are (1) doing work that will substantially improve the user's experience with MDAnalysis, (2) is feasible, and (3) makes good use of the provided resources provided by GSoD. 
+
 
 # Preparation
 ## What should I do for a successful proposal?
