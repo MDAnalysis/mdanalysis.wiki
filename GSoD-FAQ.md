@@ -3,13 +3,14 @@ Frequently Asked Questions for [[Google Season of Docs]] with MDAnalysis.
 Please read
 * [GSoD 2019 with MDAnalysis blog post](https://www.mdanalysis.org/2019/05/01/gsod2019/)
 * [Project ideas page](Google-Season-of-Docs)
-* [Google's Program Rules](https://developers.google.com/season-of-docs/terms/program-rules)
+* Google's [Technical Writer Guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) (including eligibility requirements) and the [Program Rules](https://developers.google.com/season-of-docs/terms/program-rules)
 
 We grouped questions and answers in broad categories:
 
 1. [Contact](#contact)
 2. [Choosing projects](#choosing-projects)
 3. [Preparation](#preparation)
+4. [Proposal](#proposal)
 
 If you have questions that are not answered here [contact](#contact) us on the developer mailing list and ask. We are happy to answer your questions.
 
@@ -64,3 +65,15 @@ Are you familiar with computer simulations of atoms and molecules? If not, learn
 Work through the [MDAnalysis Tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)  and get a feel for how MDAnalysis is used (and take notes of things you would improve – we know that our docs need improving, hence GSoD!)
 
 We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people and we doubt anyone could write documentation for it without actually trying to use it. We are happy to [help answer questions](#contact) as you go along. We are also happy to work with you on refining your project ideas, based on your experience.
+
+# Proposal
+Technical writers will have to submit a proposal for their planned work. MDAnalysis mentors will evaluate proposals.
+
+## What are your evaluation criteria?
+Ultimately, your proposal has to convince us of the following:
+
+1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have *impact*).
+2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoD).
+3. Your project makes good use of the provided resources provided by GSoD (e.g., appropriate for the time frame that you get a [stipend](https://developers.google.com/season-of-docs/docs/tech-writer-stipends) for, good use of mentors' time, ...) 
+
+Note that GSoD is a **collaboration** between technical writer and open source mentors. You do not need to know everything about MDAnalysis. But we need to be confident that this collaboration will be productive. 
