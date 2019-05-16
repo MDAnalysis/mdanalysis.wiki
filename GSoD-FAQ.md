@@ -43,6 +43,12 @@ Projects are listed in the [Project Ideas List](Google-Season-of-Docs#projects-g
 ## Can I do multiple projects?
 Yes, we envisaged that technical writers would do one of the shorter projects as a "starter project" and one of the longer ones for the remainder of the time. Ultimately you will have to write a proposal that shows convincingly how you will accomplish the work that you proposed.
 
+## Do I have to pick a project from the list?
+No, you don't have to pick from the list. We are open to your own project proposal. 
+
+We suggest that you discuss your idea with us so that we can give you more insight into where your idea would fit into the broader requirements of the MDAnalysis project. You can also start with our project ideas and modify. In any case, we're happy to refine your idea together with you.
+
+
 # Preparation
 ## What should I do for a successful proposal?
 
