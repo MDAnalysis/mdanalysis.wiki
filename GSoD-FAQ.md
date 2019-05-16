@@ -52,7 +52,7 @@ We suggest that you discuss your idea with us so that we can give you more insig
 ## Can I just do the *(3) Quickstart Guide* project?
 No, we don't think that this project on its own is sufficient for a whole GSoD. We estimated its effort to be about 25% of the total time.
 
-If you think you can substantially broaden it then you might be able to make a full proposal work. Ultimately, your proposal has to convince us that you are (1) doing work that will substantially improve the user's experience with MDAnalysis, (2) is feasible, and (3) makes good use of the provided resources provided by GSoD. 
+If you think you can substantially broaden it then you might be able to make a full proposal work. Ultimately, your proposal has to satisfy our [evaluation criteria](#what-are-your-evaluation-criteria).
 
 
 # Preparation
