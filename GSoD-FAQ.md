@@ -69,6 +69,14 @@ We understand that making you use our software is a sizable initial ask but on t
 # Proposal
 Technical writers will have to submit a proposal for their planned work. MDAnalysis mentors will evaluate proposals.
 
+## What needs to be in a proposal?
+See [Creating a technical writing application](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints).
+
+Also look at our [evaluation criteria](#what-are-your-evaluation-criteria).
+
+Remember, we are happy to work with you to make your proposal great and a good fit for MDAnalysis!
+
+
 ## What are your evaluation criteria?
 Ultimately, your proposal has to convince us of the following:
 
