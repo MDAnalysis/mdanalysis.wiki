@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right" width="33%"/>
 
 MDAnalysis is hosting  **[Google Summer of Code 2019](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
