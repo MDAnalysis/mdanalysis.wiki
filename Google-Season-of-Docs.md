@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/season-of-docs/images/SeasonofDocs_Icon_Grey_300ppi_trimmed.png" title="Google Season of Docs 2019" alt="Google Season of Docs 2019" align="right"/>
+<img src="https://developers.google.com/season-of-docs/images/SeasonofDocs_Icon_Grey_300ppi_trimmed.png" width="33%" title="Google Season of Docs 2019" alt="Google Season of Docs 2019" align="right"/>
 
 MDAnalysis is participating in Google's [Google Season of Docs](https://developers.google.com/season-of-docs/) 2019. For the "big picture" overview see our [GSoD blog post](https://www.mdanalysis.org/2019/04/23/gsod2019/) and a separate page for the other [GSoD 2019 application materials](GSoD-application-2019). _This_ page lists our project ideas for 2019. 
 
