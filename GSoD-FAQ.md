@@ -4,6 +4,7 @@ Please read
 * [GSoD 2019 with MDAnalysis blog post](https://www.mdanalysis.org/2019/05/01/gsod2019/)
 * [Project ideas page](Google-Season-of-Docs)
 * Google's [Technical Writer Guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) (including eligibility requirements) and the [Program Rules](https://developers.google.com/season-of-docs/terms/program-rules)
+* Google's [GSoD FAQ](https://developers.google.com/season-of-docs/docs/faq)
 
 We grouped questions and answers in broad categories:
 
