@@ -2,7 +2,9 @@
 
 MDAnalysis is participating in Google's [Google Season of Docs](https://developers.google.com/season-of-docs/) 2019. For the "big picture" overview see our [GSoD blog post](https://www.mdanalysis.org/2019/04/23/gsod2019/) and a separate page for the other [GSoD 2019 application materials](GSoD-application-2019). _This_ page lists our project ideas for 2019. 
 
-**If you want to work with us,** please read the materials here and get in touch with us on the [developer mailinglist](https://groups.google.com/group/mdnalysis-devel). We're happy to answer questions and develop a project idea with you. Oliver ([@orbeckst](https://github.com/orbeckst)) and Richard ([@richardjgowers](https://github.com/richardjgowers)) will be the mentors. See also the [[GSoD FAQ]].
+**If you want to work with us,** please read the materials here and get in touch with us on the [developer mailinglist](https://groups.google.com/group/mdnalysis-devel). We're happy to answer questions and develop a project idea with you. Oliver ([@orbeckst](https://github.com/orbeckst)) and Richard ([@richardjgowers](https://github.com/richardjgowers)) will be the mentors. 
+
+See also our [[GSoD FAQ]] for commonly asked questions for working with us.
 
 ## Motivation
 
