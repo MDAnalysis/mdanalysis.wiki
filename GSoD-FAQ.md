@@ -35,8 +35,8 @@ Read the email replies through the public web interface https://groups.google.co
 Yes, please! 
 
 * When you introduce yourself, tell us how you successfully communicated technical ideas.
-* Provide links to your work and add context – tell us, what you've done in the specific linked work and what you are particularly proud of or what you think worked well.
-* Tell us about your technical experience (e.g., use of molecular dynamics simulations, use of MDAnalysis or other related software).
+* Provide links to your work and add context – tell us, what you've done in the specific linked work and what you are particularly proud of or what you think worked well. Google's [Technical Writer Guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) says  you must be _"Able to demonstrate prior technical writing experience by submitting role descriptions and work samples."_ We would expect you submit samples of your work and explain how the samples demonstrate your abilities as a technical writer. 
+* Tell us about your scientific experience (e.g., if you used molecular dynamics simulations or MDAnalysis or other related software).
 
 
 # Choosing projects
@@ -65,7 +65,15 @@ Are you familiar with computer simulations of atoms and molecules? If not, learn
 
 Work through the [MDAnalysis Tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/)  and get a feel for how MDAnalysis is used (and take notes of things you would improve – we know that our docs need improving, hence GSoD!)
 
-We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people and we doubt anyone could write documentation for it without actually trying to use it. We are happy to [help answer questions](#contact) as you go along. We are also happy to work with you on refining your project ideas, based on your experience.
+We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people and we doubt anyone could write documentation for it without actually trying to use it. We are happy to [help answer questions](#contact) as you go along. 
+
+_We are happy to work with you on refining your project ideas, based on your experience._
+
+## Can I contact you about the proposal before I submit it?
+
+Yes, definitely, you should contact us!
+
+Our ideas is list is a starting point, and we want to learn from our technical writers how to do docs better. We look forward to hear more from you and how you think you can improve the MDAnalysis docs. We are happy to work _with you_ to formulate the key ideas of your proposal.
 
 # Proposal
 Technical writers will have to submit a proposal for their planned work. MDAnalysis mentors will evaluate proposals.
