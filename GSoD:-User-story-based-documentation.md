@@ -10,9 +10,9 @@ Create documentation (starting from existing [MDAnalysis docs](https://www.mdana
 * notes on [expanding tutorials](Google-Season-of-Docs#improve-and-expand-tutorials) because some of the topics should also be addressed at the broader, more inclusive level of the main user docs
 
 # User stories
-[User stories](https://en.wikipedia.org/wiki/User_story), an agile programming technique to informally define requirements. We will use a common [[template|GSoD%3A-User-story-based-documentation#template]] to develop key requirements that the docs should cover. Typically, these user stories will be written from the perspective of the user, i.e., with the *role* "user". 
+[User stories](https://en.wikipedia.org/wiki/User_story), an agile programming technique to informally define requirements. We will use a common [[template|GSoD:-User-story-based-documentation#template]] to develop key requirements that the docs should cover. Typically, these user stories will be written from the perspective of the user, i.e., with the *role* "user". 
 
-Each user story gets a title (and its own subsection under [[User stories for the documentation|GSoD%3A-User-story-based-documentation#user-stories-for-the-documentation]] and the has two short sections: The **description** contains the place holders that are replaced with content defining *role*, *action*, and optionally the benefit. The **acceptance criteria** briefly described what constitutes an acceptable solution.
+Each user story gets a title (and its own subsection under [[User stories for the documentation|GSoD:-User-story-based-documentation#user-stories-for-the-documentation]] and the has two short sections: The **description** contains the place holders that are replaced with content defining *role*, *action*, and optionally the benefit. The **acceptance criteria** briefly described what constitutes an acceptable solution.
 
 Example
 
@@ -26,6 +26,6 @@ Example
 3. Acceptance criteria: *<success>*
 
 ## User stories for the documentation
-[User stories](https://en.wikipedia.org/wiki/User_story) should define what is required for the docs. Each story gets its own section and header and uses the [[template|GSoD%3A-User-story-based-documentation#template]] above.
+[User stories](https://en.wikipedia.org/wiki/User_story) should define what is required for the docs. Each story gets its own section and header and uses the [[template|GSoD:-User-story-based-documentation#template]] above.
 
 TODO
