@@ -87,7 +87,9 @@ Remember, we are happy to work with you to make your proposal great and a good f
 
 ## How long is a proposal?
 
-We would expect a proposal to be at least a few (>3) pages of a structured document that outlines what problems you are addressing and how you are going to solve them, with examples that gives us some idea what you will actually do. Include screen shots, text snippets, etc. Detail is good as it allows us to make more informed decisions and shows us that you can familiarize with a new topic efficiently.
+We would expect a proposal to be at least a few pages of a structured document (at least 1,000 – 1,500 words, more is ok) that outlines what problems you are addressing and how you are going to solve them, with examples that gives us some idea what you will actually do. Include screen shots, diagrams, text snippets, etc. (you can include links to images hosted elsewhere for an example of a diagram that you would include). Detail is good as it allows us to make more informed decisions and shows us that you can familiarize with a new topic efficiently.
+
+Include a time line that demonstrates feasibility.
 
 A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
 
