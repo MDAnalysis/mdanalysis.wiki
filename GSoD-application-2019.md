@@ -2,6 +2,8 @@ The application for [[Google Season of Docs]] 2019 asks about experience with do
 
 We also keep the [original list of ideas](#project-ideas) here. Not everything was used for this application.
 
+We keep a [[GSoD: Lessons Learned]] page to keep a memory of what worked and what didn't.
+
 # Application 
 ## List previous experience with technical writers or documentation
 _If you or any of your mentors have worked with technical writers before, or have developed documentation, please mention this. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs._
