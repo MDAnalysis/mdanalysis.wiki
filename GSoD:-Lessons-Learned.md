@@ -1,0 +1,3 @@
+MDAnalysis participated in *Google Season of Docs 2019* (see our [[GSoD application 2019]] and the [[Google Season of Docs]] page for applicants). This page is meant to collect *leasons learned* so that we know what to do better next time or what worked well. This is somewhat like a FAQ for MDAnalysis admins (as opposed to the [[GSoD FAQ]] for applicants.)
+
+This page is inspired by [OSGeo: Season of Docs Lessons Learned 2019](https://wiki.osgeo.org/wiki/Season_of_Docs_Lessons_Learned_2019), which contains useful information.
