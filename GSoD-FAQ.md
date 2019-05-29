@@ -85,6 +85,11 @@ Also look at our [evaluation criteria](#what-are-your-evaluation-criteria).
 
 Remember, we are happy to work with you to make your proposal great and a good fit for MDAnalysis!
 
+## How long is a proposal?
+
+We would expect a proposal to be at least a few (>3) pages of a structured document that outlines what problems you are addressing and how you are going to solve them, with examples that gives us some idea what you will actually do. Include screen shots, text snippets, etc. Detail is good as it allows us to make more informed decisions and shows us that you can familiarize with a new topic efficiently.
+
+A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily evaluate it.
 
 ## What are your evaluation criteria?
 We will first assess your proposal following the [recommended GSoD criteria](https://developers.google.com/season-of-docs/docs/project-selection#assess-proposal) (style, logic, layout, etc).
