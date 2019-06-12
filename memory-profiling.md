@@ -38,4 +38,18 @@ mprof plot
 ```
 
 ## Example
-I tested the memory reader to see if there were some obvious memory leaks using `memory_profiler` and `mprof run univ.py` and `mprof plot` (see script `univ.py`). The script first runs a simple analysis 3 times with the normal XTCReader. It then runs the same analysis another 3 times but first loads the trajectory into memory. I have 8GB of RAM on my laptop. (Stupidly, I load the whole trajectory and then skip every 10th step instead of reading every 10th step into memory... but it's a benchmark for memory, not for speed.) One can look at the line-by-line report but more interesting is the time course. The first one is with `del u; gc.collect()` enabled. The memory goes up when `transfer_to_memory` happens (in the `run()` function) and then goes down when I manually garbage collect. The second one with automatic gc shows that python releases memory when it wants to... I don't understand why the total max memory is a bit different. In both cases, however, it looks as if it releases (almost) all memory. I assume that the very small difference at the end has more got to do with the sampling interval of 0.1 s than a memory leak.My conclusion from the simple test is that there's not a massive memory leak in the MemoryReader.
+I tested the memory reader to see if there were some obvious memory leaks using `memory_profiler` and 
+```
+mprof run xtc_vs_memreader.py
+``` 
+and 
+```mprof plot```
+(see script [`xtc_vs_memreader.py`](https://gist.github.com/orbeckst/5220a01463540d3d7750af9b2869b324)). The script first runs a simple analysis 3 times with the normal XTCReader. It then runs the same analysis another 3 times but first loads the trajectory into memory. I have 8GB of RAM on my laptop. (Stupidly, I load the whole trajectory and then skip every 10th step instead of reading every 10th step into memory... but it's a benchmark for memory, not for speed.) 
+
+One can look at the line-by-line report but more interesting is the time course. The first one is with `del u; gc.collect()` enabled. The memory goes up when `transfer_to_memory` happens (in the `run()` function) and then goes down when I manually garbage collect. 
+
+
+
+The second one with automatic gc shows that python releases memory when it wants to... I don't understand why the total max memory is a bit different. In both cases, however, it looks as if it releases (almost) all memory. I assume that the very small difference at the end has more got to do with the sampling interval of 0.1 s than a memory leak.
+
+My conclusion from the simple test is that there's not a massive memory leak in the MemoryReader.
