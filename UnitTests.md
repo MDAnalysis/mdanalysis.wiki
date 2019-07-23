@@ -26,6 +26,7 @@ All tests should pass (i.e. no **FAIL**, **ERROR**); *SKIPPED* or *XFAIL* are ok
 
 We are borrowing some of NumPy's testing frame work; thus, numpy **must** be installed for the tests to run at all.
 
+## pytest ##
 
 It is recommended that you run the tests from the [git source repository](Source), which are located in the [testsuite/MDAnalysisTests](https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite) directory:
 ```
@@ -73,20 +74,30 @@ This is very useful when you add a new test and want to check if it passes.
     you run the command from) and there will be an `index.html` file in this folder, open this file in your browser 
     and you will be able to see overall statistics and detailed line coverage for each file.
 
+## pylint ##
+We use `pylint` for checking source code formatting. Install `pylint` with conda or pip.
 
-## Data ##
-The simulation data used in tests are all released under the same license as MDAnalysis or are in the Public Domain (such as PDBs from the Protein Databank). An incomplete list of sources:
-* from Beckstein et al. (2009) (`adk.psf`,`adk_dims.dcd`)
-  * _adk\_dims_      Trajectory of a macromolecular transition of the enzyme adenylate kinase between a closed and an open conformation. The simulation was run in [CHARMM](http://www.charmm.org) c35a1.
-* unpublished simulations (O. Beckstein)
-  * _adk\_oplsaa_    Ten frames from the first 1 ns of a equilibrium trajectory of AdK in water with Na+ counter ions. The OPLS/AA forcefield is used with the TIP4P water model. The simulation was run with [Gromacs](http://www.gromacs.org) 4.0.2.
-* contributions from developers and users
-* Protein Databank
+Run the tests with our configuration with
+```
+pylint --rcfile=package/.pylintrc package/MDAnalysis
+pylint --rcfile=package/.pylintrc testsuite/MDAnalysisTests
+```
+This should finish without warnings or errors and show a message such as 
+```
+-------------------------------------------------------------------
+Your code has been rated at 10.00/10
+```
 
+## Building docs ##
+We also test that our documentation builds without problems. You will need to have the following packages installed: 
+- *sphinx* (install with `conda` or `pip`)
+- *sphinx_sitemap* (might require a `pip` install, `pip install sphinx_sitemap` as it has not been available on conda-forge)
 
-### References ###
+```
+cd package && python setup.py build_sphinx
+```
+Look at the generated html pages in *build/sphinx/html/index.html*.
 
-  * O. Beckstein, E.J. Denning, J.R. Perilla and T.B. Woolf, Zipping and Unzipping of Adenylate Kinase: Atomistic Insights into the Ensemble of Open-Closed Transitions. J Mol Biol 394 (2009), 160--176, doi:[10.1016/j.jmb.2009.09.009](http://dx.doi.org/10.1016/j.jmb.2009.09.009)
 
 
 # Writing test cases #
@@ -117,7 +128,21 @@ The [SciPy testing guidelines](http://projects.scipy.org/numpy/wiki/TestingGuide
 * Keep files small if possible; for trajectories 10 frames or less are sufficient.
 * Add the file name of test data files to [MDAnalysisTests/datafiles.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/datafiles.py) (see the code for details).
 * Add the file(s) or a glob pattern to the `package_data` in [setup.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/setup.py); otherwise the file will not be included in the python package.
-* If you use data from a published paper then add a reference to _this wiki page_ and the doc string in [MDAnalysisTests/\_\_init\_\_.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/__init__.py).
+* If you use data from a published paper then add a reference to _this wiki page_ and the doc string in [MDAnalysisTests/\_\_init\_\_.py](https://github.com/MDAnalysis/mdanalysis/blob/develop/testsuite/MDAnalysisTests/__init__.py) – see [Data](#data).
+
+## Data ##
+The simulation data used in tests are all released under the same license as MDAnalysis or are in the Public Domain (such as PDBs from the Protein Databank). An incomplete list of sources:
+* from Beckstein et al. (2009) (`adk.psf`,`adk_dims.dcd`)
+  * _adk\_dims_      Trajectory of a macromolecular transition of the enzyme adenylate kinase between a closed and an open conformation. The simulation was run in [CHARMM](http://www.charmm.org) c35a1.
+* unpublished simulations (O. Beckstein)
+  * _adk\_oplsaa_    Ten frames from the first 1 ns of a equilibrium trajectory of AdK in water with Na+ counter ions. The OPLS/AA forcefield is used with the TIP4P water model. The simulation was run with [Gromacs](http://www.gromacs.org) 4.0.2.
+* contributions from developers and users
+* Protein Databank
+
+
+### References ###
+
+  * O. Beckstein, E.J. Denning, J.R. Perilla and T.B. Woolf, Zipping and Unzipping of Adenylate Kinase: Atomistic Insights into the Ensemble of Open-Closed Transitions. J Mol Biol 394 (2009), 160--176, doi:[10.1016/j.jmb.2009.09.009](http://dx.doi.org/10.1016/j.jmb.2009.09.009)
 
 # Changes with releases #
 
