@@ -8,6 +8,7 @@
 [[Downloads]]  
 [[Install]]  
 [[Release Notes|Release Notes]]  
+[[FAQ]]  
 [[Guide for Developers|Guide-for-Developers]]  
 [[Google Summer of Code|Google-Summer-of-Code]]  
 [[Google Season of Docs|Google-Season-of-Docs]]
