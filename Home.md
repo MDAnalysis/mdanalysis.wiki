@@ -14,6 +14,8 @@ The [MDAnalysis Tutorial](http://www.mdanalysis.org/MDAnalysisTutorial/) serves 
 
 See the **[Online Documentation](https://www.mdanalysis.org/docs/index.html)** for more information on how to use MDAnalysis. The [papers on MDAnalysis](https://www.mdanalysis.org/pages/citations/) contain high-level descriptions of the structures and philosophy of the library together with examples of its use.
 
+We started a [[FAQ]] (frequently asked questions).
+
 The Wiki is primarily for developers and contains guides and notes for development and release, including notes on how to contribute code for users who want to join our open source project.
 
 MDAnalysis also has [example scripts](https://github.com/MDAnalysis/MDAnalysisCookbook) and fairly general [analysis modules](https://github.com/MDAnalysis/mdanalysis/tree/master/package/MDAnalysis/analysis), available as [MDAnalysis.analysis](http://docs.mdanalysis.org/documentation_pages/analysis_modules.html) — you can use this code as a starting point for your own analysis scripts.
