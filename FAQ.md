@@ -86,7 +86,7 @@ Many properties of atoms *change with time*, namely positions (and velocities an
 
 If you try to add or change coordinates or velocities by assigning `ts.positions = new_x` then you will find that your changes are not persistent: when you read the same frame again, the coordinates are again the ones from the trajectory.
 
-This is  because of how MDAnalysis only ever loads a single frame of data into memory at any one time (see [Why do the positions change?](#why-do-the-positions-change)).  Loading the next frame of data overwrites the old frame, so whenever you load a new timestep, any changes are discarded.  In the case of you adding velocities however, because the trajectory has no velocities, these don't get discarded/overwritten, but instead the stale velocities from the final frame persist.
+This is  because of how MDAnalysis only ever loads a single frame of data into memory at any one time (see [Why do the positions change?](#why-do-the-positions-change)).  Loading the next frame of data overwrites the old frame, so whenever you load a new timestep, any changes are discarded.  In the case of you adding velocities however, because the trajectory has no velocities, these don't get discarded/overwritten, but instead the stale velocities from the final frame persist. (Stale data should not happen, that's a bug, see issue [#2309](https://github.com/MDAnalysis/mdanalysis/issues/2309), but that's peripheral to solving the problem.) 
 
 There are different approaches to solve this problem:
 
