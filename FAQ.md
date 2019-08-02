@@ -20,6 +20,31 @@ If you want to run the tests and do the examples in the docs and in the [tutoria
 Sometimes on the mailing list we tell you that a certain feature or fix is "in the development version". You can install the development version by following the instructions under [[DevelopmentBranch]].
 
 # Reading and Writing files
+## How can I convert a DCD file to a TRR file?
+Load your DCD trajectory and write out a new TRR:
+```python
+import MDAnalysis as mda
+
+u = mda.Universe(PSF, DCD)
+with mda.Writer(TRR, n_atoms=u.atoms.n_atoms):
+  for ts in u.trajectory:
+     W.write(u.atoms)
+```
+You can then load the new trajectory with
+```python
+u2 = mda.Universe(PSF, TRR)
+```
+Note that you can write out a, say, GRO file with
+```python
+u.atoms.write(GRO)
+```
+which can then be used with the TRR
+```
+u3 = mda.Universe(GRO, TRR)
+```
+
+In general, conversion works for all [supported coordinate formats](https://www.mdanalysis.org/docs/documentation_pages/coordinates/init.html#id2).
+
 
 # Working with groups of atoms
 ## How do I add a new chain ID to a PDB file?
