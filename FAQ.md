@@ -46,7 +46,7 @@ U.atoms.write("relabeled.pdb")
 # Working with trajectories
 
 ## Why do the positions change?
-A fundamental concept in MDAnalysis is that at any one time, only one time frame of the trajectory is being accessed. Think of the trajectory of a tape and MDAnalysis has a read-head that sits at a specific frame. The data from this specific frame are currently available.
+A fundamental concept in MDAnalysis is that at any one time, only one time frame of the trajectory is being accessed. Think of the trajectory as a tape and MDAnalysis provides a read-head that sits at a specific frame. The data from this specific frame are currently available.
 
 The Timestep data structure holds this information: `u.trajectory.ts`. You also see the Timestep when you iterat
 ```python
