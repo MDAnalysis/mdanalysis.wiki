@@ -3,6 +3,8 @@ Frequently (or at least sometimes) asked questions about MDAnalysis.
 Feel free to add to this file.
 
 # Installation
+## How do I use the "development version"?
+Sometimes on the mailing list we tell you that a certain feature or fix is "in the development version". You can install the development version by following the instructions under [[DevelopmentBranch]].
 
 # Reading and Writing files
 
