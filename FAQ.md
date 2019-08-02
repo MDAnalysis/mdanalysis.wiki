@@ -2,6 +2,14 @@ Frequently (or at least sometimes) asked questions about MDAnalysis.
 
 Feel free to add to this file.
 
+# Overview
+1. [Installation](#installation)
+1. [Reading and Writing files](#reading-and-writing-files)
+1. [Working with groups of atoms](#working-with-groups-of-atoms)
+1. [Working with trajectories](#working-with-trajectories)
+
+-----
+
 # Installation
 ## How do I use the "development version"?
 Sometimes on the mailing list we tell you that a certain feature or fix is "in the development version". You can install the development version by following the instructions under [[DevelopmentBranch]].
