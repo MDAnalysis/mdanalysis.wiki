@@ -39,7 +39,7 @@ Note that you can write out a, say, GRO file with
 u.atoms.write(GRO)
 ```
 which can then be used with the TRR
-```
+```python
 u3 = mda.Universe(GRO, TRR)
 ```
 
