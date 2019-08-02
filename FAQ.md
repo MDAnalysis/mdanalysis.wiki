@@ -11,6 +11,11 @@ Feel free to add to this file.
 -----
 
 # Installation
+## How can I install MDAnalysis?
+Follow the [Installation Quick Start](https://www.mdanalysis.org/pages/installation_quick_start/). We recommend the *conda* installation.
+
+If you want to run the tests and do the examples in the docs and in the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) then also install MDAnalysisTests, as described in the Quick Start.
+
 ## How do I use the "development version"?
 Sometimes on the mailing list we tell you that a certain feature or fix is "in the development version". You can install the development version by following the instructions under [[DevelopmentBranch]].
 
