@@ -88,12 +88,12 @@ U.atoms.write("relabeled.pdb")
 ## Why do the positions change?
 A fundamental concept in MDAnalysis is that at any one time, only one time frame of the trajectory is being accessed. Think of the trajectory as a tape and MDAnalysis provides a read-head that sits at a specific frame. The data from this specific frame are currently available.
 
-The Timestep data structure holds this information: `u.trajectory.ts`. You also see the Timestep when you iterat
+The Timestep data structure holds this information: `u.trajectory.ts`. You also see the Timestep when you iterate through a trajectory:
 ```python
 for ts in u.trajectory:
    print(ts.frame, ts.time) 
 ```
-prints the frame index (starting with 0) and the time for all frames.
+This prints the frame index (starting with 0) and the time for all frames.
 
 Many properties of atoms *change with time*, namely positions (and velocities and forces if they were recorded). Thus `u.atoms.positions` changes with time: it corresponds to the quantity _X(t)_ (all coordinates as a function of time, at time step _t_).
 
