@@ -45,6 +45,21 @@ u3 = mda.Universe(GRO, TRR)
 
 In general, conversion works for all [supported coordinate formats](https://www.mdanalysis.org/docs/documentation_pages/coordinates/init.html#id2).
 
+## How can I write out a trajectory with a subset of atoms?
+If you want to write, say, an XYZ trajectory of only the water oxygen atoms, given a topology `TPR` and a trajectory `XTC`
+```python
+import MDAnalysis as mda
+
+u = mda.Universe(TPR, XTC)
+w = u.select_atoms("resname SOL and name OW")
+with mda.Writer("ow.xyz", n_atoms=w.n_atoms) as W:
+    for ts in u.trajectory:
+        W.write(w)
+```
+Note that you probably also need to write a minimal "topology" file for further analysis/visualization. A simple "GRO" or "PDB" file might suffice: `w.write("ow.gro")`.
+
+See the [Table of Coordinate Formats](https://www.mdanalysis.org/docs/documentation_pages/coordinates/init.html#id23) for all the formats that can be *written*.
+
 
 # Working with groups of atoms
 ## How do I add a new chain ID to a PDB file?
