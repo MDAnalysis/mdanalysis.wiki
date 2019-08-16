@@ -69,6 +69,7 @@ My understanding (based on the [0.19.2 release docs](https://www.mdanalysis.org/
 
 At the moment, there's no LJ unit feature implemented that would convert LJ units to real units in MDA but the following might be a workaround:
 
+#### Raw data 
 If you are ok with just directly using the numbers “as they are” you can fake units of “1” by pretending that the information in the file is exactly in the MDAnalysis units (namely Å and ps).  `LAMMPSD.DATAReader`  has Å as its length unit so that should then give you all your lengths in LJ sigmas and you can multiply manually to get Å. 
 
 For trajectories you can choose various units (but not “LJ”). But you can get the lengths and times as “raw” data. This needs a LAMPPS DCD at the moment
@@ -76,6 +77,7 @@ For trajectories you can choose various units (but not “LJ”). But you can ge
 u = mda.Universe("lj.data", "lj.dcd", lengthunit="Å", timeunit="ps")
 ```
 
+#### Converting to real units
 You can probably trick MDAnalysis into converting to true Å and ps: if you know your LJ sigma and your LJ time unit then
 
 ```python
