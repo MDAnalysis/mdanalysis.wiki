@@ -60,6 +60,40 @@ Note that you probably also need to write a minimal "topology" file for further 
 
 See the [Table of Coordinate Formats](https://www.mdanalysis.org/docs/documentation_pages/coordinates/init.html#id23) for all the formats that can be *written*.
 
+## How can I read a LAMMPS trajectory with Lennard-Jones (unit=LJ) units?
+Source: [user mailinglist](https://groups.google.com/d/msg/mdnalysis-discussion/65dSsFhDbhA/T7g3Kp7lAQAJ)
+
+>  I do simulation in LAMMPS with LJ units. I read the MDAnalysis manual and realized that the lj unit is not automatically detected by it. How can load the dump files (LAMMPSDUMP) with lj unit system? Can I redefine MDAnalysis (basic) units in LJ and use them in my analysis? 
+
+My understanding (based on the [0.19.2 release docs](https://www.mdanalysis.org/docs/documentation_pages/coordinates/LAMMPS.html#example-loading-a-lammps-simulation)) is that we don’t support LJ units directly in the sense that they cannot automatically converted to the MDAnalysis base units (Å and ps) but you can load your raw values into a trajectory. Just be aware that MDAnalysis keeps thinking that these values are in Å and ps.
+
+At the moment, there's no LJ unit feature implemented that would convert LJ units to real units in MDA but the following might be a workaround:
+
+If you are ok with just directly using the numbers “as they are” you can fake units of “1” by pretending that the information in the file is exactly in the MDAnalysis units (namely Å and ps).  `LAMMPSD.DATAReader`  has Å as its length unit so that should then give you all your lengths in LJ sigmas and you can multiply manually to get Å. 
+
+For trajectories you can choose various units (but not “LJ”). But you can get the lengths and times as “raw” data. This needs a LAMPPS DCD at the moment
+```python
+u = mda.Universe("lj.data", "lj.dcd", lengthunit="Å", timeunit="ps")
+```
+
+You can probably trick MDAnalysis into converting to true Å and ps: if you know your LJ sigma and your LJ time unit then
+
+```python
+u = mda.Universe(“lj.data”, “lj.dcd”, lengthunit=“Å”, timeunit=“ps”, dt=LJ_timeunit)
+```
+will convert times appropriately. (I think you have to provide dt on Universe creation but you can try if u.trajectory.dt = LJ_timeunit works.)
+
+You can then create a trajectory transformation that converts all positions on the fly to Å, something like
+```python
+def convert_LJ_to_MDA(ts, factor=sigma):
+    ts.positions *= sigma
+    return ts	
+
+u.trajectory.add_transformations(convert_LJ_to_MDA)
+```
+
+I haven’t tried it, but something along those lines might work. Let us know how you get on.
+
 
 # Working with groups of atoms
 ## How do I add a new chain ID to a PDB file?
