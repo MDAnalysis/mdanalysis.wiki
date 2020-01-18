@@ -1,5 +1,8 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right" width="33%"/>
 
+Page needs to be updated for GSOC 2020
+***
+
 MDAnalysis is hosting  **[Google Summer of Code 2019](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
@@ -24,13 +27,14 @@ You are more than welcome to contact us before submitting your application, we w
 
 So if you want to introduce yourself, discuss ideas or your application feel free to write a mail to either the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list or the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list.
 
-# [Project Ideas](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
-Look at the [Project Ideas 2019](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas) page.
+# Project Ideas
+Look at the [[Project Ideas 2020]] page.
 
 If you have your own idea, talk to us on the mailing list.
 
 **Previous Years**
 
+- [Project Ideas 2019](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
 - [Project Ideas 2018](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2018-Project-Ideas)
 - [Project Ideas 2017](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
 - [Project Ideas 2016](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2016-Project-Ideas)
