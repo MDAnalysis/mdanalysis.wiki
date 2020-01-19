@@ -14,9 +14,9 @@ You can find the list of all available mentors for MDAnalysis [here](https://git
 
 ## Project 1: Molecular volume and surface analysis
 
-Implement an analysis class that calculates the molecular volume and area for an atomgroup as a function of time. See issue [#2439](https://github.com/MDAnalysis/mdanalysis/issues/2439).
+It is often necessary to measure volume and surface area of a biomolecule or parts of it over a MD trajectory. MDAnalysis is currently lacking this important functionality. In this project you will implement an analysis class that calculates the molecular volume and area for an atomgroup as a function of time. See issue [#2439](https://github.com/MDAnalysis/mdanalysis/issues/2439).
 
-[FreeSASA](http://freesasa.github.io/) comes under MIT license and has a C core and python bindings:
+The [FreeSASA](http://freesasa.github.io/) library appears to be a suitable tool to integrate into MDAnalysis. It comes under MIT license and has a C core and python bindings:
 * C-library: https://github.com/mittinatten/freesasa
 * Python bindings: https://github.com/freesasa/freesasa-python
 
@@ -24,13 +24,13 @@ Implement an analysis class that calculates the molecular volume and area for an
 
 Simon Mitternacht (2016) FreeSASA: An open source C library for solvent accessible surface area calculation. F1000Research 5:189 (doi: [10.12688/f1000research.7931.1](https://doi.org/10.12688/f1000research.7931.1))
 
-Todo:
-1. evaluate freesasa if it is suitable; look at alternatives (e.g. MDTraj implements [Shake-Rupley](http://mdtraj.org/1.9.3/api/generated/mdtraj.shrake_rupley.html#mdtraj.shrake_rupley))
-2. figure out the above can be installed as pip and conda package, if necessary create the packages
-3. create test case (use existing files in MDA and run external implementation for reference)
-4. integrate analysis module into MDAnalysis with tests
+For this project you would
+2. figure out if [freesasa](https://github.com/mittinatten/freesasa) and  [freesasa-python](https://github.com/freesasa/freesasa-python) can be installed as pip and conda package; if necessary create the conda packages (on conda-forge)
+3. create test cases (use existing files in MDA and run external implementation for reference)
+4. create a analysis module `MDAnalysis.analysis.sasa` using the [MDAnalysis.analysis.base.AnalysisBase](https://www.mdanalysis.org/docs/documentation_pages/analysis/base.html) framework.
 5. benchmark performance
 
+As a stretch goal and depending on the performance we might also want to implement a parallel version of the analysis class in [PMDA](https://www.mdanalysis.org/pmda/), which is easy once we have a standard MDAnalysis analysis class.
 
 ## Project 2: ...
 
