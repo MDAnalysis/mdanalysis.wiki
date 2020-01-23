@@ -1,10 +1,11 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2017" alt="Google Summer of Code 2020" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2020" alt="Google Summer of Code 2020" align="right"/>
 A list of projects ideas for [[Google Summer of Code 2020|Google-Summer-Of-Code]].
 
 The currently proposed projects are:
 
 1. Molecular volume and surface analysis
-2. ???
+2. Command Line Interface (CLI)
+3. ???
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -39,5 +40,13 @@ As a stretch goal and depending on the performance we might also want to impleme
 - @IAlibay
 - @orbeckst
 
-## Project 2: ...
+## Project 2: Command Line Interface (CLI)
+
+Many users just want to do a simple analysis of their simulations or just want to do some house keeping on their simulation data (like converting trajectory formats). See issue [#2377](https://github.com/MDAnalysis/mdanalysis/issues/2377). Powerful analysis libraries for the CLI already exist for example at the [GROMACS project](http://manual.gromacs.org/current/reference-manual/analysis.html?highlight=analysis), however they are bound to the their file formats.
+MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/documentation_pages/topology/init.html) and already contains several [analysis classes](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) but requires some knowledge of Python and of the library itself. In this project you will build a command line interface for simple tasks. This can be started by implementing a simple trajectory converter as in [mdtraj] (http://mdtraj.org/latest/mdconvert.html) and later extended to include the MDAnalysis analysis classes.
+
+### Mentors
+@PicoCentauri
+
+## Project 3: ???
 
