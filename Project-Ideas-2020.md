@@ -42,11 +42,11 @@ As a stretch goal and depending on the performance we might also want to impleme
 
 ## Project 2: Command Line Interface (CLI)
 
-Many users just want to do a simple analysis of their simulations or just want to do some house keeping on their simulation data (like converting trajectory formats). See issue [#2377](https://github.com/MDAnalysis/mdanalysis/issues/2377). Powerful analysis libraries for the CLI already exist for example at the [GROMACS project](http://manual.gromacs.org/current/reference-manual/analysis.html?highlight=analysis), however they are bound to the their file formats.
-MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/documentation_pages/topology/init.html) and already contains several [analysis classes](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) but requires some knowledge of Python and of the library itself. In this project you will build a command line interface for simple tasks. This can be started by implementing a simple trajectory converter as in [mdtraj] (http://mdtraj.org/latest/mdconvert.html) and later extended to include the MDAnalysis analysis classes.
+Many users just want to do a simple analysis of their simulations or just want to do some housekeeping on their simulation data (like converting trajectory formats). See issue [#2377](https://github.com/MDAnalysis/mdanalysis/issues/2377). Powerful analysis libraries for the CLI already exist for example at the [GROMACS project](http://manual.gromacs.org/current/reference-manual/analysis.html?highlight=analysis), however, they are bound to their file formats.
+MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/documentation_pages/topology/init.html) and already contains several [analysis classes](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) but requires some knowledge of Python and of the library itself. In this project, you will build a command line interface for simple tasks. This can be started by implementing a simple trajectory converter as in [mdtraj] (http://mdtraj.org/latest/mdconvert.html) and later extended to include the MDAnalysis analysis classes.
 
 ### Mentors
-@PicoCentauri
+- @PicoCentauri
 
 ## Project 3: ???
 
