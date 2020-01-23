@@ -24,6 +24,8 @@ The [FreeSASA](http://freesasa.github.io/) library appears to be a suitable tool
 
 Simon Mitternacht (2016) FreeSASA: An open source C library for solvent accessible surface area calculation. F1000Research 5:189 (doi: [10.12688/f1000research.7931.1](https://doi.org/10.12688/f1000research.7931.1))
 
+### Objectives
+
 For this project you would
 2. figure out if [freesasa](https://github.com/mittinatten/freesasa) and  [freesasa-python](https://github.com/freesasa/freesasa-python) can be installed as pip and conda package; if necessary create the conda packages (on conda-forge)
 3. create test cases (use existing files in MDA and run external implementation for reference)
@@ -31,6 +33,11 @@ For this project you would
 5. benchmark performance
 
 As a stretch goal and depending on the performance we might also want to implement a parallel version of the analysis class in [PMDA](https://www.mdanalysis.org/pmda/), which is easy once we have a standard MDAnalysis analysis class.
+
+### Mentors
+- @richardjgowers
+- @IAlibay
+- @orbeckst
 
 ## Project 2: ...
 
