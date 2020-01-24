@@ -48,5 +48,17 @@ MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/docume
 ### Mentors
 - @PicoCentauri
 
-## Project 3: ???
+## Project 3: Interoperability with RDKit
 
+The [RDKit](https://github.com/rdkit/rdkit) is a cheminformatics toolkit widely used in the pharmaceutical industry.  The core library is written in C++, but it exposed (and mostly used) via Python bindings.  This project would aim to allow the conversion of MDAnalysis to RDKit objects (ie `mda.Universe` to `RDKit.Mol`) and vice versa.
+
+### Relevant skills
+
+Doing this will likely require some knowledge of C++ as well as Python.
+
+Knowledge of both MDAnalysis and rdkit will be required.
+
+### Mentors
+- @richardjgowers
+
+## Project 4: ???
