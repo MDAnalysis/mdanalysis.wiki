@@ -1,16 +1,18 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right" width="33%"/>
 
-Page needs to be updated for GSOC 2020
+MDAnalysis is currently applying as a Mentoring Org for Google Summer of Code 2020. We will update this page with information for GSoC students once we know if our application was successful (on February 20, 2020). **Until then, ignore the rest of this page.**
+
+(If you're curious, you *can* look at the [[Project Ideas 2020]].) 
 ***
 
-MDAnalysis is hosting  **[Google Summer of Code 2019](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2020](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
 <!-- Start by reading the [MDAnalysis GSoC blog post](UPDATE_ME) and then come back here. -->
 
-The application window opens on  **March 25, 2019** and closes on **April 9, 2019** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
+The application window opens on  **March 16, 2020** and closes on **March 31, 2020** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
 
 
 # Eligibility
@@ -51,20 +53,20 @@ The MDAnalysis community values diversity and is committed to providing a produc
 The following devs have expressed interest in mentoring for GSoC in 2019:
 
 - [Richard](https://github.com/richardjgowers)
-- [Jonathan](https://github.com/jbarnoud)
 - [Oliver](https://github.com/orbeckst)
-- [Micaela](https://github.com/micaela-matta)
+- [Irfan](https://github.com/IAlibay)
+- [Phillip](https://github.com/PicoCentauri)
+- [Fiona](https://github.com/fiona-naughton)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
 # Am I experienced enough?
 
-The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated student who is willing to learn is more valuable than anything else.
-The range of available projects should suit people with different backgrounds, both with and without prior experience of computational chemistry.
+The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated student who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful students are the ones who want to use the tools that they are writing.
 
-We also value general software design or development experience above specific library or API knowledge. It is absolutely OK if you have never worked with python before. Just make sure to let us know in your application.
+We also value general software design or development experience above specific library or API knowledge.
 
-At the same time if you have experience with our tools (such as Python or Cython) or other molecular tools make sure to let us know about that as well.
+At the same time if you have experience with our tools (such as Python or Cython) or other molecular analysis and visualization packages make sure to let us know about that as well.
 
 # Our Expectations from Students
 
