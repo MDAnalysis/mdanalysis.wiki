@@ -6,6 +6,7 @@ The currently proposed projects are:
 1. Molecular volume and surface analysis
 2. Command Line Interface (CLI)
 3. Interoperability with RDKit
+4. Improved atom selections
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -21,6 +22,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 1 | Molecular volume and surface analysis | easy | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst @IAlibay @richardjgowers
 | 2 | Command Line Interface (CLI) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri @orbeckst
 | 3 | Interoperability with RDKit | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers
+| 4 | Improved atom selections | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst 
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
@@ -72,3 +74,18 @@ Knowledge of both MDAnalysis and rdkit will be required.
 
 ### Mentors
 - @richardjgowers
+
+## Project 4: Improved atom selections
+
+Selecting atoms with the [atom selection language](https://www.mdanalysis.org/UserGuide/selections.html) is a key functionality in MDAnalysis. Virtually every MDAnalysis script uses it. However, the underlying code is old and inflexible. In this project you will replace the atomselection parser with a better approach, namely a formally defined grammar based on the [pyparsing](https://github.com/pyparsing/pyparsing) package. Once this replacement is in place you will add new features to the selection language (e.g., see issues [#104](https://github.com/MDAnalysis/mdanalysis/issues/104) and [#371](https://github.com/MDAnalysis/mdanalysis/issues/371)) and document them. 
+
+As an extension of the project you could also investigate teaching MDAnalysis the selection languages of other popular packages such as VMD, Chimera, or CHARMM so that users can easily use MDAnalysis if they are already familiar with these other tools. 
+
+A good starting issue is [#2436](https://github.com/MDAnalysis/mdanalysis/issues/2436), which you could fix as part of your GSoC application.
+
+### Relevant skills
+* Python with test-driven development (the new parser must not break the old syntax as tested in the unit tests)
+* parsing formal languages
+
+### Mentors
+- @orbeckst
