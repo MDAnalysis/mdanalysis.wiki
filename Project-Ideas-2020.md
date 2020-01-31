@@ -19,10 +19,10 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 
 | project | name | difficulty | description | skills | mentors |
 |---------|---------------------------------------------------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|
-| 1 | Molecular volume and surface analysis | easy | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst @IAlibay @richardjgowers
-| 2 | Command Line Interface (CLI) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri @orbeckst
-| 3 | Interoperability with RDKit | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers
-| 4 | Improved atom selections | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst 
+| 1 | [Molecular volume and surface analysis](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-1-molecular-volume-and-surface-analysis) | easy | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst @IAlibay @richardjgowers
+| 2 | [Command Line Interface (CLI)](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-command-line-interface-cli) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri @orbeckst
+| 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers
+| 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst 
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
