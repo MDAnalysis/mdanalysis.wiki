@@ -61,6 +61,7 @@ MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/docume
 ### Mentors
 - @PicoCentauri
 - @orbeckst
+- @fiona-naughton
 
 ## Project 3: Interoperability with RDKit
 
@@ -91,3 +92,4 @@ A good starting issue is [#2436](https://github.com/MDAnalysis/mdanalysis/issues
 ### Mentors
 - @orbeckst
 - @IAlibay
+- @fiona-naughton
