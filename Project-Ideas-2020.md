@@ -74,6 +74,7 @@ Knowledge of both MDAnalysis and rdkit will be required.
 
 ### Mentors
 - @richardjgowers
+- @IAlibay
 
 ## Project 4: Improved atom selections
 
@@ -89,3 +90,4 @@ A good starting issue is [#2436](https://github.com/MDAnalysis/mdanalysis/issues
 
 ### Mentors
 - @orbeckst
+- @IAlibay
