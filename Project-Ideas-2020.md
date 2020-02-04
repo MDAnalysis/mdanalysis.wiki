@@ -7,6 +7,7 @@ The currently proposed projects are:
 2. Command Line Interface (CLI)
 3. Interoperability with RDKit
 4. Improved atom selections
+5. Serialize Universes for parallel computation
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -23,6 +24,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 2 | [Command Line Interface (CLI)](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-command-line-interface-cli) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri @orbeckst
 | 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst 
+| 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/hard | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst  
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
@@ -93,3 +95,26 @@ A good starting issue is [#2436](https://github.com/MDAnalysis/mdanalysis/issues
 - @orbeckst
 - @IAlibay
 - @fiona-naughton
+
+## Project 5: Serialize Universes for parallel computation
+
+The [`Universe`](https://www.mdanalysis.org/UserGuide/universe.html) is the central data structure in MDAnalysis — virtually everything in MDAnalysis starts with it. It contains information about the particles in the system and the trajectory. In order to use parallel analysis approaches in a transparent manner (e.g.m, using multiprocessing, Dask, or MPI) we want to be able to *serialize* a `Universe` into a representation that can be sent over the network or stored to disk. Based on this representation, another process should be able to recreate a copy of the `Universe`. Once this is possible, it is easy to write code that parallelizes analysis over trajectories with approaches such as [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), [Dask](https://dask.org/), or [MPI](https://mpi4py.readthedocs.io/en/stable/).
+
+Python data structures can be serialized as "[pickles](https://docs.python.org/3/library/pickle.html)" but pickles have limitations in what they can contain. In particular, access to trajectory files is difficult and will require extra code to make pickling work. 
+
+In this project you will implement serialization support for `MDAnalysis.Universe`. This will require code changes to large parts of the core code of MDAnalysis (in particular, the coordinate readers and the universe code), writing tests, and documenting the new functionality. As a stretch goal, you could then apply the new functionality for parallelizing analysis with a task-parallel approach.
+
+Completion of the project will enable the seamless use of MDAnalysis in parallel workflows and substantially increase the usability of the library.
+
+Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/mdanalysis/pull/2140) so you don't have to start from zero.
+
+### Relevant skills
+* Python 
+* testing with pytest
+* MDAnalysis I/O
+* parallelization (e.g., multiprocessing, Dask, MPI)
+
+### Mentors
+- @richardjgowers
+- @orbeckst
+ 
