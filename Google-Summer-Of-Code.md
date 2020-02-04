@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2019" alt="Google Summer of Code 2019" align="right" width="33%"/>
+<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2020" alt="Google Summer of Code 2020" align="right" width="33%"/>
 
 MDAnalysis is currently applying as a Mentoring Org for Google Summer of Code 2020. We will update this page with information for GSoC students once we know if our application was successful (on February 20, 2020). **Until then, ignore the rest of this page.**
 
@@ -50,7 +50,7 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following devs have expressed interest in mentoring for GSoC in 2019:
+The following devs have expressed interest in mentoring for GSoC in 2020:
 
 - Richard [@richardjgowers](https://github.com/richardjgowers)
 - Oliver [@orbeckst](https://github.com/orbeckst)
