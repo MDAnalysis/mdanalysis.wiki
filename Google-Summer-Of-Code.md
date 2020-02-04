@@ -52,11 +52,11 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 The following devs have expressed interest in mentoring for GSoC in 2019:
 
-- [Richard](https://github.com/richardjgowers)
-- [Oliver](https://github.com/orbeckst)
-- [Irfan](https://github.com/IAlibay)
-- [Phillip](https://github.com/PicoCentauri)
-- [Fiona](https://github.com/fiona-naughton)
+- Richard [@richardjgowers](https://github.com/richardjgowers)
+- Oliver [@orbeckst](https://github.com/orbeckst)
+- Irfan [@IAlibay](https://github.com/IAlibay)
+- Phillip [@PicoCentauri](https://github.com/PicoCentauri)
+- Fiona [@fiona-naughton](https://github.com/fiona-naughton)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
