@@ -1,10 +1,5 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2020" alt="Google Summer of Code 2020" align="right" width="33%"/>
 
-MDAnalysis is currently applying as a Mentoring Org for Google Summer of Code 2020. We will update this page with information for GSoC students once we know if our application was successful (on February 20, 2020). **Until then, ignore the rest of this page.**
-
-(If you're curious, you *can* look at the [[Project Ideas 2020]].) 
-***
-
 MDAnalysis is hosting  **[Google Summer of Code 2020](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
