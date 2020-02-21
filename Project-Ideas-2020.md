@@ -8,6 +8,7 @@ The currently proposed projects are:
 3. Interoperability with RDKit
 4. Improved atom selections
 5. Serialize Universes for parallel computation
+6. Implement support for Gromacs' TNG file format.
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -25,6 +26,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers @IAlibay
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst, @IAlibay, @fiona-naughton
 | 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/challenging | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst, @IAlibay, @fiona-naughton 
+| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020project-6-implement-tng-support) | challenging | write Cython bindings to the TNG library and write classes to bring this information into MDAnalysis | Cython, C++ | @richardjgowers
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
@@ -119,3 +121,18 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 - @orbeckst
 - @IAlibay
 - @fiona-naughton
+
+## Project 6: Implement TNG support
+
+The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. MDAnalysis, however, cannot read or write TNG files. We started to work on the bases of that support with the PyTNG library, but most of the work remains to be done.
+
+### Relevant skills
+
+This project would be a good way to build skills in:
+- Connecting a C library to python using Cython
+- Dealing with binary file formats
+- Test driven development
+
+### Mentors
+
+- @richardjgowers
