@@ -69,7 +69,7 @@ We expect you to be an engaged member of the MDAnalysis community. In particular
 
 **Communication**
 
-- Write a short report for us once a week
+- Write a short report for us once a week (a short blog post is ideal!)
 - Commit early and commit often! Push to github so that we can see and review your work.
 - Actively work on our project timeline and communicate with us during the community bonding period
 - Communicate every working day with your mentor. Just say "Hello" if you like. It can be via email, skype, github comments, etc
