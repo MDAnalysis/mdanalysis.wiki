@@ -34,7 +34,7 @@ Note
 
 Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 
-## Do you want to see my work?
+## Do you want to see my work and learn more about me?
 Yes, please! 
 
 * Tell us a bit more about your background, e.g., have you worked on other open source projects, have you used Python/C/C++, have you used pull requests with reviews on GitHub, have you experience with writing tests, have you participated in GSoC before ...
