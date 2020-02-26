@@ -1,0 +1,108 @@
+Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
+
+Please read
+* [GSoC 2020 with MDAnalysis blog post](https://www.mdanalysis.org/2020/02/22/gsoc2020/)
+* our [general GSoC page](Google-Summer-Of-Code)
+* our [Project ideas page](Project-Ideas-2020)
+* Google's [GSoC home](https://summerofcode.withgoogle.com/) page
+* Google's [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq)
+
+We grouped questions and answers in broad categories:
+
+1. [Contact](#contact)
+2. [Choosing projects](#choosing-projects)
+3. [Preparation](#preparation)
+4. [Proposal](#proposal)
+
+If you have questions that are not answered here [contact](#contact) us on the developer mailing list and ask. We are happy to answer your questions.
+
+-----
+
+# Contact
+## How do I contact MDAnalysis?
+All communication regarding GSoC is carried out publicly on the developer mailing list  https://groups.google.com/forum/#!forum/mdnalysis-devel. The email address is **mdnalysis-devel@googlegroups.com**. 
+
+(You can also initially contact us on the user mailing list but we will eventually move conversation to the developer list.)
+
+Note
+1. Initial emails are screened by moderators so first posting will only happen after a delay of a few hours.
+2. **All replies go to the mailing list and not your private email address.** 
+3. Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+
+## I never got a reply to my email!
+**All replies go to the [developer mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) and not your private email address.**
+
+Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+
+## Do you want to see my work?
+Yes, please! 
+
+* Tell us a bit more about your background, e.g., have you worked on other open source projects, have you used Python/C/C++, have you used pull requests with reviews on GitHub, have you experience with writing tests, have you participated in GSoC before ...
+* What interests you in working in the area of computational physics/chemistry/materials?
+* Tell us about your scientific experience (e.g., if you used molecular dynamics simulations or MDAnalysis or other related software).
+
+
+# Choosing projects
+Projects are listed in the [Project Ideas List](Project-Ideas-2020) together with approximate estimates of effort.
+
+## Can I do multiple projects?
+We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 10 week time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
+
+## Do I have to pick a project from the list?
+No, you don't have to pick from the list. We are open to your own project proposal. 
+
+We suggest that you discuss your idea with us so that we can give you more insight into where your idea would fit into the broader requirements of the MDAnalysis project. You can also start with our project ideas and modify. In any case, we're happy to refine your idea together with you.
+
+
+# Preparation
+## What should I do for a successful proposal?
+
+Become familiar with MDAnalysis: What is it used for, how is it used.
+
+Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch the [SciPy 2016 talk on MDAnalysis](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos). 
+
+Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
+
+We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
+
+_We are happy to work with you on refining your project ideas, based on your experience._
+
+## Can I contact you about the proposal before I submit it?
+
+Yes, definitely, you should contact us!
+
+Our ideas is list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
+
+# Proposal
+GSoC applicants will have to submit a proposal for their planned work through Google. MDAnalysis mentors will evaluate proposals.
+
+## Will I be selected based on my proposal alone?
+1. No.
+2. No.
+3. No.
+
+If you don't actively engage with us prior to submitting a proposal we will just reject your proposal, no matter how good it sounds. We need to know that we can work together.
+
+## What needs to be in a proposal?
+See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
+
+See also Google's [GSoC Guide: Writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal).
+
+Remember, we are happy to work with you to make your proposal great and a good fit for MDAnalysis!
+
+## How long is a proposal?
+
+We would expect a proposal to be at least a few pages of a structured document (at least 1,000 – 1,500 words, more is ok) that outlines what problems you are addressing and how you are going to solve them, with examples that gives us some idea what you will actually do. Detail is good as it allows us to make more informed decisions and shows us that you can familiarize with a new topic efficiently.
+
+Include a time line that demonstrates feasibility.
+
+A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
+
+## What are your evaluation criteria?
+Ultimately, your proposal has to convince us of the following:
+
+1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have *impact*).
+2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoC).
+3. Your project makes good use of the provided resources provided by GSoC (e.g., appropriate for the time frame that you get a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) for, good use of mentors' time, ...) 
+
+ 
