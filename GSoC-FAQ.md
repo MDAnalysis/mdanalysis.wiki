@@ -105,4 +105,5 @@ Ultimately, your proposal has to convince us of the following:
 2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoC).
 3. Your project makes good use of the provided resources provided by GSoC (e.g., appropriate for the time frame that you get a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) for, good use of mentors' time, ...) 
 
+Additionally, we take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the mailing lists and during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
  
