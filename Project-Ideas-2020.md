@@ -124,7 +124,7 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 
 ## Project 6: Implement TNG support
 
-The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. MDAnalysis, however, cannot read or write TNG files. We started to work on the bases of that support with the PyTNG library, but most of the work remains to be done.
+The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. MDAnalysis, however, cannot read or write TNG files. We started to work on the bases of that support with the [PyTNG](https://github.com/MDAnalysis/pytng) library, but most of the work remains to be done.
 
 ### Relevant skills
 
