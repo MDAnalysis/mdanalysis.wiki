@@ -74,6 +74,11 @@ Yes, definitely, you should contact us!
 
 Our ideas is list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
 
+## Do I need to have knowledge of molecular simulations?
+A developer without knowledge of molecular simulation could do a GScC project with us, but we recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful students are the ones who want to use the tools that they are writing.
+
+See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
+
 # Proposal
 GSoC applicants will have to submit a proposal for their planned work through Google. MDAnalysis mentors will evaluate proposals.
 
