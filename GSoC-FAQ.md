@@ -57,13 +57,14 @@ We suggest that you discuss your idea with us so that we can give you more insig
 # Preparation
 ## What should I do for a successful proposal?
 
-Become familiar with MDAnalysis: What is it used for, how is it used.
+1. Become familiar with MDAnalysis: What is it used for, how is it used.
 
-Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch the [SciPy 2016 talk on MDAnalysis](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos). 
+   Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch the [SciPy 2016 talk on MDAnalysis](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos). 
 
-Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
+   Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
 
-We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
+   We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
+2. Interact with us: contribute some code and go through the pull request/review/merge process, ask relevant questions on the mailing lists
 
 _We are happy to work with you on refining your project ideas, based on your experience._
 
