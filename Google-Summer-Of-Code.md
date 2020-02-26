@@ -5,7 +5,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2020](https://summerofcode.withg
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
-<!-- Start by reading the [MDAnalysis GSoC blog post](UPDATE_ME) and then come back here. -->
+Start by reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2020/02/22/gsoc2020/) and then come back here and read the whole page. We also have a [GSoC Frequently Asked Questions](GSoC-FAQ) page that we are updating as we get more questions.
 
 The application window opens on  **March 16, 2020** and closes on **March 31, 2020** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
 
@@ -20,9 +20,9 @@ The application window opens on  **March 16, 2020** and closes on **March 31, 20
 
 # How to Contact MDAnalysis
 
-You are more than welcome to contact us before submitting your application, we will be happy to advise you on most aspects of the process. Getting in touch first is especially recommended if you are planning to apply to work on an original idea, rather than one of our suggestions.
+**You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
 
-So if you want to introduce yourself, discuss ideas or your application feel free to write a mail to either the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list or the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list.
+So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
 
 # Project Ideas
 Look at the [[Project Ideas 2020]] page.
