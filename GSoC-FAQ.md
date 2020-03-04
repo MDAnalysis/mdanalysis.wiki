@@ -105,6 +105,8 @@ Include a time line that demonstrates feasibility.
 A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
 
 ## What are your evaluation criteria?
+We are interested in students that demonstrate to us commitment and convince us that they can be successful with their proposed project.
+
 Ultimately, your proposal has to convince us of the following:
 
 1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have *impact*).
