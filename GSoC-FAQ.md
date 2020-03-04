@@ -80,7 +80,7 @@ A developer without knowledge of molecular simulation could do a GSoC project wi
 See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
 
 # Proposal
-GSoC applicants will have to submit a proposal for their planned work through Google. MDAnalysis mentors will evaluate proposals.
+GSoC applicants will have to submit a proposal (your written application that you submit through the GSoC website) for their planned work through Google. MDAnalysis mentors will evaluate proposals.
 
 ## Will I be selected based on my proposal alone?
 1. No.
