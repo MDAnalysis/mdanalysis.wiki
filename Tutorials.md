@@ -1,5 +1,6 @@
 MDAnalysis is primarily a library that allows the user to write their own code. In order to make the transition from using ready-made scripts or tools to writing your own, tutorials are available.
 
+  1. The [Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html) should be the first thing you do when you are new to MDAnalysis.
   1. [Introductory MDAnalysis Tutorial](http://www.MDAnalysis.org/MDAnalysisTutorial/): covers installation, important data structures, trajectory analysis, and using algorithms in MDAnalysis.analysis
   1. [A simple tutorial on analysing membrane protein simulations](http://philipwfowler.wordpress.com/2014/09/03/a-simple-tutorial-on-analysing-membrane-protein-simulations/) by [Phil Fowler](http://philipwfowler.wordpress.com/)
   1. [MDAnalysis Workshop](https://github.com/Becksteinlab/MDAnalysis-workshop) at the 2015 CECAM Macromolecular simulation software workshop: see the [setup instructions](http://becksteinlab.github.io/MDAnalysis-workshop/) and then follow the two Jupyter notebooks [MDAnalysis_Workshop_Part_1.ipynb](http://nbviewer.ipython.org/github/Becksteinlab/MDAnalysis-workshop/blob/master/notebooks/MDAnalysis_Workshop_Part_1.ipynb) and [MDAnalysis_Workshop_Part_2.ipynb](http://nbviewer.ipython.org/github/Becksteinlab/MDAnalysis-workshop/blob/master/notebooks/MDAnalysis_Workshop_Part_2.ipynb)
