@@ -22,13 +22,13 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 
 | project | name | difficulty | description | skills | mentors |
 |---------|---------------------------------------------------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|
-| 1 | [Molecular volume and surface analysis](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-1-molecular-volume-and-surface-analysis) | easy | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst @IAlibay @richardjgowers
-| 2 | [Command Line Interface (CLI)](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-command-line-interface-cli) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri @orbeckst @fiona-naughton
-| 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers @IAlibay
+| 1 | [Molecular volume and surface analysis](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-1-molecular-volume-and-surface-analysis) | easy | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @richardjgowers
+| 2 | [Command Line Interface (CLI)](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-command-line-interface-cli) | easy | create a new package with MDAnalysis-based command line tools | Python, bash, Python packages, CI, MD | @PicoCentauri, @orbeckst, @fiona-naughton
+| 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers, @IAlibay
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst, @IAlibay, @fiona-naughton
 | 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/challenging | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst, @IAlibay, @fiona-naughton 
-| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | write Cython bindings to the TNG library and write classes to bring this information into MDAnalysis | Cython, C | @richardjgowers @orbeckst
-| 7 | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-7-atomgroupgroup-and-rings) | medium | Write analysis module for pi stacking analysis | Python | @richardjgowers @micaela-matta
+| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | write Cython bindings to the TNG library and write classes to bring this information into MDAnalysis | Cython, C | @richardjgowers, @orbeckst, @IAlibay
+| 7 | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-7-atomgroupgroup-and-rings) | medium | Write analysis module for pi stacking analysis | Python | @richardjgowers, @micaela-matta
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
@@ -139,6 +139,7 @@ This project would be a good way to build skills in:
 
 - @richardjgowers
 - @orbeckst
+- @IAlibay
 
 ## Project 7: AtomGroupGroup and Rings
 
