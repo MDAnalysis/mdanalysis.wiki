@@ -9,6 +9,7 @@ The currently proposed projects are:
 4. Improved atom selections
 5. Serialize Universes for parallel computation
 6. Implement support for Gromacs' TNG file format.
+7. AtomGroupGroup and Rings
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -26,7 +27,8 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers @IAlibay
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst, @IAlibay, @fiona-naughton
 | 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/challenging | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst, @IAlibay, @fiona-naughton 
-| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | write Cython bindings to the TNG library and write classes to bring this information into MDAnalysis | Cython, C++ | @richardjgowers
+| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | write Cython bindings to the TNG library and write classes to bring this information into MDAnalysis | Cython, C | @richardjgowers @orbeckst
+| 7 | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-7-atomgroupgroup-and-rings) | medium | Write analysis module for pi stacking analysis | Python | @richardjgowers @micaela-matta
 
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
@@ -137,3 +139,31 @@ This project would be a good way to build skills in:
 
 - @richardjgowers
 - @orbeckst
+
+## Project 7: AtomGroupGroup and Rings
+
+It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
+It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
+
+For systems with aromatic rings (eg benzene like structures), these rings can be defined as a position (ie the center of the ring) but also a vector representing the direction they are facing.
+This could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
+
+This project would implement
+- Implementing a class to represent this array of grouped atoms
+- Implementing a RingClass, which is the special case of the array of grouped atoms
+- Implementing ring finding functions to quickly define these groups
+- Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
+
+### Related issues:
+- https://github.com/MDAnalysis/mdanalysis/issues/1861
+- https://github.com/MDAnalysis/mdanalysis/issues/2188
+
+### Relevant skills
+
+- Python
+- Graph theory (eg the networkx package)
+
+### Mentors
+
+- @richardjgowers
+- @micaela-matta
