@@ -116,7 +116,8 @@ you have been seriously engaged with the MDAnalysis project.
 We have a list of [easy bugs] to work on in our issue tracker on
 GitHub. We also appreciate if you write more tests or update/improve
 our documentation. To start developing for MDAnalysis have a look at
-our [guide for developers][dev-guide] and write us on the
+our [guide for developers][dev-guide] and follow the workflow there.
+Write to us on the
 [mailing list] if you have more questions about setting up a
 development environment.
 
@@ -143,5 +144,5 @@ To get a feeling for the code and get some experience with our code you can go a
 
 
 [easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
-[dev-guide]: https://github.com/MDAnalysis/mdanalysis/wiki/Guide-for-Developers
+[dev-guide]: https://www.mdanalysis.org/UserGuide/contributing_code.html
 [mailing list]: https://groups.google.com/forum/#!forum/mdnalysis-discussion
