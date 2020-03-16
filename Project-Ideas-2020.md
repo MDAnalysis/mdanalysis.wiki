@@ -59,10 +59,11 @@ As a stretch goal and depending on the performance we might also want to impleme
 - @IAlibay
 - @orbeckst
 
-## Project 2: Command Line Interface (CLI)
+## Project 2: Extensions of the `AnalysisBase` Framework
 
-Many users just want to do a simple analysis of their simulations or just want to do some housekeeping on their simulation data (like converting trajectory formats). See issue [#2377](https://github.com/MDAnalysis/mdanalysis/issues/2377). Powerful analysis libraries for the CLI already exist for example at the [GROMACS project](http://manual.gromacs.org/current/reference-manual/analysis.html?highlight=analysis), however, they are bound to their file formats.
-MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/documentation_pages/topology/init.html) and already contains several [analysis classes](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) but requires some knowledge of Python and of the library itself. In this project, you will build a command line interface for simple tasks. This can be started by implementing a simple trajectory converter as in [mdtraj's mdconvert](http://mdtraj.org/latest/mdconvert.html) and later extended to include the MDAnalysis analysis classes.
+MDAnalysis already contains a lot of powerful [analysis classes](https://www.mdanalysis.org/docs/documentation_pages/analysis_modules.html) like i.e. for calculating root mean square displacements (RMSDs). However, for batch processing of several MD systems, it can be useful to also to call analysis methods from the command line (See issue [#2377](https://github.com/MDAnalysis/mdanalysis/issues/2377)). Powerful analysis libraries for the CLI already exist for example at the [GROMACS project](http://manual.gromacs.org/current/reference-manual/analysis.html?highlight=analysis), however, they are bound to their file formats. MDAnalysis can handle many [file formats](https://www.mdanalysis.org/docs/documentation_pages/topology/init.html) but requires some knowledge of Python and of the library itself. There also exist downstream tools such as maicos and taurenmd that make use of the MDAnalysis analysis classes. But building these tools based on the current implementation of `AnalysisBase` Framework requires a lot of work. 
+
+In this project, you will extend the `AnalysisBase` framework to be easier detectable and incorporated in third-party projects. In the end, this should allow building an automatic command-line interface for the analysis classes and an easier development of new projects based on the `AnalysisBase` class.
 
 ### Mentors
 - @PicoCentauri
