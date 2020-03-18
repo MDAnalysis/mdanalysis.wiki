@@ -126,18 +126,30 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 - @fiona-naughton
 
 ## Project 6: Implement TNG support
+*Note: To make this project viable we still need to get a co-mentor from the Gromacs developer community on board. — @orbeckst 2020-03-18*
 
-The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. MDAnalysis, however, cannot read or write TNG files. We started to work on the bases of that support with the [PyTNG](https://github.com/MDAnalysis/pytng) library, but most of the work remains to be done.
+The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. However, the TNG format is still not completely defined and not fully production ready; it is not the default Gromacs format yet.
+
+In this project you would work towards finalizing the TNG format (together with a mentor from Gromacs and MDAnalysis) with the goal to make it usable in any MD analysis code (including MDAnalysis). The preliminary objectives would be:
+
+1. Fully define the API and capabilities of TNG. 
+2) Write documentation.
+3) Write a reference library implementation (C or C++).
+4) Write tests.
+5) Bonus: Write Python bindings (see start in our [pytng](https://github.com/MDAnalysis/pytng) library) and integrate with MDAnalysis
+
 
 ### Relevant skills
 
 This project would be a good way to build skills in:
+- Developing an interoperable file format.
 - Connecting a C library to python using Cython
 - Dealing with binary file formats
 - Test driven development
 
 ### Mentors
 
+- ? (Gromacs)
 - @richardjgowers
 - @orbeckst
 - @IAlibay
