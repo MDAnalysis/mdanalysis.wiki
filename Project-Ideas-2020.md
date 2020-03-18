@@ -133,10 +133,10 @@ The Gromacs simulation engine can generate TNG (Trajectory New Generation) files
 In this project you would work towards finalizing the TNG format (together with a mentor from Gromacs and MDAnalysis) with the goal to make it usable in any MD analysis code (including MDAnalysis). The preliminary objectives would be:
 
 1. Fully define the API and capabilities of TNG. 
-2) Write documentation.
-3) Write a reference library implementation (C or C++).
-4) Write tests.
-5) Bonus: Write Python bindings (see start in our [pytng](https://github.com/MDAnalysis/pytng) library) and integrate with MDAnalysis
+2. Write documentation.
+3. Write a reference library implementation (C or C++).
+4. Write tests.
+5. Bonus: Write Python bindings (see start in our [pytng](https://github.com/MDAnalysis/pytng) library) and integrate with MDAnalysis
 
 
 ### Relevant skills
