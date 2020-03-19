@@ -52,6 +52,8 @@ The following devs have expressed interest in mentoring for GSoC in 2020:
 - Irfan [@IAlibay](https://github.com/IAlibay)
 - Phillip [@PicoCentauri](https://github.com/PicoCentauri)
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
+- Micaela [@micaela-matta](https://github.com/micaela-matta)
+- João [@joaomcteixeira](https://github.com/joaomcteixeira)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
