@@ -72,7 +72,17 @@ _We are happy to work with you on refining your project ideas, based on your exp
 
 Yes, definitely, you should contact us!
 
+You are encouraged to share draft proposals with us so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
+
 Our ideas list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
+
+## How should I contact you for feedback on my proposal?
+
+We keep all communications public as transparency and openness are some of the core values of our community. Share a link to a Google doc on the mailing list so that we can *comment* on a draft. (Don't include edit permissions, only you should be able to edit the doc.)
+
+(If you’re worried about being plagiarized: Once we have read your proposal and we suddenly see a second one pop up that looks like yours, we know who has been plagiarizing. Plagiarism is a major ethical breach and in all cases where we detect it or any other unethical behavior we will consider reporting the case to Google.)
+
+
 
 ## Do I need to have knowledge of molecular simulations?
 A developer without knowledge of molecular simulation could do a GSoC project with us, but we recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful students are the ones who want to use the tools that they are writing.
