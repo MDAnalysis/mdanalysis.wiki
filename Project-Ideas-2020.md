@@ -129,30 +129,39 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 ## Project 6: Implement TNG support
 *Note: To make this project viable we still need to get a co-mentor from the Gromacs developer community on board. — @orbeckst 2020-03-18*
 
-The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more potent than the traditional XTC and TRR formats, it is expected to replace them in the next few years. However, the TNG format is still not completely defined and not fully production ready; it is not the default Gromacs format yet.
+The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more powerful than the traditional XTC and TRR formats, it is expected to replace them in the next few years. However, the TNG format is still not widely adopted, not even in Gromacs. The current status of the format:
+
+1. TNG has all major features defined (although a more polished API might be desirable).
+2. The current C code in  https://github.com/gromacs/tng is considered the reference implementation by Gromacs developers.
+3. More tests are needed.
+4. At the moment there is no-one who is really looking after the code. (At least at a cursory glance, documentation is hard to find;  presumably https://github.com/gromacs/tng/blob/master/Trajectoryformatspecification.mk  is important as well as the JCC 2014 paper (and the 2011 one). )
+5. The Gromacs devs consider porting the existing C code to C++ would be the next important step so that at least Gromacs itself can move towards TNG adoption.
 
 In this project you would work towards finalizing the TNG format (together with a mentor from Gromacs and MDAnalysis) with the goal to make it usable in any MD analysis code (including MDAnalysis). The preliminary objectives would be:
 
-1. Fully define the API and capabilities of TNG. 
-2. Write documentation.
-3. Write a reference library implementation (C or C++).
-4. Write tests.
-5. Bonus: Write Python bindings (see start in our [pytng](https://github.com/MDAnalysis/pytng) library) and integrate with MDAnalysis
+1. Generate extensive tests.
+1. Port existing TNG C code to C++ (using test-driven development)
+2. Write the API documentation  (doxygen strings + minimal example for how to use the library)
+3. Stretch goal: Create a Python wrapper (based on https://github.com/MDAnalysis/pytng or other approaches).
+
+Note (M. Eric Irrgang): Consider [Eigen](http://eigen.tuxfamily.org/index.php)/mdspan/mdarray buffer layout (and descriptors) to allow zero-copy data interchange across library binaries and allow super-fast numpy compatibility. 
 
 
 ### Relevant skills
 
 This project would be a good way to build skills in:
-- Developing an interoperable file format.
-- Connecting a C library to python using Cython
+- C++ for I/O
 - Dealing with binary file formats
 - Test driven development
+- Connecting a C++ library to Python using Cython
 
 ### Mentors
 
-- ? (Gromacs)
+- Paul Bauer ? (Gromacs)
 - @richardjgowers
 - @orbeckst
+
+consultation: M. Eric Irrgang
 - @IAlibay
 
 ## Project 7: AtomGroupGroup and Rings
