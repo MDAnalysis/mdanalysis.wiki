@@ -112,6 +112,8 @@ We would expect a proposal to be at least a few pages of a structured document (
 
 Include a time line that demonstrates feasibility.
 
+Include references (citations to scientific papers, links to web pages and repositories).
+
 A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
 
 ## What are your evaluation criteria?
