@@ -27,7 +27,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers, @IAlibay
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst, @IAlibay, @fiona-naughton
 | 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/challenging | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst, @IAlibay, @fiona-naughton 
-| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | define, document, test the TNG format, write reference implementation, write Python bindings for use with MDAnalysis | C/C++, Cython | @richardjgowers, @orbeckst, @IAlibay
+| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | define, document, test the TNG format, write reference implementation, write Python bindings for use with MDAnalysis | C/C++, Cython | Paul Bauer (Gromacs), @richardjgowers, @orbeckst, @IAlibay
 | 7 | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-7-atomgroupgroup-and-rings) | medium | Write analysis module for pi stacking analysis | Python | @richardjgowers, @micaela-matta
 
 # Project descriptions
@@ -127,12 +127,13 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 - @fiona-naughton
 
 ## Project 6: Implement TNG support
-*Note: To make this project viable we still need to get a co-mentor from the Gromacs developer community on board. — @orbeckst 2020-03-18*
+
+'''NOTE: This project is co-mentored between the Gromacs Development Team and MDAnalysis.'' Development will take place in the Gromacs Gitlab org https://gitlab.com/gromacs and discussions will primarily take place on the Gromacs developer mailing list.
 
 The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more powerful than the traditional XTC and TRR formats, it is expected to replace them in the next few years. However, the TNG format is still not widely adopted, not even in Gromacs. The current status of the format:
 
 1. TNG has all major features defined (although a more polished API might be desirable).
-2. The current C code in  https://github.com/gromacs/tng is considered the reference implementation by Gromacs developers.
+2. The current C code in  https://gitlab.com/gromacs/tng is considered the reference implementation by Gromacs developers.
 3. More tests are needed.
 4. At the moment there is no-one who is really looking after the code. (At least at a cursory glance, documentation is hard to find;  presumably https://github.com/gromacs/tng/blob/master/Trajectoryformatspecification.mk  is important as well as the JCC 2014 paper (and the 2011 one). )
 5. The Gromacs devs consider porting the existing C code to C++ would be the next important step so that at least Gromacs itself can move towards TNG adoption.
@@ -157,11 +158,12 @@ This project would be a good way to build skills in:
 
 ### Mentors
 
-- Paul Bauer ? (Gromacs)
+- Paul Bauer (Gromacs)
 - @richardjgowers
 - @orbeckst
 
-consultation: M. Eric Irrgang
+consultation: 
+- M. Eric Irrgang
 - @IAlibay
 
 ## Project 7: AtomGroupGroup and Rings
