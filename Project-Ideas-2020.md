@@ -135,7 +135,7 @@ The Gromacs simulation engine can generate TNG (Trajectory New Generation) files
 1. TNG has all major features defined (although a more polished API might be desirable).
 2. The current C code in  https://gitlab.com/gromacs/tng is considered the reference implementation by Gromacs developers.
 3. More tests are needed.
-4. At the moment there is no-one who is really looking after the code. (At least at a cursory glance, documentation is hard to find;  presumably https://github.com/gromacs/tng/blob/master/Trajectoryformatspecification.mk  is important as well as the JCC 2014 paper (and the 2011 one). )
+4. At the moment there is no-one who is really looking after the code. (At least at a cursory glance, documentation is hard to find;  presumably https://gitlab.com/gromacs/tng/-/blob/master/Trajectoryformatspecification.mk  is important as well as the JCC 2014 paper (and the 2011 one). )
 5. The Gromacs devs consider porting the existing C code to C++ would be the next important step so that at least Gromacs itself can move towards TNG adoption.
 
 In this project you would work towards finalizing the TNG format (together with a mentor from Gromacs and MDAnalysis) with the goal to make it usable in any MD analysis code (including MDAnalysis). The preliminary objectives would be:
