@@ -125,3 +125,10 @@ Ultimately, your proposal has to convince us of the following:
 
 Additionally, we take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the mailing lists and during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
  
+## I want to use existing code – should I mention this in the proposal?
+
+Yes, absolutely. You need to include
+1. original source of the code (url, repository, …)
+2. the license under which the code can be used
+
+Check that the license is compatible with GPL v2 and state it in the proposal.
