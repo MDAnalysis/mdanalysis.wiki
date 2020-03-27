@@ -132,3 +132,9 @@ Yes, absolutely. You need to include
 2. the license under which the code can be used
 
 Check that the license is compatible with GPL v2 and state it in the proposal.
+
+## Do I really need to have merged code? I have a great proposal!!!
+
+**We will ignore proposals from any applicant who has not met our requirements**, in particular the requirement to have code merged into MDAnalysis.
+
+The interaction between applicant and developers over actual code is an important component in our proposal evaluation.
