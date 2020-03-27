@@ -128,7 +128,7 @@ Some initial work had been completed in [PR 2140](https://github.com/MDAnalysis/
 
 ## Project 6: Implement TNG support
 
-'''NOTE: This project is co-mentored between the Gromacs Development Team and MDAnalysis.'' Development will take place in the Gromacs Gitlab org https://gitlab.com/gromacs and discussions will primarily take place on the Gromacs developer mailing list.
+**NOTE: This project is co-mentored between the Gromacs Development Team and MDAnalysis.** Development will take place in the Gromacs Gitlab org https://gitlab.com/gromacs and discussions will primarily take place on the Gromacs developer mailing list.
 
 The Gromacs simulation engine can generate TNG (Trajectory New Generation) files. The TNG format is more powerful than the traditional XTC and TRR formats, it is expected to replace them in the next few years. However, the TNG format is still not widely adopted, not even in Gromacs. The current status of the format:
 
