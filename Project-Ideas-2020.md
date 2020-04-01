@@ -27,7 +27,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 3 | [Interoperability with RDKit](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-interoperability-with-rdkit) | medium | add capability to MDAnalysis to use the RDKit API to convert data structures between MDAnalysis and RDKit | MDAnalysis, RDKit, Python, C++ (?) | @richardjgowers, @IAlibay
 | 4 | [Improved atom selections](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-improved-atom-selections) | medium | replace the selection parsing code with a more flexible parser | Python | @orbeckst, @IAlibay, @fiona-naughton
 | 5 | [Serialize Universes for parallel computation](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-serialize-universes-for-parallel-computation) | medium/challenging | make the central `Universe` data structure serializable with Pickle to enable simple parallelization with Dask or MPI | Python, MDAnalysis I/O, task-based parallelization | @richardjgowers, @orbeckst, @IAlibay, @fiona-naughton 
-| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | define, document, test the TNG format, write reference implementation, write Python bindings for use with MDAnalysis | C/C++, Cython | Paul Bauer (Gromacs), @richardjgowers, @orbeckst, @IAlibay
+| 6 | [Implement TNG support](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-6-implement-tng-support) | challenging | define, document, test the TNG format, write reference implementation, write Python bindings for use with MDAnalysis | C/C++, Cython | @acmnpv ([Gromacs](https://gitlab.com/gromacs/gromacs)), @richardjgowers, @orbeckst, @IAlibay
 | 7 | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-7-atomgroupgroup-and-rings) | medium | Write analysis module for pi stacking analysis | Python | @richardjgowers, @micaela-matta
 
 # Project descriptions
@@ -158,7 +158,7 @@ This project would be a good way to build skills in:
 
 ### Mentors
 
-- Paul Bauer (Gromacs)
+- [@acmnpv](https://github.com/acmnpv) (Paul Bauer from the [Gromacs](https://gitlab.com/gromacs/gromacs) project)
 - @richardjgowers
 - @orbeckst
 
