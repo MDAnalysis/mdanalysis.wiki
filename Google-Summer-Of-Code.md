@@ -54,6 +54,7 @@ The following devs have expressed interest in mentoring for GSoC in 2020:
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
 - Micaela [@micaela-matta](https://github.com/micaela-matta)
 - João [@joaomcteixeira](https://github.com/joaomcteixeira)
+- Paul [@acmnpv](https://github.com/acmnpv) ([Gromacs](https://gitlab.com/gromacs/gromacs) project)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
