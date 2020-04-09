@@ -68,6 +68,14 @@ Dealing with MD data in a unified is the core task in MDAnalysis, therefore we s
 - updating AtomGroup
 - highlighting some AtomGroup or Residue methods
 
+#### Interoperability
+- API compatibility enables conversion between different data structures
+- [_converter_ framework](https://www.mdanalysis.org/mdanalysis/documentation_pages/converters.html)
+  - ParmEd
+  - MMTF
+  - Possibly: RDKit, VMD molfile, mdtraj, ...
+- Possibly: downstream CLI-based analysis frameworks
+
 ### Enabling algorithms
 What do we use under the hood?
 
