@@ -1,6 +1,16 @@
 This page collects notes for **mentors** for [[Google Summer Of Code]].
 
 ## Process
+### Proposal review
+All communications regarding proposal review are conducted in private using the [@gsoc-mentors team discussion](https://github.com/orgs/MDAnalysis/teams/gsoc-mentors) (in private mode). 
+
+For the detailed process see [[GSoC Proposal Review]].
+
+The process results in a ranked list of candidates and their proposals together with one primary mentor and at least one secondary mentor. Based on this list, the org admins request slot numbers from Google. 
+
+Based on the available slot numbers, the highest ranked proposals are accepted for GSoC.
+
+Students will *only be informed by Google* at the official date if they have been accepted; neither mentors nor org admins may tell students if they have or have not been successful.
 
 ### Initial introductions
 1. Video-conference meeting between student and mentors
