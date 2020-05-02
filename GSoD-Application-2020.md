@@ -46,6 +46,7 @@ Our mentors and core developers have a great deal of experience onboarding stude
 | 2       | [Migration guide and cheat sheet](#migration-guide-and-cheat-sheet)                | Concisely summarise how to do common tasks in MDAnalysis, and create a   guide for users from other analysis packages | ??      |
 | 3       | [Best practices for coding with MDAnalysis](#best-practices-for-coding-with-mdanalysis)      | Create a guide for new developers explaining best practices for writing   analysis                                    | ??      |
 | 4       | [Handling data from specific MD engines/formats](#handling-data-from-specific-md-engines) | In-depth guide to working with specific formats                                                                       | ??      |
+| 5 | [API Guide](#api-guide) | | @richardjgowers |
 
 ### Under the hood: the algorithms of analysis
 
@@ -80,6 +81,19 @@ MDAnalysis provides a modular toolkit for easily implementing custom analysis me
 MDAnalysis supports reading data from a wide variety of formats, each with their own idiosyncrasies. User expectations often do not align with MDAnalysis actually handles data from a particular format. In-depth documentation on how to deal with data from specific engines both clarifies what MDAnalysis is doing under the hood, and empowers users to write their own input parser if they need to.
 
 The user guide can serve as a starting point. It has a page on each file format, along with notes on particular implementation quirks. 
+
+### API Guide
+
+The current documentation is a mix of API reference and user documentation built using Sphinx.
+The use of Sphinx has influenced the documentation to roughly follow the structure of the source code,
+which is not the most intuitive approach for users.
+Last year's GSOD introduced a user guide, which was designed to improve on the existing documentation by focusing on what users require irrespective of the layout within the software package.
+This project would build upon these efforts in an orthogonal manner,
+by creating developer API documentation which instead follows the layout of the project source code.
+
+This project would focus on documentation for power users and developers,
+explaining how to expand the package.
+
 
 ## Current documentation
 
