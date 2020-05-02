@@ -94,6 +94,14 @@ by creating developer API documentation which instead follows the layout of the 
 This project would focus on documentation for power users and developers,
 explaining how to expand the package.
 
+Example topics to be included:
+* How to include a new file reader in the package
+  * In depth guide on how to write new sub modules for `topology/` and `coordinates/`
+* Adding new topology attributes in a system
+  * Explaining the topology system and surrounding metaprogramming and including new attributes
+* Writing C extensions to work with coordinates
+  * Style guide and best practices for building upon `calc_distances.h`
+
 
 ## Current documentation
 
