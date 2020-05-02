@@ -2,6 +2,41 @@
 
 MDAnalysis is applying for [Google Season of Docs](https://developers.google.com/season-of-docs/) 2020. We would love to work with a technical writer to improve and extend our documentation. 
 
+## Previous experience with technical writers or documentation
+
+*If you or any of your mentors have worked with technical writers before, or have developed documentation, please mention this. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs.*
+
+MDAnalysis worked successfully with @lilyminium in GSoD 2019 to produce a user guide separate from the technical reference. This is now the first resource that users are pointed to. It includes a Quick Start Guide to get new users up-and-running quickly; explanations of core data structures, with illustrations; and individual tutorials for each analysis supported by MDAnalysis. 
+
+Our backgrounds and skills meshed well: until then the existing documentation had only been written by developers of the library, so her external perspective was invaluable in choosing which content to incorporate into the user guide. Mentors @orbeckst and @richardjgowers clarified technical aspects of the code, suggested practical examples to include, and helped her prioritise which sections to highlight. 
+
+We streamlined the review process by creating the user guide in a separate repository to the main codebase, and periodically invited opinions from developers via the developer mailing list. This separation meant that many users and developers were unaware of the user guide as it was being constructed, so were unable to offer feedback or nominate topics to explore. Going forward, we will aim for frequent updates to the user mailing list.
+
+@lilyminium already had experience with molecular simulation, but not MDAnalysis; therefore, our discussion was spread between both the user guide and codebase repositories, as @lilyminium learned about the code. We also asked her to subscribe to the developer and user mailing lists, and review them to make a list of commonly asked user questions during the community bonding period. We believe this exposure to the wider community was very helpful in developing documentation that addressed real concerns, and will ask any future technical writers to do the same.
+
+The majority of our technical writing remains as Python Docstrings as submitted from GitHub pull requests. Documentation is required prior to merging any new code or module. We also make educational videos availalbe from our website, from presentations at scientific conferences such as SciPy and PyGrunn, we make educational videos available from our website. For our Workshops and Hackathons, we document and teach the use of MDAnalysis with other libraries such as NumPy and Dask using real-life data for experimentation. Our scientific paper, most recently published in the Proceedings of the 15th Python in Science Conference, details how MDAnalysis abstracts access to raw simulation data, presenting a uniform object-oriented Python interface: one that enables users to rapidly write code that is portable and immediately usable in virtually all biomolecular simulation communities.
+
+--- additional paragraphs that I wrote but are probably not useful --- 
+
+The user guide was created with explicit consideration of accuracy, usability and maintainability. Where possible, example code is given in a stateful ipython shell directive, so that bugs or oudated code either raise errors on compilation or warn a reader that something is wrong. 
+
+The tutorials are written with nbsphinx so they can be viewed as web pages or downloaded as notebooks from the repo. Each tutorial illustrates practical usage of an analysis method, starting from a user from loading their data in, to plotting and explaining the results of the analysis. The implementation is described for the more complex methods, or those that cite potentially closed-access papers.
+
+
+
+
+
+
+## Previous experience with similar programs, such as Google Summer of Code or others
+
+*If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs.*
+
+MDAnalysis has been a participant in GSoC since 2016, first from within the Python Software Foundation, and then as a NumFOCUS sponsored project. Our most recent student, Ninad Bhat, implemented periodic boundary handling in various AtomGroup methods. In 2018 Ayush Suhane integrated faster distance search algorithms for limited distances into our 0.19 Release and posted about the results on his blog. During 2017 GSoC Utkarsh Bansal ported our test framework from nose to pytest, increasing code coverage to 91% and significantly reducing total runtime. Our 2016 GSoC students Fiona Naughton and John Detlefs contributed innovative new features not found in other packages to our biggest release ever, such as a means to combine different data with trajectories and dimensionality reduction algorithms.
+
+Our mentors and core developers have a great deal of experience onboarding students and getting them familiar with our codebase. They are also very adept at explaining the scientific and technical motivation for various parts of MDAnalysis in plain language. With a clear understanding of our user’s motivations and needs, GSoC students have been very successful at independently evaluating existing examples and collaborating with developers to make improvements.
+
+
+
 
 ## Projects (GSoD 2020)
 
