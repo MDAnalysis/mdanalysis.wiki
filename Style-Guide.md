@@ -93,6 +93,7 @@ Any module from the standard library can be used, as well as the following nonst
    * `joblib`
    * `scipy`
    * `matplotlib`
+   * `tqdm`
 
 because these packages are always installed.
 
