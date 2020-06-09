@@ -28,19 +28,20 @@ RELEASE = '0.7.6-dev0'
 ```
 so that people using the [development branch](DevelopmentBranch) from the sources see immediately that this is not a final release. For example, "0.7.6-dev0" is the state _before_ the 0.7.6 release.
 
-# git repository: branches #
-Releases should exist on the _master_ branch:
+# Summary
 
 * declare *feature freeze* on _develop_ via developer list
 * finalise the CHANGELOG file with date
-* *merge* _develop_ into _master_ (make sure that it gets the full release number)
-* increment version
+* *merge* _develop_ into _master_ 
+* increment version (4 places)
 * rebuild c files (See [Issue #667](https://github.com/MDAnalysis/mdanalysis/issues/667))
-* *[[tag|#Tagging]]* the release
 * `python setup.py sdist` for both package/ and testsuite/
 * upload both to **test pypi**
 * download both from test pypi and run tests
 * build docs
+* *[[tag|#Tagging]]* the release
+* push master branch up and make PR
+* increment develop branch ready for next version and make PR
 
 # Preparing distribution tar balls #
 
