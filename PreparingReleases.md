@@ -37,6 +37,10 @@ Releases should exist on the _master_ branch:
 * increment version
 * rebuild c files (See [Issue #667](https://github.com/MDAnalysis/mdanalysis/issues/667))
 * *[[tag|#Tagging]]* the release
+* `python setup.py sdist` for both package/ and testsuite/
+* upload both to **test pypi**
+* download both from test pypi and run tests
+* build docs
 
 # Preparing distribution tar balls #
 
@@ -50,7 +54,6 @@ Releases should exist on the _master_ branch:
 Note:
   * Make sure to add and commit the changes!
   * Test if the distribution (MDAnalysis and MDAnalysisTests) builds successfully and run [[UnitTests]]
-  * Fix code so that all tests are passed (except for known failures). Note that if you worked on any of the **[Cython](http://cython.org/)** code then you should check that the new code was also compiled (monitor the output from `python setup.py build`).
 
 > <font size='1'>
 <blockquote>Note on Cython code (see <a href='http://issues.mdanalysis.org/85'>Issue 85</a> for details):<br>
