@@ -91,6 +91,31 @@ For the detailed NumPy syntax please look at the example files
   then make sure that there are **at least two blank lines above** the reST after a numpy heading; otherwise the sphinx/napoleon parser does not render correctly.
 * Do not use "Example" or "Examples" as a normal section heading (e.g. in module level docs): *only* use it as a [NumPy doc Section](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standardt). It will never be rendered as a normal section and will mess up sectioning.
 
+### Documenting changes
+We use reST constructs to annotate *additions*, *changes*, *deprecations* to the code so that users can quickly learn from the documentation in which version of MDAnalysis the feature is available.
+
+A **newly added module/class/method/attribute/function** gets a [versionadded](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionadded) directive
+```reST
+.. versionadded:: X.Y.Z
+```
+entry in its primary doc section. For parameters and attributes, we typically mention the new entity in a ``.. versionchanged::`` section of the function or class (although a versionadded would also be acceptable).
+
+**Changes** are indicated with a [versionchanged](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionchanged) directive
+```reST
+.. versionchanged:: X.Y.Z
+   Description of the change. Can contain multiple descriptions.
+   Don't assume that you get nice line breaks or formatting, write your text in
+   full sentences that can be read as a paragraph.
+```
+
+**Deprecations** (features that are not any longer recommended for use and that will be removed in future releases) are indicated by the [deprecated](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-deprecated) directive
+```reST
+.. deprecated:: X.Y.Z
+   Describe (1) alternatives (what should users rather use) and 
+   (2) in which future release the feature will be removed.
+```
+When a feature is removed, we remove the deprecation notice and add a [versionchanged](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionchanged) to the docs of the enclosing scope. E.g., when a parameter of a function is removed, we update the docs of the function. Function/class removal are indicated in the module docs. When we remove a whole module, we typically indicate it in the top-level reST docs that contain the TOC tree that included the module.
+
 
 
 ### Writing docs for abstract Base Classes
