@@ -130,6 +130,7 @@ The widely used [ICMJE guidelines on authorship](http://www.icmje.org/recommenda
 The journal prescribes the length of the article. 
 
 Some suggestions
+- Nature Methods — the SciPy paper was published there. 
 - [PLoS Comp Biol](http://journals.plos.org/ploscompbiol/) ([software paper](http://journals.plos.org/ploscompbiol/s/journal-information#loc-contents), requires presubmission inquiry; no length limitations; [authorship policy](http://journals.plos.org/ploscompbiol/s/authorship) requires "Substantial contributions to conception and design, acquisition of data, or analysis and interpretation of data" + more), *Open Access*
 - [J Comp Theory Comp](https://pubs.acs.org/journal/jctcce) (no length limitations as far as I can see) immediate *Gold Open Access* available ($4,000)
 - [J Comp Chem](https://onlinelibrary.wiley.com/journal/1096987x) ([Software News and Updates](https://onlinelibrary.wiley.com/page/journal/1096987x/homepage/forauthors.html), no length limitations(?)) *Gold Open Access* available
