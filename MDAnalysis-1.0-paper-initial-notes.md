@@ -91,6 +91,7 @@ What do we use under the hood?
 - development (CI, testing, PR/review/merge)
 - broad community (mailing lists, issue tracker), conferences, workshops
 - code of conduct
+- future community plans (@IAlibay: particularly in light of recent discussions on DEI, it would be good to have something devoted to our roadmap for continual improvement of diversity within our community).
 
 ### Example uses
 
@@ -125,6 +126,8 @@ The widely used [ICMJE guidelines on authorship](http://www.icmje.org/recommenda
 4. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. 
 
 @orbeckst feels that for software, almost all contributions are important and it is not straightforward to always measure the impact of code contributions; certainly not by line of codes or number of PRs. See also [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html).
+
+@IAlibay feels that the [scipy](https://www.nature.com/articles/s41592-019-0686-2) authorship model of including all contributors but aesthetically separating core from non-core seems attractive if all the authors under "Scipy 1.0 contributors" did indeed get indexed. Including all the contributors would be a good way to celebrate our community, maybe there are scipy-like alternatives we can consider where we include all the contributors but also highlight the work done by core developers? With regards to "impact of code contributions", @IAlibay agrees with @orbeckst, particularly considering that things like reviews and issue discussions are an important part of what makes MDAnalysis move forward.
 
 ## Journal
 The journal prescribes the length of the article. 
