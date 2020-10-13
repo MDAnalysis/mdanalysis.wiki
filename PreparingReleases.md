@@ -41,7 +41,7 @@ so that people using the [development branch](DevelopmentBranch) from the source
 * *[[tag|#Tagging]]* the release
 * push master branch up and make PR
 * increment develop branch ready for next version and make PR
-* update the docs Cloudflare Pagerule (see [DNS notes](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS)) for the latest docs to the new version
+* update the docs (manually change the version in the docs Cloudflare Pagerule and sitemapindex.xml)
 
 # Preparing distribution tar balls #
 
@@ -129,7 +129,8 @@ Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (usi
 ## Update docs  ##
 The docs for a release are displayed at https://docs.mdanalysis.org (also at https://docs.mdanalysis.org/stable). They are build automatically and versioned. 
 
-Because of the way that we manage the doc version information, you must manually update the docs Cloudflare Pagerule (see [DNS: Pagerules](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS#existing-subdomain-forwards-cloudflare-pagerules)) for the latest docs to the new version. Specifically, change the rule `https://www.mdanalysis.org/docs/*` to point to `https://docs.mdanalysis.org/<MAJOR>.<MINOR>.<PATCH>/*`.
+1. Because of the way that we manage the doc version information, you must manually update the docs Cloudflare Pagerule (see [DNS: Pagerules](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS#existing-subdomain-forwards-cloudflare-pagerules)) for the latest docs to the new version. Specifically, change the rule `https://www.mdanalysis.org/docs/*` to point to `https://docs.mdanalysis.org/<MAJOR>.<MINOR>.<PATCH>/*`.
+2. Update the version information in https://github.com/MDAnalysis/MDAnalysis.github.io/blob/master/sitemapindex.xml to point to the new docs (keeps the search on the website current).
 
 ## Update release on anaconda ##
 conda packages are built on conda-forge.
