@@ -38,10 +38,10 @@ so that people using the [development branch](DevelopmentBranch) from the source
 * `python setup.py sdist` for both package/ and testsuite/
 * upload both to **test pypi**
 * download both from test pypi and run tests
-* build docs
 * *[[tag|#Tagging]]* the release
 * push master branch up and make PR
 * increment develop branch ready for next version and make PR
+* update the docs Cloudflare Pagerule (see [DNS notes](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS)) for the latest docs to the new version
 
 # Preparing distribution tar balls #
 
@@ -127,19 +127,9 @@ twine upload -r pypi dist/MDAnalysis-0.16.2.tar.gz
 Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (using the [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) as a reference). Also add it to the [Release Notes](Release-Notes).
 
 ## Update docs  ##
-The docs for a release are displayed at https://www.mdanalysis.org/docs/. They exist in their own repository. Currently, the master docs are still built manually:
-```
-git checkout master && git pull
-pip install package/
-pip install testsuite/
-cd package && python setup.py build_sphinx
-cd ..
+The docs for a release are displayed at https://docs.mdanalysis.org (also at https://docs.mdanalysis.org/stable). They are build automatically and versioned. 
 
-# You need a OAUTH token that gives commit access to the MDAnalysis/docs repo
-export GH_TOKEN=<secret>
-
-./maintainer/deploy_master_docs.sh
-```
+Because of the way that we manage the doc version information, you must manually update the docs Cloudflare Pagerule (see [DNS: Pagerules](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS#existing-subdomain-forwards-cloudflare-pagerules)) for the latest docs to the new version. Specifically, change the rule `https://www.mdanalysis.org/docs/*` to point to `https://docs.mdanalysis.org/<MAJOR>.<MINOR>.<PATCH>/*`.
 
 ## Update release on anaconda ##
 conda packages are built on conda-forge.
