@@ -41,7 +41,7 @@ so that people using the [development branch](DevelopmentBranch) from the source
 * *[[tag|#Tagging]]* the release
 * push master branch up and make PR
 * increment develop branch ready for next version and make PR
-* update the docs (manually change the version in the docs Cloudflare Pagerule and sitemapindex.xml)
+* update the docs (manually change sitemapindex.xml)
 
 # Preparing distribution tar balls #
 
