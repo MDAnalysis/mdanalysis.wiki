@@ -1,6 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2020" alt="Google Summer of Code 2020" align="right" width="33%"/>
 
-MDAnalysis is hosting  **[Google Summer of Code 2020](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
+<!-- MDAnalysis is hosting  **[Google Summer of Code 2020](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!):
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
@@ -16,7 +16,7 @@ The application window opens on  **March 16, 2020** and closes on **March 31, 20
 * You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited).
 * You must be eligible to work in the country you will reside in during the program.
 * You have not already been accepted as a Student in GSoC more than once.
-* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
+* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information. -->
 
 # How to Contact MDAnalysis
 
@@ -25,12 +25,13 @@ The application window opens on  **March 16, 2020** and closes on **March 31, 20
 So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
 
 # Project Ideas
-Look at the [[Project Ideas 2020]] page.
+Look at the [[Project Ideas 2021]] page.
 
 If you have your own idea, talk to us on the mailing list.
 
 **Previous Years**
 
+- [Project Ideas 2020](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2020-Project-Ideas)
 - [Project Ideas 2019](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
 - [Project Ideas 2018](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2018-Project-Ideas)
 - [Project Ideas 2017](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
@@ -45,16 +46,14 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following devs have expressed interest in mentoring for GSoC in 2020:
+The following devs have expressed interest in mentoring for GSoC in 2021:
 
 - Richard [@richardjgowers](https://github.com/richardjgowers)
 - Oliver [@orbeckst](https://github.com/orbeckst)
 - Irfan [@IAlibay](https://github.com/IAlibay)
-- Phillip [@PicoCentauri](https://github.com/PicoCentauri)
+- Lily [@lilyminium](https://github.com/lilyminium)
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
-- Micaela [@micaela-matta](https://github.com/micaela-matta)
-- João [@joaomcteixeira](https://github.com/joaomcteixeira)
-- Paul [@acmnpv](https://github.com/acmnpv) ([Gromacs](https://gitlab.com/gromacs/gromacs) project)
+- Hugo [@hmacdope](https://github.com/hmacdope)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
