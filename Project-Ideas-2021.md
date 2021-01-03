@@ -23,9 +23,9 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @richardjgowers   |
 | 2       | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @micaela-matta        |
-| 3       | [Generalise Groups](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @richardjgowers, @lilyminium, @IAlibay |
-| 4       | [Cythonisation of AtomGroup](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-cythonise-atomgroup)                              | medium     | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @hmacdope                              |
-| 5       | [Extend MDAnalysis Interoperability](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            |                             |                                        |
+| 3       | [Generalise Groups](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @richardjgowers, @lilyminium, @fiona-naughton (?) |
+| 4       | [Cythonisation of AtomGroup](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope, @lilyminium (maybe)|
+| 5       | [Extend MDAnalysis Interoperability](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
 
@@ -89,9 +89,19 @@ Generalising the concept of groups of Atoms to build arbitrary hierarchies allow
 
 ### Objectives
 
+- Design and implement a class to represent these new groups
+- Extend this to the ``chains`` concept and refactor chains to include these
+- Generalise existing methods (e.g. center_of_mass) to these new general groups
+
 ### Relevant skills
 
+- Python
+
 ### Mentors
+
+- @richardjgowers
+- @lilyminium
+- @fiona-naughton (?)
 
 ## Project 4: Cythonise AtomGroup
 
@@ -99,16 +109,28 @@ In pursuit of efficiency and speed, MDAnalysis has been improving its distance c
 
 ### Objectives
 
+- Implement a Cython version of AtomGroup
+
 ### Relevant skills
+- Python / Cython
 
 ### Mentors
+- @richardjgowers
+- @hmacdope
+- @lilyminium (maybe)
 
 ## Project 5: Extend interoperability
 
 MDAnalysis has been pushing towards [interoperability objectives](https://www.mdanalysis.org/2020/08/03/roadmap/). In pursuit of this aim, we have already added converters to the ParmEd and RDKit libraries. We aim to continue this direction by focusing on other relevant packages such as MDTraj, pytraj, OpenBabel, and Psi4.
 
 ### Objectives
+- Create converter classes to and from MDAnalysis to your chosen package
 
 ### Relevant skills
+- Python
+- Any other language relevant to your chosen package (likely C++)
 
 ### Mentors
+
+- @IAlibay
+- @lilyminium
