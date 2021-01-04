@@ -1,4 +1,15 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right"/>
+
+### Important Note:
+
+The MDAnalysis organisation has not yet formally decided if and in what capacity it will apply for GSOC this year. This page currently serves as an area for us to put together some ideas about what GSOC projects could be done this year.
+
+<i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure, letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
+
+<i>To prospective mentors:</i> MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part.
+
+# Overview
+
 A list of projects ideas for [[Google Summer of Code 2021|Google-Summer-Of-Code]].
 
 The currently proposed projects are:
@@ -22,7 +33,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @richardjgowers   |
-| 2       | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @micaela-matta        |
+| 2       | [AtomGroupGroup and Rings](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @micaela-matta, @IAlibay        |
 | 3       | [Generalise Groups](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-3-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @richardjgowers, @lilyminium, @fiona-naughton (?) |
 | 4       | [Cythonisation of AtomGroup](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-4-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope, @lilyminium (maybe)|
 | 5       | [Extend MDAnalysis Interoperability](https://github.com/MDAnalysis/mdanalysis/wiki/Project-Ideas-2020#project-5-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
@@ -82,6 +93,7 @@ This project would implement
 
 - @richardjgowers
 - @micaela-matta
+- @IAlibay
 
 ## Project 3: Generalise Groups
 
