@@ -2,7 +2,7 @@
 
 ### Important Note:
 
-The MDAnalysis organisation has not yet formally decided if and in what capacity it will apply for GSOC this year. This page currently serves as an area for us to put together some ideas about what GSOC projects could be done this year.
+The MDAnalysis organisation has not yet been accepted for GSoC 2021. This page currently serves as an area for us to put together some ideas about what GSOC projects could be done this year.
 
 <i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure, letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
