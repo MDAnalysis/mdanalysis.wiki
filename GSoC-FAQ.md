@@ -29,6 +29,8 @@ Note
 2. **All replies go to the mailing list and not your private email address.** 
 3. Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 
+For [discord: MDAnalysis server](https://discord.com/): sign up with https://discord.gg/fXTSfDJyxE
+
 ## I never got a reply to my email!
 **All replies go to the [developer mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) and not your private email address.**
 
