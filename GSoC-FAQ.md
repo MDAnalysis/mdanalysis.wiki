@@ -85,7 +85,7 @@ We keep all communications public as transparency and openness are some of the c
 
 
 ## Do I need to have knowledge of molecular simulations?
-A developer without knowledge of molecular simulation could do a GSoC project with us, but we recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful students are the ones who want to use the tools that they are writing.
+A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful students are the ones who want to use the tools that they are writing.
 
 See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
 
