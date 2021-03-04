@@ -108,7 +108,7 @@ summary and future work and plans
 
 ## Authorship model
 We need to decide on how we want to deal with authorship. A few potential models:
-1. recent core developers (core developers with recent contributions; example: [SciPy papers](https://github.com/scipy/scipy-articles) such as the [SciPy 1.0](https://github.com/scipy/scipy-articles/tree/master/scipy-1.0) major paper draft)
+1. recent core developers (core developers with recent contributions; example: [SciPy papers](https://github.com/scipy/scipy-articles) such as the [SciPy 1.0](https://github.com/scipy/scipy-articles/tree/master/scipy-1.0) major paper draft), doi:[10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2) (Nature Methods)
 2. all core developers (past and present) (e.g. MDAnalysis 2011 paper)
 3. anyone who has contributed (example: Astropy 2.0 paper ([arXiv:1801.02634](https://arxiv.org/abs/1801.02634), see also [Khmer 2.0](http://f1000research.com/articles/4-900/v1) and C. Titus Brown's rationale [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html))
 
@@ -127,13 +127,13 @@ The widely used [ICMJE guidelines on authorship](http://www.icmje.org/recommenda
 
 @orbeckst feels that for software, almost all contributions are important and it is not straightforward to always measure the impact of code contributions; certainly not by line of codes or number of PRs. See also [Pubwication of software papers, and authorship on them](http://ivory.idyll.org/blog/2015-authorship-on-software-papers.html).
 
-@IAlibay feels that the [scipy](https://www.nature.com/articles/s41592-019-0686-2) authorship model of including all contributors but aesthetically separating core from non-core seems attractive if all the authors under "Scipy 1.0 contributors" did indeed get indexed. Including all the contributors would be a good way to celebrate our community, maybe there are scipy-like alternatives we can consider where we include all the contributors but also highlight the work done by core developers? With regards to "impact of code contributions", @IAlibay agrees with @orbeckst, particularly considering that things like reviews and issue discussions are an important part of what makes MDAnalysis move forward.
+@IAlibay feels that the [scipy (Nature Methods)](https://www.nature.com/articles/s41592-019-0686-2) authorship model of including all contributors but aesthetically separating core from non-core seems attractive if all the authors under "Scipy 1.0 contributors" did indeed get indexed. Including all the contributors would be a good way to celebrate our community, maybe there are scipy-like alternatives we can consider where we include all the contributors but also highlight the work done by core developers? With regards to "impact of code contributions", @IAlibay agrees with @orbeckst, particularly considering that things like reviews and issue discussions are an important part of what makes MDAnalysis move forward.
 
 ## Journal
 The journal prescribes the length of the article. 
 
 Some suggestions
-- Nature Methods — the SciPy paper was published there. 
+- Nature Methods — the SciPy paper was published there. doi:[10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2) (Nature Methods)
 - [PLoS Comp Biol](http://journals.plos.org/ploscompbiol/) ([software paper](http://journals.plos.org/ploscompbiol/s/journal-information#loc-contents), requires presubmission inquiry; no length limitations; [authorship policy](http://journals.plos.org/ploscompbiol/s/authorship) requires "Substantial contributions to conception and design, acquisition of data, or analysis and interpretation of data" + more), *Open Access*
 - [J Comp Theory Comp](https://pubs.acs.org/journal/jctcce) (no length limitations as far as I can see) immediate *Gold Open Access* available ($4,000)
 - [J Comp Chem](https://onlinelibrary.wiley.com/journal/1096987x) ([Software News and Updates](https://onlinelibrary.wiley.com/page/journal/1096987x/homepage/forauthors.html), no length limitations(?)) *Gold Open Access* available
