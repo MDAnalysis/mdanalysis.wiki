@@ -15,11 +15,10 @@ A list of projects ideas for [[Google Summer of Code 2021|Google-Summer-Of-Code]
 The currently proposed projects are:
 
 1. Molecular volume and surface analysis
-2. AtomGroupGroup and Rings
-3. Generalisation of groups
-4. Cythonisation of AtomGroup
-5. Extend MDAnalysis interoperability
-6. General unit cell representation
+2. Generalisation of groups
+3. Cythonisation of AtomGroup
+4. Extend MDAnalysis interoperability
+5. General unit cell representation
 
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
@@ -34,11 +33,10 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay  |
-| 2       | [AtomGroupGroup and Rings](#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @IAlibay        |
-| 3       | [Generalise Groups](#project-3-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton (?) |
-| 4       | [Cythonisation of AtomGroup](#project-4-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope|
-| 5       | [Extend MDAnalysis Interoperability](#project-5-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
-| 6       | [General unit cell representation](#project-6-general-unit-cell-representation)                  | easy     |  change unit cell representation to keep track of box rotations and so improve analysis of simulations under periodic boundary conditions | Python                      | @orbeckst  |
+| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton (?), @richardjgowers, @IAlibay |
+| 3       | [Cythonisation of AtomGroup](#project-3-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope|
+| 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
+| 5       | [General unit cell representation](#project-5-general-unit-cell-representation)                  | easy     |  change unit cell representation to keep track of box rotations and so improve analysis of simulations under periodic boundary conditions | Python                      | @orbeckst  |
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
 
@@ -69,7 +67,7 @@ Stretch goals
 - @IAlibay
 - @orbeckst
 
-## Project 3: Generalise Groups
+## Project 2: Generalise Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
 
@@ -107,7 +105,7 @@ Possibly:
 - @fiona-naughton (?)
 - @IAlibay
 
-## Project 4: Cythonise AtomGroup
+## Project 3: Cythonise AtomGroup
 
 In pursuit of efficiency and speed, MDAnalysis has been improving its distance calculations with the distopia library. In order to easily interface with MDAnalysis, AtomGroup can be Cythonised such that attributes such as ``.ix`` and ``.positions`` are readily available to the C.
 
@@ -122,7 +120,7 @@ In pursuit of efficiency and speed, MDAnalysis has been improving its distance c
 - @richardjgowers
 - @hmacdope
 
-## Project 5: Extend interoperability
+## Project 4: Extend interoperability
 
 MDAnalysis has been pushing towards [interoperability objectives](https://www.mdanalysis.org/2020/08/03/roadmap/). In pursuit of this aim, we have already added converters to the ParmEd and RDKit libraries. We aim to continue this direction by focusing on other relevant packages such as MDTraj, pytraj, OpenBabel, and Psi4.
 
@@ -138,7 +136,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @IAlibay
 - @lilyminium
 
-## Project 6: General unit cell representation
+## Project 5: General unit cell representation
 
 Most MD simulations are performed under [periodic boundary conditions](https://en.wikipedia.org/wiki/Periodic_boundary_conditions) (PBC). This means that the simulated system is effectively infinite in extent but repeats itself in each dimension. Most simulation codes (and MDAnalysis) describe the simulation box (or cell) as a triclinic unit cell, with cube, orthorhombic (brick), rhombic dodecahderal, truncated octahedron, hexagonal prism as special cases. The current standard representation in MDAnalysis (in the [Timestep.dimensions](https://docs.mdanalysis.org/stable/documentation_pages/coordinates/base.html#MDAnalysis.coordinates.base.Timestep.dimensions) attribute) uses the length of the three triclinic basis vectors A, B, C and their angles with each other alpha, beta, gamma (see [wikipedia: Triclinic crystal system](https://en.wikipedia.org/wiki/Triclinic_crystal_system):
 ![wikipedia: triclinic crystal](https://en.wikipedia.org/wiki/Triclinic_crystal_system#/media/File:Triclinic.svg)
