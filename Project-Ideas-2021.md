@@ -34,7 +34,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay  |
-| 2       | [AtomGroupGroup and Rings](#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @micaela-matta, @IAlibay        |
+| 2       | [AtomGroupGroup and Rings](#project-2-atomgroupgroup-and-rings)                           | medium     | Write analysis module for pi stacking analysis                                                 | Python                      | @richardjgowers, @IAlibay        |
 | 3       | [Generalise Groups](#project-3-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton (?) |
 | 4       | [Cythonisation of AtomGroup](#project-4-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope|
 | 5       | [Extend MDAnalysis Interoperability](#project-5-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
@@ -69,38 +69,15 @@ Stretch goals
 - @IAlibay
 - @orbeckst
 
-## Project 2: AtomGroupGroup and Rings
-
+## Project 3: Generalise Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
 
+This project is to generalise the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. 
+
+
 For systems with aromatic rings (eg benzene like structures), these rings can be defined as a position (ie the center of the ring) but also a vector representing the direction they are facing.
 This could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
-
-This project would implement
-- Implementing a class to represent this array of grouped atoms
-- Implementing a RingClass, which is the special case of the array of grouped atoms
-- Implementing ring finding functions to quickly define these groups
-- Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
-
-### Related issues:
-- https://github.com/MDAnalysis/mdanalysis/issues/1861
-- https://github.com/MDAnalysis/mdanalysis/issues/2188
-
-### Relevant skills
-
-- Python
-- Graph theory (eg the networkx package)
-
-### Mentors
-
-- @richardjgowers
-- @micaela-matta
-- @IAlibay
-
-## Project 3: Generalise Groups
-
-Generalising the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. This project could be combined with Project 2.
 
 ### Objectives
 
@@ -108,15 +85,27 @@ Generalising the concept of groups of Atoms to build arbitrary hierarchies allow
 - Extend this to the ``chains`` concept and refactor chains to include these
 - Generalise existing methods (e.g. center_of_mass) to these new general groups
 
+Possibly:
+
+- Implementing a RingClass, which is the special case of the array of grouped atoms
+- Implementing ring finding functions to quickly define these groups
+- Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
+
 ### Relevant skills
 
 - Python
+- Graph theory (eg the networkx package)
+
+### Related issues:
+- https://github.com/MDAnalysis/mdanalysis/issues/1861
+- https://github.com/MDAnalysis/mdanalysis/issues/2188
 
 ### Mentors
 
 - @richardjgowers
 - @lilyminium
 - @fiona-naughton (?)
+- @IAlibay
 
 ## Project 4: Cythonise AtomGroup
 
