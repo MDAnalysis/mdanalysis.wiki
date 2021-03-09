@@ -71,7 +71,7 @@ Stretch goals
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
 
-This project is to generalise the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. 
+The goal of this project is to generalise the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. 
 
 
 For systems with aromatic rings (eg benzene like structures), these rings can be defined as a position (ie the center of the ring) but also a vector representing the direction they are facing.
