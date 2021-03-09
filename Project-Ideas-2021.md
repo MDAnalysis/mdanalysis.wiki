@@ -66,6 +66,7 @@ Stretch goals
 - @richardjgowers
 - @IAlibay
 - @orbeckst
+- @hmacdope
 
 ## Project 2: Generalise Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
