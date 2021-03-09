@@ -33,10 +33,10 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay  |
-| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton (?), @richardjgowers, @IAlibay |
+| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay |
 | 3       | [Cythonisation of AtomGroup](#project-3-cythonise-atomgroup)                              | easy      | Cythonise AtomGroup for use with C/++                                                          | Python, Cython, C/++        | @richardjgowers, @hmacdope|
-| 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay  |
-| 5       | [General unit cell representation](#project-5-general-unit-cell-representation)                  | easy     |  change unit cell representation to keep track of box rotations and so improve analysis of simulations under periodic boundary conditions | Python                      | @orbeckst  |
+| 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton  |
+| 5       | [General unit cell representation](#project-5-general-unit-cell-representation)                  | easy     |  change unit cell representation to keep track of box rotations and so improve analysis of simulations under periodic boundary conditions | Python                      | @orbeckst, @fiona-naughton  |
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
 
@@ -102,7 +102,7 @@ Possibly:
 
 - @richardjgowers
 - @lilyminium
-- @fiona-naughton (?)
+- @fiona-naughton
 - @IAlibay
 
 ## Project 3: Cythonise AtomGroup
@@ -135,6 +135,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 
 - @IAlibay
 - @lilyminium
+- @fiona-naughton
 
 ## Project 5: General unit cell representation
 
@@ -154,3 +155,4 @@ During analysis, MD trajectories are often structurally superimposed on a centra
 
 ### Mentors
 - @orbeckst
+- @fiona-naughton
