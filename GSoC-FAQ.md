@@ -48,7 +48,7 @@ Yes, please!
 Projects are listed in the [Project Ideas List](Project-Ideas-2020) together with approximate estimates of effort.
 
 ## Can I do multiple projects?
-We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 10 week time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
+We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 10 week / 175h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
 
 ## Do I have to pick a project from the list?
 No, you don't have to pick from the list. We are open to your own project proposal. 
