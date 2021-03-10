@@ -61,7 +61,7 @@ We suggest that you discuss your idea with us so that we can give you more insig
 
 1. Become familiar with MDAnalysis: What is it used for, how is it used.
 
-   Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch the [SciPy 2016 talk on MDAnalysis](https://www.mdanalysis.org/pages/learning_MDAnalysis/#videos). 
+   Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch our [introductory videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#introductory).
 
    Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
 
