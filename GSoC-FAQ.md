@@ -81,7 +81,7 @@ Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contri
 
 ## Can I claim an issue to work on?
 
-If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one.
+If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one; we will and other students should ignore issue comments along the lines of "I will work on this".
 
 This means that you don't need to announce that you will work on an issue. Please ask questions if you need to know details to get started but ultimately, showing your work counts.
 
