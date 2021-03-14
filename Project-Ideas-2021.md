@@ -2,11 +2,11 @@
 
 ### Important Note:
 
-The MDAnalysis organisation has not yet been accepted for GSoC 2021. This page currently serves as an area for us to put together some ideas about what GSOC projects could be done this year.
+The [MDAnalysis organisation has been accepted for GSoC 2021](https://summerofcode.withgoogle.com/organizations/6414449348444160/). Please **read [our blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)**.
 
 <i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure, letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
-<i>To prospective mentors:</i> MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part.
+<i>To prospective mentors:</i> MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer mailing list.
 
 # Overview
 
