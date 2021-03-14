@@ -1,6 +1,5 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right"/>
 
-### Important Note:
 
 The [MDAnalysis organisation has been accepted for GSoC 2021](https://summerofcode.withgoogle.com/organizations/6414449348444160/). Please **read [our blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)**.
 
