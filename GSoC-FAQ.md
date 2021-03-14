@@ -69,7 +69,7 @@ We suggest that you discuss your idea with us so that we can give you more insig
    Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
-2. Interact with us: contribute some code and go through the pull request/review/merge process, ask relevant questions on the mailing lists. Note that one of our **hard requirements** is that **you must have code merged to be eligible to apply for GSoC with MDAnalysis** (see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+2. Interact with us: contribute some code and go through the pull request/review/merge process, ask relevant questions on the mailing lists. Note that one of our **hard requirements** is that **you [must have code merged](Google-Summer-Of-Code#close-an-issue-of-mdanalysis) to be eligible to apply for GSoC with MDAnalysis** (see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
 
 _We are happy to work with you on refining your project ideas, based on your experience._
 
@@ -124,7 +124,7 @@ GSoC applicants will have to submit a proposal (your written application that yo
 2. No.
 3. No.
 
-If you don't actively engage with us prior to submitting a proposal (and if you don't have at least one accepted pull request with merged code) we will just reject your proposal, no matter how good it sounds. We need to know that we can work together.
+If you don't actively engage with us prior to submitting a proposal (and if you don't have [at least one accepted pull request with merged code](Google-Summer-Of-Code#close-an-issue-of-mdanalysis)) we will just reject your proposal, no matter how good it sounds. We need to know that we can work together.
 
 ## What needs to be in a proposal?
 See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
@@ -164,6 +164,6 @@ Check that the license is compatible with GPL v2 and state it in the proposal.
 
 ## Do I really need to have merged code? I have a great proposal!!!
 
-**We will ignore proposals from any applicant who has not met our requirements**, in particular the requirement to have code merged into MDAnalysis.
+**We will ignore proposals from any applicant who has not met our requirements**, in particular [the requirement to have code merged into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
 
 The interaction between applicant and developers over actual code is an important component in our proposal evaluation.
