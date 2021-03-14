@@ -5,7 +5,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2021](https://summerofcode.withg
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The student will contribute code to MDAnalysis.
 
-Start by reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/) (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ) page** that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ) page** that we are updating as we get more questions.
 
 The application window opens on  **March 29, 2021 ** and closes on **April 13, 2021** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
 
