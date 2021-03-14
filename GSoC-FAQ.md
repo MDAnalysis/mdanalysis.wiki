@@ -87,6 +87,8 @@ This means that you don't need to announce that you will work on an issue. Pleas
 
 ## Can I work on multiple issues at the same time?
 
+No.
+
 We strongly discourage opening multiple PRs in parallel. For a start, we want to see issues closed and you will impress us much more if you can solve problems quickly instead of spreading your effort thin. If you're a fast worker, solve a few issues in quick succession and you'll soon be highly valued by the whole developer team!
 
 Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want students "squatting" or "reserving" issues by having multiple PRs open.
