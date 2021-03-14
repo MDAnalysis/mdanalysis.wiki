@@ -73,6 +73,26 @@ We suggest that you discuss your idea with us so that we can give you more insig
 
 _We are happy to work with you on refining your project ideas, based on your experience._
 
+## How do I find out how to contribute code?
+Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
+
+* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., from issues marked "GSoC starter"). 
+* Alternatively, if there's code you want to contribute or if you find a problem and you want to fix it just go ahead: open an issue and follow up with a pull request that references the issue.
+
+## Can I claim an issue to work on?
+
+If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one.
+
+This means that you don't need to announce that you will work on an issue. Please ask questions if you need to know details to get started but ultimately, showing your work counts.
+
+## Can I work on multiple issues at the same time?
+
+We strongly discourage opening multiple PRs in parallel. For a start, we want to see issues closed and you will impress us much more if you can solve problems quickly instead of spreading your effort thin. If you're a fast worker, solve a few issues in quick succession and you'll soon be highly valued by the whole developer team!
+
+Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want students "squatting" or "reserving" issues by having multiple PRs open.
+
+*If there are situations that look as if an open PR prevents other students from doing work or if no progress has been made on an open PR for a few days then we will try to resolve the situation through communicating with all parties but ultimately reserve the option to just close PRs.*
+
 ## Can I contact you about the proposal before I submit it?
 
 Yes, definitely, you should contact us!
