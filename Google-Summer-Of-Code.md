@@ -16,7 +16,7 @@ The application window opens on  **March 29, 2021** and closes on **April 13, 20
 * You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited).
 * You must be eligible to work in the country you will reside in during the program.
 * You have not already been accepted as a Student in GSoC more than once.
-* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information. -->
+* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 # How to Contact MDAnalysis
 
