@@ -95,6 +95,13 @@ Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-t
 
 *If there are situations that look as if an open PR prevents other students from doing work or if no progress has been made on an open PR for a few days then we will try to resolve the situation through communicating with all parties but ultimately reserve the option to just close PRs.*
 
+## Should I start a PR for a project that I am writing my proposal for?
+
+No.
+
+We are NOT looking for students to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like students to write a good proposal first. We want to see that students understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC students equally.
+
+
 ## Can I contact you about the proposal before I submit it?
 
 Yes, definitely, you should contact us!
