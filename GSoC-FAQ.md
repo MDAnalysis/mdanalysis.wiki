@@ -155,9 +155,9 @@ We are interested in students that demonstrate to us commitment and convince us 
 
 Ultimately, your proposal has to convince us of the following:
 
-1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have *impact*).
-2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoC).
-3. Your project makes good use of the provided resources provided by GSoC (e.g., appropriate for the time frame that you get a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) for, good use of mentors' time, ...) 
+1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have **impact**). Explain what the new functionality will do for users of MDAnalysis? Is it something that’s been missing, e.g., are there issues that request it or discussions in our forums?
+2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoC). Include a time line that breaks down your project into manageable work packages. Make clear which parts of the project depend on each other.
+3. Your project makes good use of the provided resources provided by GSoC and MDAnalysis. (For instance, we consider if it is appropriate for the time frame that you get a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) for and if there's a good match between project, your background and mentors’ expertise) 
 
 Additionally, we take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the mailing lists and during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
  
