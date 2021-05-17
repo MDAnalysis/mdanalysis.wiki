@@ -17,7 +17,7 @@ A Google spreadsheet with students and proposals is prepared and shared with all
 3. Everybody else then discusses and ranks the proposal (see **Criteria** below)
 
 ## Criteria
-scale: 1: best, 10: worst
+scale: 10: best; 1: worst
 - **significance** (Does the proposal solve an important problem for us, are the objectives clear?)
 - **student** (Does the student have the right background and skills, will they be able to learn skills they don't have but need for the project, are they teachable?)
 - **approach** (Did the student describe a feasible path towards achieving the objectives?)
