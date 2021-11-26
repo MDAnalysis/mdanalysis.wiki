@@ -13,6 +13,8 @@ Below is an explanation of the different [parts of the documentation](#documenta
 
 The set-up should be that the repository serves a GitHub Pages site from the `gh-pages` branch. The custom domain should be set in GitHub Settings > Pages. You can use either a subdomain (e.g. docs.mdanalysis.org/) or a subdirectory (e.g. mdanalysis.org/docs). If you choose a subdirectory, no further work is required; a CNAME record for www.mdanalysis.org is already set up to point to mdanalysis.github.io. If you choose a subdomain, you need to add a new CNAME record in Cloudflare > DNS. The record should be for the *subdomain* part only, and point to `mdanalysis.github.io`. e.g., the documentation CNAME record is from `docs` -> `mdanalysis.github.io` . What this means is that the contents of the `gh-pages` branch is available at **docs**.mdanalysis.org.
 
+A selection of core devs should have access to the Cloudflare account, which is under Oliver's ASU email address.
+
 ## Required extensions
 
 These extensions need to be installed to build the sitemap and update the theme.
