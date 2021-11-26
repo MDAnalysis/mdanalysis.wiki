@@ -15,6 +15,8 @@ The set-up should be that the repository serves a GitHub Pages site from the `gh
 
 A selection of core devs should have access to the Cloudflare account, which is under Oliver's ASU email address.
 
+See https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS for more and please update it if more records are added.
+
 ## Required extensions
 
 These extensions need to be installed to build the sitemap and update the theme.
