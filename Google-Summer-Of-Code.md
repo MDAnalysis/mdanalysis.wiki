@@ -115,15 +115,16 @@ You must have *at least one commit in the development branch of
 MDAnalysis* in order to be eligible, i.e.. you must demonstrate that
 you have been seriously engaged with the MDAnalysis project.
 
-We have a list of [easy bugs] to work on in our issue tracker on
-GitHub. We also appreciate if you write more tests or update/improve
+We have a list of [easy bugs] including those we think would be good
+[starter issues for GSoC applicants] to work on in our issue tracker on
+GitHub. We would ask that applicants only complete one "GSoC starter"
+labelled issues so that there are enough left for other applicants.
+You are welcome to address as many other issues in our issue tracker.
+We also appreciate if you write more tests or update/improve
 our documentation. To start developing for MDAnalysis have a look at
 our [guide for developers][dev-guide] and follow the workflow there.
-Write to us on the
-[mailing list] if you have more questions about setting up a
-development environment.
-
-
+Write to us on the [mailing list] if you have more questions about
+setting up a development environment.
 
 ### Dividing your project
 
@@ -146,5 +147,6 @@ To get a feeling for the code and get some experience with our code you can go a
 
 
 [easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
+[starter issues for GSoC applicants]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22
 [dev-guide]: https://www.mdanalysis.org/UserGuide/contributing_code.html
 [mailing list]: https://groups.google.com/forum/#!forum/mdnalysis-discussion
