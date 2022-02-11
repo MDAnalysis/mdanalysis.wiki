@@ -1,5 +1,9 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right" width="33%"/>
 
+This page will be updated for GSOC 2022.
+
+----
+
 MDAnalysis is hosting  **[Google Summer of Code 2021](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!:
 
 * The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
