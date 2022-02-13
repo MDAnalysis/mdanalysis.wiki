@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right"/>
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%" />
 
 
 The MDAnalysis organisation has NOT YET been accepted for GSoC 2022. 
