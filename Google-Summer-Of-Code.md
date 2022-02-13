@@ -6,7 +6,7 @@ This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org 
 
 MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
 
-* The contributor will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
+* The contributor will be mentored by at least two experienced MDAnalysis core developer and also receive support from Google. 
 * The contributor will contribute code to MDAnalysis.
 
 Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
