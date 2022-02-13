@@ -29,7 +29,7 @@ The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **A
 So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](https://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](https://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
 
 # Project Ideas
-Look at the [[Project Ideas 2022]] page.
+Look at the [[Project Ideas 2022|GSoC 2022 Project Ideas]] page.
 
 If you have your own idea, talk to us on the mailing list.
 
