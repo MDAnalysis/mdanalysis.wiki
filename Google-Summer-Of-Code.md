@@ -47,11 +47,11 @@ If you have your own idea, talk to us on the mailing list.
 The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
 
 ## Available mentors
 
-The following devs have expressed interest in mentoring for GSoC in 2022:
+The following developers have expressed interest in mentoring for GSoC in 2022:
 
 - Hugo [@hmacdope](https://github.com/hmacdope)
 - Micaela [@micaela-matta](https://github.com/micaela-matta)
