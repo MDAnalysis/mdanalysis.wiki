@@ -1,6 +1,6 @@
 <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh9RPmHc2kdkaxVjN8xqka-BS6d2voOhKzx6L4waJxNXmw_aCbqby5FuQi_kYPbXXzAR0DPuhyaxohlu2QwhhJq-yz5AhRnlIJeqx6zXkwrEziOZqC_IgbvP92Zfghggpc0ytd8w-da06-DCeSYMe8ah1JqR9tEGfhcfZsBfEdXRnHSdbXHkth0JO2v=s400" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
-This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org.
+This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated.)
 
 ----
 
@@ -11,7 +11,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withg
 
 Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
-The application window opens on  **March 29, 2021** and closes on **April 13, 2021** (see the [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline)).
+The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **April 19, 2022 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
 
 # Eligibility
@@ -20,21 +20,22 @@ The application window opens on  **March 29, 2021** and closes on **April 13, 20
 * You must be eligible to work in the country you will reside in during the program.
 * You must be an open source beginner.
 * You have not been accepted as a GSoC Student or Contributor in GSoC more than once. (Only GSoC Students from 2020 or 2021 are eligible to apply a second time in 2022.)
-You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
+* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 # How to Contact MDAnalysis
 
 **You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
 
-So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](http://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](http://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
+So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](https://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](https://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
 
 # Project Ideas
-Look at the [[Project Ideas 2021]] page.
+Look at the [[Project Ideas 2022]] page.
 
 If you have your own idea, talk to us on the mailing list.
 
 **Previous Years**
 
+- [Project Ideas 2021](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2021-Project-Ideas)
 - [Project Ideas 2020](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2020-Project-Ideas)
 - [Project Ideas 2019](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
 - [Project Ideas 2018](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2018-Project-Ideas)
@@ -50,14 +51,16 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following devs have expressed interest in mentoring for GSoC in 2021:
+The following devs have expressed interest in mentoring for GSoC in 2022:
 
+- Hugo [@hmacdope](https://github.com/hmacdope)
+- Micaela [@micaela-matta](https://github.com/micaela-matta)
+- Jonathan [@jbarnoud](https://github.com/jbarnoud)
 - Richard [@richardjgowers](https://github.com/richardjgowers)
-- Oliver [@orbeckst](https://github.com/orbeckst)
 - Irfan [@IAlibay](https://github.com/IAlibay)
 - Lily [@lilyminium](https://github.com/lilyminium)
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
-- Hugo [@hmacdope](https://github.com/hmacdope)
+- Oliver [@orbeckst](https://github.com/orbeckst)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
@@ -95,7 +98,8 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 1. Make sure you've thought about the project and understand what it entails
 2. Don't be afraid to come up with original solutions to the problem
 3. Don't be afraid to give us lots of detail about how you would approach the project
-4. Contact us early! The earlier you contact us the earlier you will be able to get feedback from us to improve your application
+4. Think about the time you need to complete the work and show us your plan – is it going to be a midsize (175h) or long (350h) project?
+5. Contact us early! The earlier you contact us the earlier you will be able to get feedback from us to improve your application
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
@@ -121,16 +125,20 @@ you have been seriously engaged with the MDAnalysis project.
 
 We have a list of [easy bugs] including those we think would be good
 [starter issues for GSoC applicants] to work on in our issue tracker on
-GitHub. We would ask that applicants only complete one "GSoC starter"
+GitHub. 
+
+We would ask that applicants only complete one "GSoC starter"
 labelled issues so that there are enough left for other applicants.
 You are welcome to address as many other issues in our issue tracker.
 We also appreciate if you write more tests or update/improve
-our documentation. To start developing for MDAnalysis have a look at
+our documentation. 
+
+To start developing for MDAnalysis have a look at
 our [guide for developers][dev-guide] and follow the workflow there.
 Write to us on the [mailing list] if you have more questions about
 setting up a development environment.
 
-### Dividing your project
+### Dividing your project into manageable parts
 
 We require that all of our contributors have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
@@ -140,10 +148,19 @@ Since this is a hard requirement we as mentors will also have an eye on that and
 
 ### Your application should include answers to the following questions.
 
+#### General
 - Why are you interested in working with us?
+- What programming experience do you have?
+- What scientific experience do you have that would be relevant for your proposed project?
 - Have you used MDAnalysis for your research already?
-- Do you have any experience programming?
 - Do you have any exams during GSoC or plan a vacation during the summer?
+
+#### Project specific
+- What problem does your proposed project address? What does it do that cannot be done yet with MDAnalysis or how will it improve an aspect of the existing software?
+- What are the key ideas in your project?
+- How will you solve the problem outlined above — tell us the details.
+- Show us how your code will be used with some examples. Tell us what a user can expect to get from your code at the end of GSoC.
+
 
 ## How to estimate time needed for development
 
