@@ -4,6 +4,7 @@
 The MDAnalysis organisation has NOT YET been accepted for GSoC 2022. 
 <!-- Please **read [our blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)**.
 -->
+Please see our [[Google Summer of Code]] wiki page for some general information.
 
 <i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
