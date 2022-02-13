@@ -1,13 +1,13 @@
-<img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right" width="33%"/>
+<img src="https://blogger.googleusercontent.com/img/a/AVvXsEh9RPmHc2kdkaxVjN8xqka-BS6d2voOhKzx6L4waJxNXmw_aCbqby5FuQi_kYPbXXzAR0DPuhyaxohlu2QwhhJq-yz5AhRnlIJeqx6zXkwrEziOZqC_IgbvP92Zfghggpc0ytd8w-da06-DCeSYMe8ah1JqR9tEGfhcfZsBfEdXRnHSdbXHkth0JO2v=s400" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right" width="33%"/>
 
 This page will be updated for GSOC 2022.
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2021](https://summerofcode.withgoogle.com/) students**. In short (more details below — please read the whole page if you are interested!:
+MDAnalysis is hosting  **[Google Summer of Code 2021](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
 
-* The student will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
-* The student will contribute code to MDAnalysis.
+* The contributor will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
+* The contributor will contribute code to MDAnalysis.
 
 Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
@@ -17,10 +17,10 @@ The application window opens on  **March 29, 2021** and closes on **April 13, 20
 # Eligibility
 [Eligibility requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
 * You must be at least 18 years of age.
-* You must be a **full or part-time student** at an [accredited university](https://developers.google.com/open-source/gsoc/faq#accredited).
 * You must be eligible to work in the country you will reside in during the program.
-* You have not already been accepted as a Student in GSoC more than once.
-* You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
+* You must be an open source beginner.
+* You have not been accepted as a GSoC Student or Contributor in GSoC more than once. (Only GSoC Students from 2020 or 2021 are eligible to apply a second time in 2022.)
+You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 # How to Contact MDAnalysis
 
@@ -46,7 +46,7 @@ If you have your own idea, talk to us on the mailing list.
 The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC student) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
 
 ## Available mentors
 
@@ -63,15 +63,15 @@ The following devs have expressed interest in mentoring for GSoC in 2021:
 
 # Am I experienced enough?
 
-The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated student who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful students are the ones who want to use the tools that they are writing.
+The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated contributor who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful contributors are the ones who want to use the tools that they are writing.
 
 We also value general software design or development experience above specific library or API knowledge.
 
 At the same time if you have experience with our tools (such as Python or Cython) or other molecular analysis and visualization packages make sure to let us know about that as well.
 
-# Our Expectations from Students
+# Our Expectations from contributors
 
-We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC student for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC contributor for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
 
 **Communication**
 
@@ -132,7 +132,7 @@ setting up a development environment.
 
 ### Dividing your project
 
-We require that all of our students have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+We require that all of our contributors have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
 During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull request will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
 
