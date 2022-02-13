@@ -1,10 +1,10 @@
-<img src="https://blogger.googleusercontent.com/img/a/AVvXsEh9RPmHc2kdkaxVjN8xqka-BS6d2voOhKzx6L4waJxNXmw_aCbqby5FuQi_kYPbXXzAR0DPuhyaxohlu2QwhhJq-yz5AhRnlIJeqx6zXkwrEziOZqC_IgbvP92Zfghggpc0ytd8w-da06-DCeSYMe8ah1JqR9tEGfhcfZsBfEdXRnHSdbXHkth0JO2v=s400" title="Google Summer of Code 2021" alt="Google Summer of Code 2021" align="right" width="33%"/>
+<img src="https://blogger.googleusercontent.com/img/a/AVvXsEh9RPmHc2kdkaxVjN8xqka-BS6d2voOhKzx6L4waJxNXmw_aCbqby5FuQi_kYPbXXzAR0DPuhyaxohlu2QwhhJq-yz5AhRnlIJeqx6zXkwrEziOZqC_IgbvP92Zfghggpc0ytd8w-da06-DCeSYMe8ah1JqR9tEGfhcfZsBfEdXRnHSdbXHkth0JO2v=s400" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
-This page will be updated for GSOC 2022.
+This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org.
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2021](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
+MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
 
 * The contributor will be mentored by at least one experienced MDAnalysis core developer and also receive support from Google. 
 * The contributor will contribute code to MDAnalysis.
