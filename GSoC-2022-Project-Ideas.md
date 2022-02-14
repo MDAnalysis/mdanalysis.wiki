@@ -173,7 +173,8 @@ This project aims at writing guessers that are aware of the context of the syste
 
 1. Design a way to provide a guessing context
 2. Adapt the Universe creation to account for user-provided context
-3. Write, test, and document guesser for two or more contexts
+3. Write, test, and document a strict PDB guesser
+4. Write, test, and document a Martini guesser
 
 ### Relevant skills
 
