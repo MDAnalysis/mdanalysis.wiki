@@ -20,8 +20,7 @@ The currently proposed projects are:
 2. Generalisation of groups
 3. Adding type hint support to the MDAnalysis library
 4. Extend MDAnalysis interoperability
-5. General unit cell representation
-
+5. Benchmarking and performance optimization
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -38,7 +37,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay |
 | 3       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay |
 | 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
-| 5       | [General unit cell representation](#project-5-general-unit-cell-representation)                  | easy     |  change unit cell representation to keep track of box rotations and so improve analysis of simulations under periodic boundary conditions | Python                      | @orbeckst, @fiona-naughton  |
+| 5       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst  |
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
 
@@ -139,22 +138,19 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @lilyminium
 - @fiona-naughton
 
-## Project 5: General unit cell representation
+## Project 5: Benchmarking and performance optimization
 
-Most MD simulations are performed under [periodic boundary conditions](https://en.wikipedia.org/wiki/Periodic_boundary_conditions) (PBC). This means that the simulated system is effectively infinite in extent but repeats itself in each dimension. Most simulation codes (and MDAnalysis) describe the simulation box (or cell) as a triclinic unit cell, with cube, orthorhombic (brick), rhombic dodecahderal, truncated octahedron, hexagonal prism as special cases. The current standard representation in MDAnalysis (in the [Timestep.dimensions](https://docs.mdanalysis.org/stable/documentation_pages/coordinates/base.html#MDAnalysis.coordinates.base.Timestep.dimensions) attribute) uses the length of the three triclinic basis vectors A, B, C and their angles with each other alpha, beta, gamma (see [wikipedia: Triclinic crystal system](https://en.wikipedia.org/wiki/Triclinic_crystal_system):
-![wikipedia: triclinic crystal](https://en.wikipedia.org/wiki/Triclinic_crystal_system#/media/File:Triclinic.svg)
-Alternatively, we represent the box by the three box vectors `e1`, `e2`, `e3` in the [Timestep.triclinic_dimensions](https://docs.mdanalysis.org/stable/documentation_pages/coordinates/base.html#MDAnalysis.coordinates.base.Timestep.triclinic_dimensions). Both representations *assume that the box is always oriented such that the A (or `e1`) basis vector is along [1, 0, 0] (x-axis) and that A and B (`e1` and `e2`) are in the X-Y plane.** 
+The performance of the MDAnalysis library is assessed by automated benchmarks with [ASV](https://github.com/airspeed-velocity/asv/). The [benchmarks](https://www.mdanalysis.org/benchmarks/) are publicly available and are updated every night.
 
-During analysis, MD trajectories are often structurally superimposed on a central solute such as a protein or part of a protein (see [Coordinate Fitting and Alignment](https://docs.mdanalysis.org/stable/documentation_pages/analysis/align.html). This procedure **rotates** (and translates) the unitcell but the current unitcell representation **is not able to track these rotations**. This becomes a problem when one wants to **reconstruct a complete infinite system of the fitted trajectory** (for instance, for [calculating densities](https://docs.mdanalysis.org/stable/documentation_pages/analysis/density.html)).
+The goal of this project is to increase the performance assessment coverage and identify code that should be improved.
 
 ### Objectives
-1. Implement a general unitcell description in MDAnalysis that can keep track of rotations.
-2. Test it with typical analysis tasks for fitted trajectories (density, radial distribution function).
+1. Write benchmark cases.
+2. Analyze the performance history to identify code that needs to be improved.
 
 ### Relevant skills
 - Python
-- geometry of rotations and translations (linear algebra)
 
 ### Mentors
 - @orbeckst
-- @fiona-naughton
+- @hmacdope
