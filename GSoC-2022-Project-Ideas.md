@@ -21,6 +21,7 @@ The currently proposed projects are:
 3. Adding type hint support to the MDAnalysis library
 4. Extend MDAnalysis interoperability
 5. Benchmarking and performance optimization
+6. Context-aware guessers
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -35,9 +36,10 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope  |
 | 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay |
-| 3       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay |
+| 3       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud |
 | 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
-| 5       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst  |
+| 5       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
+| 6       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud |
 # Project descriptions
 ## Project 1: Molecular volume and surface analysis
 
@@ -73,13 +75,20 @@ Stretch goals
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
 
+The goal of this project is to generalise the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. 
+
+
 For systems with aromatic rings (eg benzene like structures), these rings can be defined as a position (ie the center of the ring) but also a vector representing the direction they are facing.
-This could be implemented as a special case of `AtomGroupGroup` which also defines a directionality - `RingGroup`.
+This could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
 
 ### Objectives
 
 - Design and implement a class to represent these new groups
+- Extend this to the ``chains`` concept and refactor chains to include these
 - Generalise existing methods (e.g. center_of_mass) to these new general groups
+
+Possibly:
+
 - Implementing a RingClass, which is the special case of the array of grouped atoms
 - Implementing ring finding functions to quickly define these groups
 - Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
@@ -99,21 +108,26 @@ This could be implemented as a special case of `AtomGroupGroup` which also defin
 - @lilyminium
 - @fiona-naughton
 - @IAlibay
-- @micaela-matta
 
 ## Project 3: Type hinting
 
-Here should be some words
+While python is a dynamically typed language, it allows annotating the type of variables and function signatures. Such annotations can be helpful documentation, they can also help developers using IDEs by allowing better completion and error detection. Most importantly, it allows static code analysis to detect possible errors before runtime.
+
+With this project, we aim to annotate as much of the library as possible. This will let MDAnalysis benefit from these annotations, but also let downstream projects use annotations when using MDAnalysis.
 
 ### Objectives
 
-- Some objectives
+- Set up type analysis in the continuous integration pipeline
+- Design a best-in-class annotation scheme that is informative, easy to use, and catch the most errors
+- Annotate as much of the code as possible
+- Document the type system for MDAnalysis contributors and for downstream users
 
 ### Relevant skills
 - Python
 
 ### Mentors
 - @IAlibay
+- @jbarnoud
 
 ## Project 4: Extend interoperability
 
@@ -148,3 +162,10 @@ The goal of this project is to increase the performance assessment coverage and 
 ### Mentors
 - @orbeckst
 - @hmacdope
+- @jbarnoud
+
+## Project 6: Context-aware guessers
+
+Most topology file formats do not contain every information known about the system. This is because some of this information is implicit. However, the assumptions made by the file are only valid in a given context. Traditionally, MDAnalysis guesses atomic bonding, atom elements, and masses. Such guesses assume the system contains atoms simulated with their natural mass and named according to some conventions. This breaks for coarse-grained systems but also with some atomistic models.
+
+This project aims at writing guessers that are aware of the context of the system. This will require adapting the universe creation so a user can provide a context and to write a series of guesses for various contexts such as the PDB or the Martini force-field.
