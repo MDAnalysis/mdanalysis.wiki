@@ -77,7 +77,7 @@ It then follows that it is useful to consider many such groupings as an array of
 
 The goal of this project is to generalise the concept of groups of Atoms to define `AtomGroupGroups`, specifically implementing 2 new classes:  RingGroup and BeadGroup.  
 
-- BeadGroup: groups of atoms (eg the water molecule in the example above) that can be represented as a single site/particle.
+- BeadGroup: groups of atoms that can be represented as a single site/particle. This could be used for analysis purposes, as well as to define coarse-grained beads.
 
 - RingGroup: aromatic rings (eg benzene, nucleobases etc.) can be defined by their position (the geometric center of the ring) and their normal vector (the direction they are facing). This class could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
 
