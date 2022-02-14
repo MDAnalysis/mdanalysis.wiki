@@ -82,11 +82,7 @@ This could be implemented as a special case of `AtomGroupGroup` which also defin
 ### Objectives
 
 - Design and implement a class to represent these new groups
-- Extend this to the ``chains`` concept and refactor chains to include these
 - Generalise existing methods (e.g. center_of_mass) to these new general groups
-
-Possibly:
-
 - Implementing a RingClass, which is the special case of the array of grouped atoms
 - Implementing ring finding functions to quickly define these groups
 - Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
