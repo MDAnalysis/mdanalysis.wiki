@@ -17,7 +17,7 @@ A list of projects ideas for [[Google Summer of Code 2022|Google-Summer-Of-Code]
 The currently proposed projects are:
 
 1. Molecular volume and surface analysis
-2. Generalisation of groups
+2. Generalise groups
 3. Adding type hint support to the MDAnalysis library
 4. Extend MDAnalysis interoperability
 5. Benchmarking and performance optimization
@@ -35,7 +35,7 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope  |
-| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay |
+| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python                      | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta |
 | 3       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud |
 | 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
 | 5       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
@@ -73,30 +73,28 @@ Stretch goals
 
 ## Project 2: Generalise Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
-It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group or BeadGroup.
+It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group. 
 
-The goal of this project is to generalise the concept of groups of Atoms to build arbitrary hierarchies allows users to create AtomGroupGroups, groups of those, and so on. 
+The goal of this project is to generalise the concept of groups of Atoms to define `AtomGroupGroups`, specifically implementing 2 new classes:  RingGroup and BeadGroup.  
 
+- BeadGroup: groups of atoms (eg the water molecule in the example above) that can be represented as a single site/particle.
 
-For systems with aromatic rings (eg benzene like structures), these rings can be defined as a position (ie the center of the ring) but also a vector representing the direction they are facing.
-This could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
+- RingGroup: aromatic rings (eg benzene, nucleobases etc.) can be defined by their position (the geometric center of the ring) and their normal vector (the direction they are facing). This class could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
 
 ### Objectives
 
-- Design and implement a class to represent these new groups
-- Extend this to the ``chains`` concept and refactor chains to include these
-- Generalise existing methods (e.g. center_of_mass) to these new general groups
-
-Possibly:
-
-- Implementing a RingClass, which is the special case of the array of grouped atoms
-- Implementing ring finding functions to quickly define these groups
+- Design and implement an `AtomGroupGroups` class to represent these new groups
+- Generalise existing methods (e.g. center_of_mass) to `AtomGroupGroups`
+- Implement BeadGroup as an `AtomGroupGroup`
+- Implement RingGroup, as a special case of `AtomGroupGroups`
+- Implement ring finding functions to quickly define these groups
 - Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
 
 ### Relevant skills
 
 - Python
 - Graph theory (eg the networkx package)
+- Chemistry 
 
 ### Related issues:
 - https://github.com/MDAnalysis/mdanalysis/issues/1861
@@ -108,6 +106,7 @@ Possibly:
 - @lilyminium
 - @fiona-naughton
 - @IAlibay
+- @micaela-matta
 
 ## Project 3: Type hinting
 
