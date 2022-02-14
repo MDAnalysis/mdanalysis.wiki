@@ -168,4 +168,19 @@ The goal of this project is to increase the performance assessment coverage and 
 
 Most topology file formats do not contain every information known about the system. This is because some of this information is implicit. However, the assumptions made by the file are only valid in a given context. Traditionally, MDAnalysis guesses atomic bonding, atom elements, and masses. Such guesses assume the system contains atoms simulated with their natural mass and named according to some conventions. This breaks for coarse-grained systems but also with some atomistic models.
 
-This project aims at writing guessers that are aware of the context of the system. This will require adapting the universe creation so a user can provide a context and to write a series of guesses for various contexts such as the PDB or the Martini force-field.
+This project aims at writing guessers that are aware of the context of the system. This will require adapting the universe creation so a user can provide a context and write a series of guesses for various contexts such as the PDB or the Martini force-field.
+
+### Objectives
+
+1. Design a way to provide a guessing context
+2. Adapt the Universe creation to account for user-provided context
+3. Write, test, and document guesser for two or more contexts
+
+### Relevant skills
+
+- Python
+- Molecular modelling to understand the properties being guessed
+
+### Mentors
+
+- @jbarnoud
