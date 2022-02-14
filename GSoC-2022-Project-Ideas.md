@@ -99,6 +99,7 @@ This could be implemented as a special case of `AtomGroupGroup` which also defin
 - @lilyminium
 - @fiona-naughton
 - @IAlibay
+- @micaela-matta
 
 ## Project 3: Type hinting
 
