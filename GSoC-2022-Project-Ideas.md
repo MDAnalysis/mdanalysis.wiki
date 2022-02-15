@@ -34,44 +34,15 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 
 | project | name                                                                                                                                                      | difficulty | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
-| 1       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope  |
-| 2       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta |
-| 3       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud |
-| 4       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
-| 5       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
-| 6       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud |
+
+| 1       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta |
+| 2       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud |
+| 3       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
+| 4       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
+| 5       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud |
 # Project descriptions
-## Project 1: Molecular volume and surface analysis
 
-It is often necessary to measure volume and surface area of a biomolecule or parts of it over a MD trajectory. MDAnalysis is currently lacking this important functionality. In this project you will implement an analysis class that calculates the molecular volume and area for an atomgroup as a function of time. See issue [#2439](https://github.com/MDAnalysis/mdanalysis/issues/2439).
-
-The [FreeSASA](http://freesasa.github.io/) library appears to be a suitable tool to integrate into MDAnalysis. It comes under MIT license and has a C core and python bindings:
-* C-library: https://github.com/mittinatten/freesasa
-* Python bindings: https://github.com/freesasa/freesasa-python
-
-> By default Lee & Richards' algorithm is used, but Shrake & Rupley's is also available.
-
-Simon Mitternacht (2016) FreeSASA: An open source C library for solvent accessible surface area calculation. F1000Research 5:189 (doi: [10.12688/f1000research.7931.1](https://doi.org/10.12688/f1000research.7931.1))
-
-### Objectives
-
-For this project you would
-
-1. figure out if [freesasa](https://github.com/mittinatten/freesasa) and  [freesasa-python](https://github.com/freesasa/freesasa-python) can be installed as pip and conda package; if necessary create the conda packages (on conda-forge)
-2. create test cases (use existing files in MDA and run external implementation for reference)
-3. create a analysis module `MDAnalysis.analysis.sasa` using the [MDAnalysis.analysis.base.AnalysisBase](https://www.mdanalysis.org/docs/documentation_pages/analysis/base.html) framework.
-
-Stretch goals
-1. benchmark performance 
-2. depending on the performance we might also want to implement a parallel version of the analysis class in [PMDA](https://www.mdanalysis.org/pmda/), which is easy once we have a standard MDAnalysis analysis class.
-
-### Mentors
-- @richardjgowers
-- @IAlibay
-- @orbeckst
-- @hmacdope
-
-## Project 2: Generalise Groups
+## Project 1: Generalise Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group. 
 
@@ -108,7 +79,7 @@ The goal of this project is to generalise the concept of groups of Atoms to defi
 - @IAlibay
 - @micaela-matta
 
-## Project 3: Type hinting
+## Project 2: Type hinting
 
 While python is a dynamically typed language, it allows annotating the type of variables and function signatures. Such annotations can be helpful documentation, they can also help developers using IDEs by allowing better completion and error detection. Most importantly, it allows static code analysis to detect possible errors before runtime.
 
@@ -128,7 +99,7 @@ With this project, we aim to annotate as much of the library as possible. This w
 - @IAlibay
 - @jbarnoud
 
-## Project 4: Extend interoperability
+## Project 3: Extend interoperability
 
 MDAnalysis has been pushing towards [interoperability objectives](https://www.mdanalysis.org/2020/08/03/roadmap/). In pursuit of this aim, we have already added converters to the ParmEd and RDKit libraries. We aim to continue this direction by focusing on other relevant packages such as MDTraj, pytraj, OpenBabel, and Psi4.
 
@@ -145,7 +116,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @lilyminium
 - @fiona-naughton
 
-## Project 5: Benchmarking and performance optimization
+## Project 4: Benchmarking and performance optimization
 
 The performance of the MDAnalysis library is assessed by automated benchmarks with [ASV](https://github.com/airspeed-velocity/asv/). The [benchmarks](https://www.mdanalysis.org/benchmarks/) are publicly available and are updated every night.
 
@@ -163,7 +134,7 @@ The goal of this project is to increase the performance assessment coverage and 
 - @hmacdope
 - @jbarnoud
 
-## Project 6: Context-aware guessers
+## Project 5: Context-aware guessers
 
 Most topology file formats do not contain every information known about the system. This is because some of this information is implicit. However, the assumptions made by the file are only valid in a given context. Traditionally, MDAnalysis guesses atomic bonding, atom elements, and masses. Such guesses assume the system contains atoms simulated with their natural mass and named according to some conventions. This breaks for coarse-grained systems but also with some atomistic models.
 
