@@ -16,12 +16,11 @@ A list of projects ideas for [[Google Summer of Code 2022|Google-Summer-Of-Code]
 
 The currently proposed projects are:
 
-1. Molecular volume and surface analysis
-2. Generalise groups
-3. Adding type hint support to the MDAnalysis library
-4. Extend MDAnalysis interoperability
-5. Benchmarking and performance optimization
-6. Context-aware guessers
+1. Generalise groups
+2. Adding type hint support to the MDAnalysis library
+3. Extend MDAnalysis interoperability
+4. Benchmarking and performance optimization
+5. Context-aware guessers
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
