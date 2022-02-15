@@ -40,24 +40,21 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 | 5       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | 350 hours   | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud @micaela-matta @IAlibay |
 # Project descriptions
 
-## Project 1: Generalise Groups
+## Project 1: Bead and Ring Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
-It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an AtomGroup-Group. 
+It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an `AtomGroup`-Group, e.g. a Group representing a solvent where each item in the Group is a single molecule.
+The goal of this project is to make two such groupings, `BeadGroup` and `RingGroup`:
 
-The goal of this project is to generalise the concept of groups of Atoms to define `AtomGroupGroups`, specifically implementing 2 new classes:  RingGroup and BeadGroup.  
-
-- BeadGroup: groups of atoms that can be represented as a single site/particle. This could be used for analysis purposes, as well as to define coarse-grained beads.
-
-- RingGroup: aromatic rings (eg benzene, nucleobases etc.) can be defined by their position (the geometric center of the ring) and their normal vector (the direction they are facing). This class could be implemented as a special case of `AtomGroupGroup` which also defines a directionality.
+- `BeadGroup`: groups of atoms that can be represented as a single site/particle. This could be used for analysis purposes, as well as to define coarse-grained beads.
+- `RingGroup`: aromatic rings (eg benzene, nucleobases etc.) can be defined by their position (the geometric center of the ring) and their normal vector (the direction they are facing). This class would be implemented as a special case of `BeadGroup` which also defines a directionality.
 
 ### Objectives
 
-- Design and implement an `AtomGroupGroups` class to represent these new groups
-- Generalise existing methods (e.g. center_of_mass) to `AtomGroupGroups`
-- Implement BeadGroup as an `AtomGroupGroup`
-- Implement RingGroup, as a special case of `AtomGroupGroups`
+- Design and implement an `BeadGroup` class to represent a container of many groupings of atoms
+- Generalise existing methods (e.g. center_of_mass) to `BeadGroup`
+- Implement `RingGroup`, as a special case of `BeadGroup`
 - Implement ring finding functions to quickly define these groups
-- Basic RingGroup based analysis, eg angle between rings, pi-stacking identification.
+- Basic `RingGroup` based analysis, eg angle between rings, pi-stacking identification.
 
 ### Relevant skills
 
