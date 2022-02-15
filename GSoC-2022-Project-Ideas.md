@@ -35,9 +35,9 @@ See below for long descriptions. The difficulty is a somewhat subjective ranking
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Generalise Groups](#project-2-generalise-groups)                                         | medium     | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta |
 | 2       | [Type hinting](#project-3-type-hinting)                              | medium      | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud |
-| 3       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
+| 3       | [Extend MDAnalysis Interoperability](#project-4-extend-interoperability)                  | medium     | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
 | 4       | [Benchmarking and performance optimization](#project-5-benchmarking-and-performance-optimization)                  | medium     |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
-| 5       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud |
+| 5       | [Context-aware guessers](#project-6-context-aware-guessers) | medium | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud @micaela-matta @IAlibay |
 # Project descriptions
 
 ## Project 1: Generalise Groups
@@ -154,3 +154,4 @@ This project aims at writing guessers that are aware of the context of the syste
 
 - @jbarnoud
 - @micaela-matta
+- @IAlibay
