@@ -4,7 +4,7 @@
 The MDAnalysis organisation has NOT YET been accepted for GSoC 2022. 
 <!-- Please **read [our blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)**.
 -->
-Please see our [[Google Summer of Code]] wiki page for some general information.
+Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing.
 
 <i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
@@ -24,7 +24,7 @@ The currently proposed projects are:
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
-You can find the list of all available mentors for MDAnalysis [here](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#available-mentors).
+Look at the [[list of all available mentors for MDAnalysis|Google Summer Of Code#available-mentors]] for potential mentors for your project. Please send all communications to the mailing list (and don't contact mentors privately) but you can certainly ask for the opinion of a specific mentor if you know that their expertise is particularly suitable for your project.
 
 ------
 # Project summary
