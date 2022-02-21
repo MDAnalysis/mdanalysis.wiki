@@ -50,11 +50,11 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 
 ### Objectives
 
-1. Design and implement an `BeadGroup` class to represent a container of many groupings of atoms
+1. Design and implement a `BeadGroup` class to represent a container of many groupings of atoms
 2. Generalise existing methods (e.g. center_of_mass) to `BeadGroup`
 3. Implement `RingGroup`, as a special case of `BeadGroup`
 4. Implement ring finding functions to quickly define these groups
-5. Basic `RingGroup` based analysis, eg angle between rings, pi-stacking identification.
+5. Implement basic `RingGroup` analysis functions, eg angle between rings, π-stacking identification.
 
 ### Relevant skills
 
@@ -146,7 +146,7 @@ This project aims at writing guessers that are aware of the context of the syste
 ### Relevant skills
 
 - Python
-- Molecular modelling to understand the properties being guessed
+- Molecular modelling, Chemistry
 
 ### Mentors
 
