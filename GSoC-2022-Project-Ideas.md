@@ -120,6 +120,7 @@ The goal of this project is to increase the performance assessment coverage and 
 ### Objectives
 1. Write benchmark cases.
 2. Analyze the performance history to identify code that needs to be improved.
+3. Optimize the code for at least one of the discovered performance bottlenecks.
 
 ### Relevant skills
 - Python
