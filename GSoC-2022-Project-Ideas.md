@@ -110,6 +110,8 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @IAlibay
 - @lilyminium
 - @fiona-naughton
+- @hmacdope
+
 
 ## Project 4: Benchmarking and performance optimization
 
