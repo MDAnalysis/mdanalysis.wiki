@@ -50,11 +50,11 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 
 ### Objectives
 
-- Design and implement an `BeadGroup` class to represent a container of many groupings of atoms
-- Generalise existing methods (e.g. center_of_mass) to `BeadGroup`
-- Implement `RingGroup`, as a special case of `BeadGroup`
-- Implement ring finding functions to quickly define these groups
-- Basic `RingGroup` based analysis, eg angle between rings, pi-stacking identification.
+1. Design and implement an `BeadGroup` class to represent a container of many groupings of atoms
+2. Generalise existing methods (e.g. center_of_mass) to `BeadGroup`
+3. Implement `RingGroup`, as a special case of `BeadGroup`
+4. Implement ring finding functions to quickly define these groups
+5. Basic `RingGroup` based analysis, eg angle between rings, pi-stacking identification.
 
 ### Relevant skills
 
@@ -82,10 +82,10 @@ With this project, we aim to annotate as much of the library as possible. This w
 
 ### Objectives
 
-- Set up type analysis in the continuous integration pipeline
-- Design a best-in-class annotation scheme that is informative, easy to use, and catch the most errors
-- Annotate as much of the code as possible
-- Document the type system for MDAnalysis contributors and for downstream users
+1. Set up type analysis in the continuous integration pipeline
+2. Design a best-in-class annotation scheme that is informative, easy to use, and catch the most errors
+3. Annotate as much of the code as possible
+4. Document the type system for MDAnalysis contributors and for downstream users
 
 ### Relevant skills
 - Python
@@ -99,7 +99,7 @@ With this project, we aim to annotate as much of the library as possible. This w
 MDAnalysis has been pushing towards [interoperability objectives](https://www.mdanalysis.org/2020/08/03/roadmap/). In pursuit of this aim, we have already added converters to the ParmEd and RDKit libraries. We aim to continue this direction by focusing on other relevant packages such as MDTraj, pytraj, OpenBabel, and Psi4.
 
 ### Objectives
-- Create converter classes to and from MDAnalysis to your chosen package
+- Create converter classes to and from MDAnalysis to your chosen package(s)
 
 ### Relevant skills
 - Python
