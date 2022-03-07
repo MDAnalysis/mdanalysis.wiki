@@ -1,9 +1,9 @@
 Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 
 Please read
-* [GSoC 2021 with MDAnalysis blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)
+* [GSoC 2022 with MDAnalysis blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)
 * our [general GSoC page](Google-Summer-Of-Code)
-* our [Project ideas page](Project-Ideas-2020)
+* our [Project ideas page](GSoC-2022-Project-Ideas)
 * Google's [GSoC home](https://summerofcode.withgoogle.com/) page
 * Google's [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq)
 
