@@ -51,7 +51,7 @@ Yes, please!
 Projects are listed in the [Project Ideas List](Project-Ideas-2020) together with approximate estimates of effort.
 
 ## Can I do multiple projects?
-We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 10 week / 175h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
+We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 175h or 350h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
 
 ## Do I have to pick a project from the list?
 No, you don't have to pick from the list. We are open to your own project proposal. 
@@ -76,14 +76,27 @@ _We are happy to work with you on refining your project ideas, based on your exp
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
-* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., from issues marked "GSoC starter"). We would ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker.
+* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., from issues marked "GSoC starter"). We ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker.
 * Alternatively, if there's code you want to contribute or if you find a problem and you want to fix it just go ahead: open an issue and follow up with a pull request that references the issue.
 
+## Can I work on multiple *GSoC starter* issues?
+No, applicants should only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. In assessing your contribution we will only take _one_ "GSoC starter" issue into account. 
+
+You are welcome to address as many other issues in our issue tracker.
+
 ## Can I claim an issue to work on?
+
+No.
 
 If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one; we will and other students should ignore issue comments along the lines of "I will work on this".
 
 This means that you don't need to announce that you will work on an issue. Please ask questions if you need to know details to get started but ultimately, showing your work counts.
+
+**Closing stale PRs**
+
+If a PR has been submitted and **no progress has been made after four days**, we may close the PR as stale.**
+
+Similarly, if we post questions or comments in the PR comments and **do not get a response in four days**, we may consider the PR to be abandoned and close it.
 
 ## Can I work on multiple issues at the same time?
 
@@ -91,15 +104,14 @@ No.
 
 We strongly discourage opening multiple PRs in parallel. For a start, we want to see issues closed and you will impress us much more if you can solve problems quickly instead of spreading your effort thin. If you're a fast worker, solve a few issues in quick succession and you'll soon be highly valued by the whole developer team!
 
-Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want students "squatting" or "reserving" issues by having multiple PRs open.
+Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want students "squatting" or "reserving" issues by having multiple PRs open. See above for [when we may close a PR as stale](#can-i-claim-an-issue-to-work-on).
 
-*If there are situations that look as if an open PR prevents other students from doing work or if no progress has been made on an open PR for a few days then we will try to resolve the situation through communicating with all parties but ultimately reserve the option to just close PRs.*
 
 ## Should I start a PR for a project that I am writing my proposal for?
 
 No.
 
-We are NOT looking for students to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like students to write a good proposal first. We want to see that students understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC students equally.
+We are NOT looking for contributors to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like students to write a good proposal first. We want to see that students understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC students equally.
 
 
 ## Can I contact you about the proposal before I submit it?
@@ -112,10 +124,13 @@ Our ideas list is a starting point. We look forward to hear more from you and ho
 
 ## How should I contact you for feedback on my proposal?
 
+Once the application window opens, start an application. Create an application draft in the application site. We will be able to see the draft. If you write it as a Google Doc, we can use the comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
+
+<!--
 We keep all communications public as transparency and openness are some of the core values of our community. Share a link to a Google doc on the mailing list so that we can *comment* on a draft. (Don't include edit permissions, only you should be able to edit the doc.)
 
 (If you’re worried about being plagiarized: Once we have read your proposal and we suddenly see a second one pop up that looks like yours, we know who has been plagiarizing. Plagiarism is a major ethical breach and in all cases where we detect it or any other unethical behavior we will consider reporting the case to Google.)
-
+-->
 
 
 ## Do I need to have knowledge of molecular simulations?
@@ -127,9 +142,7 @@ See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enoug
 GSoC applicants will have to submit a proposal (your written application that you submit through the GSoC website) for their planned work through Google. MDAnalysis mentors will evaluate proposals.
 
 ## Will I be selected based on my proposal alone?
-1. No.
-2. No.
-3. No.
+No.
 
 If you don't actively engage with us prior to submitting a proposal (and if you don't have [at least one accepted pull request with merged code](Google-Summer-Of-Code#close-an-issue-of-mdanalysis)) we will just reject your proposal, no matter how good it sounds. We need to know that we can work together.
 
