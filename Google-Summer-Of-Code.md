@@ -1,15 +1,15 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
 <!--
-This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 contributors.)
+This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 Contributors.)
 
 ----
 -->
 
-MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
+MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!:
 
-* The contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
-* The contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
+* The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
+* The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
 Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
@@ -49,7 +49,7 @@ If you have your own idea, talk to us on the mailing list.
 The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
 
 ## Available mentors
 
@@ -68,15 +68,15 @@ The following developers have expressed interest in mentoring for GSoC in 2022:
 
 # Am I experienced enough?
 
-The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated contributor who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful contributors are the ones who want to use the tools that they are writing.
+The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated GSoC Contributor who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
 
 We also value general software design or development experience above specific library or API knowledge.
 
 At the same time if you have experience with our tools (such as Python or Cython) or other molecular analysis and visualization packages make sure to let us know about that as well.
 
-# Our Expectations from contributors
+# Our Expectations from GSoC Contributors
 
-We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC contributor for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC Contributor for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
 
 **Communication**
 
@@ -142,7 +142,7 @@ setting up a development environment.
 
 ### Dividing your project into manageable parts
 
-We require that all of our contributors have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
 During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull request will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
 
