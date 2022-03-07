@@ -1,4 +1,4 @@
-<img src="https://blogger.googleusercontent.com/img/a/AVvXsEh9RPmHc2kdkaxVjN8xqka-BS6d2voOhKzx6L4waJxNXmw_aCbqby5FuQi_kYPbXXzAR0DPuhyaxohlu2QwhhJq-yz5AhRnlIJeqx6zXkwrEziOZqC_IgbvP92Zfghggpc0ytd8w-da06-DCeSYMe8ah1JqR9tEGfhcfZsBfEdXRnHSdbXHkth0JO2v=s400" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
 This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 contributors.)
 
@@ -9,7 +9,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withg
 * The contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
 The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **April 19, 2022 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
