@@ -1,8 +1,10 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
+<!--
 This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 contributors.)
 
 ----
+-->
 
 MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) contributors**. In short (more details below — please read the whole page if you are interested!:
 
