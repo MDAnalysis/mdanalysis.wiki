@@ -1,9 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%" />
 
-
-The MDAnalysis organisation has NOT YET been accepted for GSoC 2022. 
-<!-- Please **read [our blog post](https://www.mdanalysis.org/2021/03/09/gsoc2021/)**.
--->
+Please **read [our blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)**.
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing.
 
 <i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
@@ -38,6 +35,7 @@ The table summarizes the project ideas; long descriptions come after the table (
 | 3       | [Extend MDAnalysis Interoperability](#project-3-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
 | 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
 | 5       | [Context-aware guessers](#project-5-context-aware-guessers) | medium | 350 hours   | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud @micaela-matta @IAlibay |
+
 # Project descriptions
 
 ## Project 1: Bead and Ring Groups
