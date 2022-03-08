@@ -180,7 +180,9 @@ Yes, absolutely. You need to include
 1. original source of the code (url, repository, …)
 2. the license under which the code can be used
 
-Check that the license is compatible with GPL v2 and state it in the proposal.
+Check that the license is compatible with [GPL v2 (or higher)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) and state it in the proposal. 
+
+**Please discuss any potential licensing considerations with us in advance** — licensing is tricky business and it is very important to get it right, which can require the expert opinion of a lawyer. If your assessment of license compatibility is incorrect, we will have to ignore your proposal because we will determine that it cannot be executed. 
 
 ## Do I really need to have merged code? I have a great proposal!!!
 
