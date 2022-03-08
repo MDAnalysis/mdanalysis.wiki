@@ -32,7 +32,7 @@ Note
 
 We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/): sign up with https://discord.gg/fXTSfDJyxE
 
-This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each student. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
+This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each applicant. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
 
 ## I never got a reply to my email!
 **All replies go to the [developer mailing list](https://groups.google.com/g/mdnalysis-devel) and not your private email address.**
@@ -88,13 +88,13 @@ You are welcome to address as many other issues in our issue tracker.
 
 No.
 
-If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one; we will and other students should ignore issue comments along the lines of "I will work on this".
+If you want to work on an issue then **submit a PR that references the issue**. We will prioritize work over intent, i.e., we will typically only review the first PR that addresses a issue and ignore any other PRs that have been submitted after the first one; we will (and other applicants should) ignore issue comments along the lines of "I will work on this".
 
 This means that you don't need to announce that you will work on an issue. Please ask questions if you need to know details to get started but ultimately, showing your work counts.
 
-**Closing stale PRs**
+### Closing stale PRs
 
-If a PR has been submitted and **no progress has been made after four days**, we may close the PR as stale.**
+If a PR has been submitted and **no progress has been made after four days**, we may close the PR as stale.
 
 Similarly, if we post questions or comments in the PR comments and **do not get a response in four days**, we may consider the PR to be abandoned and close it.
 
@@ -104,14 +104,14 @@ No.
 
 We strongly discourage opening multiple PRs in parallel. For a start, we want to see issues closed and you will impress us much more if you can solve problems quickly instead of spreading your effort thin. If you're a fast worker, solve a few issues in quick succession and you'll soon be highly valued by the whole developer team!
 
-Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want students "squatting" or "reserving" issues by having multiple PRs open. See above for [when we may close a PR as stale](#can-i-claim-an-issue-to-work-on).
+Secondly, because of the ["first PR = only reviewed PR"](#can-i-claim-an-issue-to-work-on) rule above we do not want applicants "squatting" or "reserving" issues by having multiple PRs open. See above for [when we may close a PR as stale](#closing-stale-prs).
 
 
 ## Should I start a PR for a project that I am writing my proposal for?
 
 No.
 
-We are NOT looking for contributors to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like students to write a good proposal first. We want to see that students understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC students equally.
+We are NOT looking for contributors to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like applicants to write a good proposal first. We want to see that GSoC Contributors understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC Contributors equally.
 
 
 ## Can I contact you about the proposal before I submit it?
@@ -134,7 +134,7 @@ We keep all communications public as transparency and openness are some of the c
 
 
 ## Do I need to have knowledge of molecular simulations?
-A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful students are the ones who want to use the tools that they are writing.
+A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
 
 See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
 
@@ -164,7 +164,7 @@ Include references (citations to scientific papers, links to web pages and repos
 A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
 
 ## What are your evaluation criteria?
-We are interested in students that demonstrate to us commitment and convince us that they can be successful with their proposed project.
+We are interested in GSoC Contributors that demonstrate to us commitment and convince us that they can be successful with their proposed project.
 
 Ultimately, your proposal has to convince us of the following:
 
