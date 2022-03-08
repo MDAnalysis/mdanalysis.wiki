@@ -30,7 +30,7 @@ Note
 3. Read the email replies through the public web interface https://groups.google.com/g/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 4. **Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
 
-We also have a [discord: MDAnalysis server](https://discord.com/): sign up with https://discord.gg/fXTSfDJyxE
+We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/): sign up with https://discord.gg/fXTSfDJyxE
 
 This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each student. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
 
