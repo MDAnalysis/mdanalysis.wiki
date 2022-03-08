@@ -20,14 +20,14 @@ If you have questions that are not answered here [contact](#contact) us on the d
 
 # Contact
 ## How do I contact MDAnalysis?
-All communication regarding GSoC is carried out publicly on the developer mailing list  https://groups.google.com/forum/#!forum/mdnalysis-devel. The email address is **mdnalysis-devel@googlegroups.com**. 
+All communication regarding GSoC is carried out publicly on the developer mailing list https://groups.google.com/g/mdnalysis-devel . The email address is **mdnalysis-devel@googlegroups.com**. 
 
 (You can also initially contact us on the user mailing list but we will eventually move conversation to the developer list.)
 
 Note
 1. Initial emails are screened by moderators so first posting will only happen after a delay of a few hours.
 2. **All replies go to the mailing list and not your private email address.** 
-3. Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+3. Read the email replies through the public web interface https://groups.google.com/g/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 4. **Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
 
 We also have a [discord: MDAnalysis server](https://discord.com/): sign up with https://discord.gg/fXTSfDJyxE
@@ -35,9 +35,9 @@ We also have a [discord: MDAnalysis server](https://discord.com/): sign up with 
 This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each student. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
 
 ## I never got a reply to my email!
-**All replies go to the [developer mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel) and not your private email address.**
+**All replies go to the [developer mailing list](https://groups.google.com/g/mdnalysis-devel) and not your private email address.**
 
-Read the email replies through the public web interface https://groups.google.com/forum/#!forum/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+Read the email replies through the public web interface https://groups.google.com/g/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
 
 ## Do you want to see my work and learn more about me?
 Yes, please! 
@@ -48,7 +48,7 @@ Yes, please!
 
 
 # Choosing projects
-Projects are listed in the [Project Ideas List](Project-Ideas-2020) together with approximate estimates of effort.
+Projects are listed in the [Project Ideas List](GSoC-2022-Project-Ideas) together with approximate estimates of effort.
 
 ## Can I do multiple projects?
 We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 175h or 350h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
