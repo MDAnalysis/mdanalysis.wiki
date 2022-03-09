@@ -166,14 +166,27 @@ A proposal needs to be more than a few bullet points. It needs to clearly convey
 ## What are your evaluation criteria?
 We are interested in GSoC Contributors that demonstrate to us commitment and convince us that they can be successful with their proposed project.
 
+### Interactions
+We take into account how you interacted with us _before_ you submitted the proposal 
+
+1. as part of discussions on the mailing lists and 
+2. during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
+
+We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
+
+We value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. We like GSoC Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
+
+We see supporting each other as a fundamental aspect of the MDAnalysis community and appreciate it when GSoC Contributors help users and each other.
+
+
+
+### Proposal
 Ultimately, your proposal has to convince us of the following:
 
 1. You propose work that will substantially improve the user's experience with MDAnalysis (i.e., it will have **impact**). Explain what the new functionality will do for users of MDAnalysis? Is it something that’s been missing, e.g., are there issues that request it or discussions in our forums?
 2. The work is feasible (i.e., you have the experience to successfully complete your project in the time frame of GSoC). Include a time line that breaks down your project into manageable work packages. Make clear which parts of the project depend on each other.
 3. Your project makes good use of the provided resources provided by GSoC and MDAnalysis. (For instance, we consider if it is appropriate for the time frame that you get a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) for and if there's a good match between project, your background and mentors’ expertise) 
 
-Additionally, we take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the mailing lists and during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
- 
 ## I want to use existing code – should I mention this in the proposal?
 
 Yes, absolutely. You need to include
