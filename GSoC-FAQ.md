@@ -13,6 +13,7 @@ We grouped questions and answers in broad categories:
 2. [Choosing projects](#choosing-projects)
 3. [Preparation](#preparation)
 4. [Proposal](#proposal)
+5. [Mentoring](#mentoring)
 
 If you have questions that are not answered here [contact](#contact) us on the developer mailing list and ask. We are happy to answer your questions.
 
@@ -202,3 +203,17 @@ Check that the license is compatible with [GPL v2 (or higher)](https://www.gnu.o
 **We will ignore proposals from any applicant who has not met our requirements**, in particular [the requirement to have code merged into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
 
 The interaction between applicant and developers over actual code is an important component in our proposal evaluation.
+
+# Mentoring
+## What do I have to do as a mentor for MDAnalysis?
+
+As a mentor you will regularly interact with your GSoC mentee contributor, review their code, discuss problems and solutions, and monitor their progress. Ultimately you will be responsible for evaluating the contributors' overall work at the pass/fall level, as required by GSoC. You will also be involved in reviewing GSoC Contributor applications and choosing which contributors to mentor. 
+
+It should be noted that this requires a non-insignificant time commitment, somewhere on the order of 3 hours per week depending on the project.
+
+
+## Can I mentor a project?
+
+As per recent years, MDAnalysis is welcoming both new mentors and experienced ones to take part. If you have experience with MDAnalysis (e.g. merged PRs, discussions on the lists, issue trackers, discord, and reviewed PRs), then we want you! There's no guarantee we can accommodate all mentors, because this also depends on the projects/students that are chosen. But the more potential mentors we have, the more GSoC contributors we can potentially take on!
+
+We recognise that being a new mentor can be a daunting task with many new responsibilities. To alleviate this, we run a "mentor mentoring program" where we pair new mentors with no prior GSoC experience with at least one experienced mentor. In this way, the new mentor always has someone to ask if necessary and can benefit from the experiences from those that have taken part in the program before.
