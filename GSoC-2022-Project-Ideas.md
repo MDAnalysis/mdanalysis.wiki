@@ -92,6 +92,7 @@ With this project, we aim to annotate as much of the library as possible. This w
 ### Mentors
 - @IAlibay
 - @jbarnoud
+- @PicoCentauri
 
 ## Project 3: Extend interoperability
 
@@ -154,3 +155,4 @@ This project aims at writing guessers that are aware of the context of the syste
 - @jbarnoud
 - @micaela-matta
 - @IAlibay
+- @PicoCentauri
