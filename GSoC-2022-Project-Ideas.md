@@ -31,11 +31,11 @@ The table summarizes the project ideas; long descriptions come after the table (
 
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
-| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | medium     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta |
+| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | medium     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta @ojeda-e|
 | 2       | [Type hinting](#project-2-type-hinting)                              | medium      | 175 hours   | Add type hints to the MDAnalysis library                                                          | Python        | @IAlibay, @jbarnoud, @PicoCentauri |
 | 3       | [Extend MDAnalysis Interoperability](#project-3-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
-| 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud  |
-| 5       | [Context-aware guessers](#project-5-context-aware-guessers) | medium | 350 hours   | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud, @micaela-matta, @IAlibay, @PicoCentauri |
+| 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud @ojeda-e |
+| 5       | [Context-aware guessers](#project-5-context-aware-guessers) | medium | 350 hours   | Extend how the library guesses properties such as bonds, masses or atom symbols; and write guessers that know about the context of the system (database of origin, force field...) | Python, Molecular modelling | @jbarnoud, @micaela-matta, @IAlibay, @PicoCentauri @ojeda-e|
 
 # Project descriptions
 
@@ -72,6 +72,7 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 - @fiona-naughton
 - @IAlibay
 - @micaela-matta
+- @ojeda-e
 
 ## Project 2: Type hinting
 
@@ -131,6 +132,7 @@ The goal of this project is to increase the performance assessment coverage and 
 - @orbeckst
 - @hmacdope
 - @jbarnoud
+- @ojeda-e
 
 ## Project 5: Context-aware guessers
 
@@ -156,3 +158,4 @@ This project aims at writing guessers that are aware of the context of the syste
 - @micaela-matta
 - @IAlibay
 - @PicoCentauri
+- @ojeda-e
