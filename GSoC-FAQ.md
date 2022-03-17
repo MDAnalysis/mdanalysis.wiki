@@ -173,7 +173,9 @@ We take into account how you interacted with us _before_ you submitted the propo
 1. as part of discussions on the mailing lists and 
 2. during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
 
-We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
+We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. 
+
+We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
 
 We value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. We like GSoC Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
 
