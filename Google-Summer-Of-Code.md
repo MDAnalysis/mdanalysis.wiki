@@ -63,6 +63,8 @@ The following developers have expressed interest in mentoring for GSoC in 2022:
 - Lily [@lilyminium](https://github.com/lilyminium)
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
 - Oliver [@orbeckst](https://github.com/orbeckst)
+- Estefania [@ojeda-e](https://github.com/ojeda-e)
+- Philip [@PicoCentauri](https://github.com/picocentauri)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
