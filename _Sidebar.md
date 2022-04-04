@@ -11,8 +11,7 @@
 [[FAQ]]  
 [[Guide for Developers|Guide-for-Developers]]  
 [[Google Summer of Code|Google-Summer-of-Code]]  
-[[Google Season of Docs|Google-Season-of-Docs]]
-
+[[Google Season of Docs|Google-Season-of-Docs]]<br/>
 [[Outreachy]]
 
 ### Links ###
