@@ -1,4 +1,4 @@
-For reviewing [[Google Summer of Code]] proposals, all [mentors](Mentoring-GSoC) are involved. Since 2020, we follow the review process outlined below. All communications regarding proposal review and selection are conducted in private using the [@gsoc-mentors team discussion](https://github.com/orgs/MDAnalysis/teams/gsoc-mentors) (in private mode). 
+For reviewing [[Google Summer of Code]] proposals, all [mentors](Mentoring-GSoC) are involved. Since 2020, we follow the review process outlined below. All communications regarding proposal review and selection are conducted in private using Discord (in 2020 and 2021 we used the [@gsoc-mentors team discussion](https://github.com/orgs/MDAnalysis/teams/gsoc-mentors) (in private mode)). 
 
 MDAnalysis typically receives on the order of 20 proposals. Not all are valid (e.g., not everyone read our requirements and has a PR merged). Invalid proposals are removed from consideration by org admins. 
 
