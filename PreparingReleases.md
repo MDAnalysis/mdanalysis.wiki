@@ -101,11 +101,37 @@ git push --tags origin
   * The action will then pull these entries down and check that they can be properly installed.
   * If the tests all come back green, then you are good to go!
 
+### What if the action doesn't come back green?
+
+In that case the first thing to check is what was the cause.
+
+1. There was a temporary issue with the github actions services
+
+In that case, just re-run the action, it will re-upload any necessary files, ignore those that were already uploaded, and re-run the checks.
+
+2. There is an issue with the source code
+
+In that case, you will need to:
+  * Delete the current `package-<version_number>` branch, and the newly created tags.
+  * Add the new changes to *develop*
+  * Restart the release process
+  * Before creating the `package-*` tag, create a separate test tag with an extra commit that bumps up the version number slightly so that it can be uploaded to testpypi and checked for correctness.
+  * If the action for the test tag works, delete the test tag, and create a new `package-*` tag, with the correct version number.
+  * The github action triggered from the re-created tag will fail, but this is not a problem as we've checked in the previous step that everything worked fine.
+
+
 ## Completing the release ##
 
   * At this point you only need to create a new release on GitHub based on the `package-<version_number>` tag you created above.
   * Make sure you include relevant release notes, including any known issues and highlights on the release.
   * Once published, the release will trigger the [deploy github action](https://github.com/MDAnalysis/mdanalysis/tree/develop/.github/workflows/deploy.yaml) again, uploading the source distributions and wheels to the [main pypi](https://pypi.org/project/MDAnalysis/) and [testsuite pypi](https://pypi.org/project/MDAnalysisTests/) registries.
+
+### What if the action doesn't come back green?
+
+This is slightly more problematic. If nothing was uploaded to pypi then you can restart the action in the hope that it now works. If some portion of the package was uploaded to pypi, then you won't be able to re-start the action as it will fail telling you that packages are already present.
+
+Whilst we could enable the action to skip over existing files and upload the missing one, in order to avoid potential issues with broken uploads, we have disabled this. In this case the advice is to yank the new releases on pypi, and then create a new minor release and deploy it.
+
 
 ## Update release on anaconda ##
 conda packages are built on conda-forge.
