@@ -31,15 +31,17 @@ so that people using the [development branch](DevelopmentBranch) from the source
 # Summary
 
 * declare *feature freeze* on _develop_ via developer list
-* finalise the CHANGELOG file with date
-* *merge* _develop_ into _master_ 
+* finalize the CHANGELOG file with date
 * increment version (4 places)
-* rebuild c files (See [Issue #667](https://github.com/MDAnalysis/mdanalysis/issues/667))
-* `python setup.py sdist` for both package/ and testsuite/
-* upload both to **test pypi**
-* download both from test pypi and run tests
-* *[[tag|#Tagging]]* the release
-* push master branch up and make PR
+* *merge* changes into *develop*
+* create a tag from *develop* named *release-<version_number>*
+* create a *package-<version_number>* branch from *develop*
+* add rebuilt c files (See [Issue #667](https://github.com/MDAnalysis/mdanalysis/issues/667)) to *package-<version_number>*
+* create a tag from *package-<version_number>*
+* this will trigger github actions to create a source distribution and wheels for both package and testsuite based on the contents of *package-<version_number>*, upload them to testpypi and then check them
+* check that the github action checks have all completed successfully
+* if everything goes well, create a new release from the newly created tag
+* this will re-trigger the github action, create the necessary distribution files and upload them to pypi
 * increment develop branch ready for next version and make PR
 * update the docs (manually change sitemapindex.xml)
 
@@ -47,14 +49,26 @@ so that people using the [development branch](DevelopmentBranch) from the source
 
 ## Preparing ##
 
-  * Update local repository (`git pull`) and make sure that there are no conflicts.
+  * create a pre-release branch (i.e. `pre-release-<versionnumber>`) based on the current `develop`.
+  * Update local repository (`git pull`) and switch to the pre-release branch (`git checkout pre-release<versionnumber>`)
   * Update [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) with the release number and summarize important changes. Add all authors that contributed to this release. See the file itself for guidelines and formatting.
-  * Commit updated tree `git commit`
-  * Set `RELEASE` in `setup.py`  and `MDAnalysis.__version__` (MDAnalysis/version.py); note that there is a `setup.py` in the MDAnalysis package _and_ the [MDAnalysisTests](MDAnalysisTests) testsuite!). 
+  * Update the release version under: `maintainer/conda/MDAnalysis/meta.yaml`, `package/MDAnalysis/version.py`, `package/setup.py`, `testsuite/MDAnalysisTests/__init__.py`, and `testsuite/setup.py`
+  * Create a PR against *develop* with these committed changes.
 
 Note:
   * Make sure to add and commit the changes!
   * Test if the distribution (MDAnalysis and MDAnalysisTests) builds successfully and run [[UnitTests]]
+
+## Packaging the release ##
+
+  * From the release complete *develop* branch, create a new tag and push it to github. This tag contains a snapshot of the Python source files as they were when the release was created.
+
+```
+git tag -m 'release 0.7.5 of MDAnalysis and MDAnalysisTests' release-0.7.5
+git push --tags origin
+```
+
+  * Create a `package-<version_number>` branch from *develop*
 
 > <font size='1'>
 <blockquote>Note on Cython code (see <a href='http://issues.mdanalysis.org/85'>Issue 85</a> for details):<br>
@@ -65,65 +79,49 @@ Note:
 <blockquote>Therefore, as a developer you should (1) have Cython installed and (2) only use <code>--force</code> if you are positive that you want to regenerate all <code>.c</code> files.<br>
 </font></blockquote>
 
-  * commit any changes and fixes that were necessary to make it work with `git commit`
-  * Build a _source distribution_ tar ball with
+  * All branches named `package-*` have branch protection, so create a new branch from this `package-<version_number>` branch which you will use to create a PR.
+  * Create new C/C++ files by creating a build and commit them to the new `package-<version_number>` branch via PR. We recommend generating the C/C++ files by building a _source distribution_ tarball so you can check at the same time that there are no issues with this process.
+
 ```
-# MDAnalysis
 cd package
 python setup.py sdist
+```
 
-# MDAnalysisTests
-cd ../testsuite
-python setup.py sdist
-```
-This builds the distribution under `package/dist/MDAnalysis-MAJOR-MINOR-PATCH.tar.gz` and `testsuite/dist/MDAnalysisTests-MAJOR-MINOR-PATCH.tar.gz`.
-
-
-## Testing ##
-Unpack the distribution in a tmp directory and try to build it:
-```
-mkdir tmp && cd tmp
-tar -zxvf ../dist/MDAnalysis-0.7.5.tar.gz
-cd MDAnalysis-0.7.5
-python setup.py build --build-lib=.
-```
-The new test cases should be in your system as developer installation (from the previous step) so you should be able to run the [UnitTests](UnitTests) (run `python` from the _same_ directory):
-```
->>> import MDAnalysis.tests
->>> MDAnalysis.tests.test(label='full', extra_argv=['--exe'])
-```
-(this imports the module compiled in `./MDAnalysis`.)
-
-The above should work at least on Linux and Mac OS X. If it fails then go back and fix things and _do not release._
-
-If everything works then we are now reasonably confident that a user can also compile and use the package so we push the source code for the release to the master repository. Push it to the master with
-```
-git push origin master
-```
-(or similar command).
-
-
-
-## Tagging ##
-The distribution is now ready. Tag it in [git](git):
-```
-git tag -m 'release 0.7.5 of MDAnalysis and MDAnalysisTests' release-0.7.5
-git push --tags origin master
-```
-The **tag format** is the string **release-** followed by **major.minor.patch**.
-
-## Upload to PyPi ##
-* upload the source distribution tar balls of MDAnalysis and MDAnalysisTests to the python package index (e.g. using 
-```
-twine upload -r pypi dist/MDAnalysis-0.16.2.tar.gz 
+  * Once committed to `package-<version_number>`, create a new tag named `package-<version_number>`. This tag contains a record of all the files as they were deployed to users for that version.
 
 ```
-(you need to have run `python setup.py register` at least once before).
-* [build the docs and upload to PyPi](#Update_docs_on_PyPI)
-* make the new tar ball a _featured_ release so that it shows up on the front page (and _unfeature_ any older releases).
-* provide a short description (a condensed version of the `CHANGELOG`)
+git tag -m 'package 0.7.5 of MDAnalysis and MDAnalysisTests' release-0.7.5
+git push --tags origin
+```
 
-## Update/create a release page on the wiki ##
+## Testing the release ##
+
+  * Upon creation of the `package-<version_number>` tag, a [github action](https://github.com/MDAnalysis/mdanalysis/tree/develop/.github/workflows/deploy.yaml) will automatically build the source distribution and wheels for the package and testuite.
+  * These will also be automatically pushed to the [main testpypi](https://test.pypi.org/project/MDAnalysis/) and [testsuite testpypi](https://test.pypi.org/project/MDAnalysisTests/) registries so that they can be tested.
+  * The action will then pull these entries down and check that they can be properly installed.
+  * If the tests all come back green, then you are good to go!
+
+## Completing the release ##
+
+  * At this point you only need to create a new release on GitHub based on the `package-<version_number>` tag you created above.
+  * Make sure you include relevant release notes, including any known issues and highlights on the release.
+  * Once published, the release will trigger the [deploy github action](https://github.com/MDAnalysis/mdanalysis/tree/develop/.github/workflows/deploy.yaml) again, uploading the source distributions and wheels to the [main pypi](https://pypi.org/project/MDAnalysis/) and [testsuite pypi](https://pypi.org/project/MDAnalysisTests/) registries.
+
+## Update release on anaconda ##
+conda packages are built on conda-forge.
+
+Upon push to pypi, the conda-forge bot should automatically pick up the presence of a new version and create a pull request on the [MDAnalysis feedstock](https://github.com/conda-forge/mdanalysis-feedstock).
+
+  * Check the contents of the PR, update the `meta.yaml` file as necessary, especially bumping up the python and dependency minimum versions as necessary.
+  * If all the check return green, approve and merge the pull request.
+
+## Create a blog post outlining the release ##
+
+To ensure that users are aware of the new release, create a PR adding a blog post entry for the release release. An example of this can be seen [here](https://github.com/MDAnalysis/MDAnalysis.github.io/blob/master/_posts/2022-03-09-release-2.1.0.md).
+
+Don't forget to then publicize the post on the mailing lists / discord / twitter / etc...!
+
+## Update/create a release page on the wiki (outdated / no longer done) ##
 Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (using the [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) as a reference). Also add it to the [Release Notes](Release-Notes).
 
 ## Update docs  ##
@@ -131,16 +129,7 @@ The docs for a release are displayed at https://docs.mdanalysis.org (also at htt
 
 1. Update the version information in https://github.com/MDAnalysis/MDAnalysis.github.io/blob/master/sitemapindex.xml to point to the new docs (keeps the search on the website current).
 
-## Update release on anaconda ##
-conda packages are built on conda-forge.
-
-Update the forks of the feedstocks under MDAnalysis GitHub org. Then update the metadata as necessary.
-
-1. Create a PR from https://github.com/MDAnalysis/mdanalysis-feedstock for https://github.com/conda-forge/mdanalysis-feedstock
-2. Create a PR from https://github.com/MDAnalysis/mdanalysistests-feedstock to https://github.com/conda-forge/mdanalysistests-feedstock
-
-
-# Test data #
+# Extra note: Test data #
 
 UnitTests and test data are maintained in the same git repository as the MDAnalysis package. Tests are checked in together with code (for details see [Issue 87](http://issues.mdanalysis.org/87), UnitTests and [MDAnalysisTests](MDAnalysisTests)).
 
