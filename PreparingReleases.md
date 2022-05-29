@@ -52,7 +52,7 @@ so that people using the [development branch](DevelopmentBranch) from the source
   * create a pre-release branch (i.e. `pre-release-<versionnumber>`) based on the current `develop`.
   * Update local repository (`git pull`) and switch to the pre-release branch (`git checkout pre-release<versionnumber>`)
   * Update [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) with the release number and summarize important changes. Add all authors that contributed to this release. See the file itself for guidelines and formatting.
-  * Update the release version under: `maintainer/conda/MDAnalysis/meta.yaml`, `package/MDAnalysis/version.py`, `package/setup.py`, `testsuite/MDAnalysisTests/__init__.py`, and `testsuite/setup.py`
+  * Update the release version under: `maintainer/conda/MDAnalysis/meta.yaml`, `package/MDAnalysis/version.py`, `package/setup.py`, `testsuite/MDAnalysisTests/__init__.py`, and `testsuite/setup.py`.
   * Create a PR against *develop* with these committed changes.
 
 Note:
