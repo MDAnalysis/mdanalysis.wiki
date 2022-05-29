@@ -90,7 +90,7 @@ python setup.py sdist
   * Once committed to `package-<version_number>`, create a new tag named `package-<version_number>`. This tag contains a record of all the files as they were deployed to users for that version.
 
 ```
-git tag -m 'package 0.7.5 of MDAnalysis and MDAnalysisTests' release-0.7.5
+git tag -m 'package 0.7.5 of MDAnalysis and MDAnalysisTests' package-0.7.5
 git push --tags origin
 ```
 
