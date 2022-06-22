@@ -54,6 +54,11 @@ pytest path_to/MDAnalysisTests/analysis/test_analysis.py::TestContactMatrix::tes
 ```
 This is very useful when you add a new test and want to check if it passes.
 
+### Note on testing Cython functions
+
+Sometimes test failures in compiled functions wrapped in Cython can be obscured by a segfault or other memory error in the compiled layer.
+If you suspect this may be the case try re-running the tests using a protected memory environment, eg using [Valgrind](https://valgrind.org/).
+
 ### Plugins
 
 * **[pytest-xdist](https://github.com/pytest-dev/pytest-xdist)** - This can be used to run the tests in parallel.
