@@ -79,7 +79,7 @@ git push --tags origin
 <blockquote>Therefore, as a developer you should (1) have Cython installed and (2) only use <code>--force</code> if you are positive that you want to regenerate all <code>.c</code> files.<br>
 </font></blockquote>
 
-  * All branches named `package-*` have branch protection, so create a new branch from this `package-<version_number>` branch which you will use to create a PR.
+  * All branches named `package-*` have branch protection, so will need to temporarily remove the branch protection rule or create a new branch from this `package-<version_number>` branch which you will use to create a PR.
   * Create new C/C++ files by creating a build and commit them to the new `package-<version_number>` branch via PR. We recommend generating the C/C++ files by building a _source distribution_ tarball so you can check at the same time that there are no issues with this process.
 
 ```
