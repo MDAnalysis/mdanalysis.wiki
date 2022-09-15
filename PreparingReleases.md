@@ -147,10 +147,14 @@ To ensure that users are aware of the new release, create a PR adding a blog pos
 
 Don't forget to then publicize the post on the mailing lists / discord / twitter / etc...!
 
+## Clean up old doc builds ##
+
+Currently `-dev0` doc builds are not cleaned up automatically on new releases. Once a new release is made, remove the old `-dev0` directory from the `gh-pages` branch and create amend the `versions.json` file accordingly.
+
 ## Update/create a release page on the wiki (outdated / no longer done) ##
 Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (using the [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) as a reference). Also add it to the [Release Notes](Release-Notes).
 
-## Update docs  ##
+## Update docs  (outdated?) ##
 The docs for a release are displayed at https://docs.mdanalysis.org (also at https://docs.mdanalysis.org/stable). They are build automatically and versioned. Because the latest release (as sorted by semantic versioning) is copied to https://docs.mdanalysis.org/stable , any redirects that use https://docs.mdanalysis.org/stable will automatically update (e.g. https://www.mdanalysis.org/docs, see [DNS: Pagerules](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS#existing-subdomain-forwards-cloudflare-pagerules))
 
 1. Update the version information in https://github.com/MDAnalysis/MDAnalysis.github.io/blob/master/sitemapindex.xml to point to the new docs (keeps the search on the website current).
