@@ -1,5 +1,7 @@
 Release notes for each release of MDAnalysis are linked below. MDAnalysis uses [semantic versioning](https://semver.org/), i.e., the release numbers indicate the severity and impact of changes to the code.
 
+> **Note**: For releases after 0.20.1, see exclusively the [releases page](https://github.com/MDAnalysis/mdanalysis/releases). The remainder of _this_ page is kept for historical purposes.
+
 See the [releases](https://github.com/MDAnalysis/mdanalysis/releases) page for links to the CHANGELOG file entries that summarize the important changes. Older releases have linked entries on the wiki.
 
 # 0.20.x
