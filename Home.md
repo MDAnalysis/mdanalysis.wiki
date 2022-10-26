@@ -30,6 +30,6 @@ See [citing MDAnalysis](http://www.mdanalysis.org/pages/citations/).
 
 MDAnalysis was originally inspired by the Schulten Group's [MDTools](http://www.ks.uiuc.edu/Development/MDTools/) for Python, and the DCD reading code is derived from VMD's [catdcd](http://www.ks.uiuc.edu/Development/MDTools/catdcd/). MDAnalysis is GPL licensed, except for some 3rd party code that is included under GPL-compatible licenses; for instance the dcd reading code is under the [UIUC Open Source Licence](http://www.ks.uiuc.edu/Development/MDTools/catdcd/license.html). See the files [AUTHORS](https://github.com/MDAnalysis/mdanalysis/blob/master/package/AUTHORS) and [LICENSE](https://github.com/MDAnalysis/mdanalysis/blob/master/package/LICENSE) in the distribution for details.
 
-Some time-critical routines are written in C or [cython](http://cython.org) and require a working C compiler. The minimum required version of Python is 2.7. MDAnalysis has been successfully used on Linux and Mac OS X.
+Some time-critical routines are written in C or [cython](http://cython.org) and require a working C compiler. The minimum required version of Python is 3.8. MDAnalysis has been successfully used on Linux, Mac OS X and Windows.
 
 The **MDAnalysis 'Atom' Logo** was designed by **Christian Beckstein** and is licensed under a [Creative Commons Attribution-NoDerivs 3.0 Unported License](http://creativecommons.org/licenses/by-nd/3.0/).
