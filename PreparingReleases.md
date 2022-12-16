@@ -84,7 +84,7 @@ git push --tags origin
 
 ```
 cd package
-python setup.py sdist
+pipx run build --sdist
 ```
 
   * Once committed to `package-<version_number>`, create a new tag named `package-<version_number>`. This tag contains a record of all the files as they were deployed to users for that version.
