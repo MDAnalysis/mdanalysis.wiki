@@ -17,7 +17,8 @@ A list of projects ideas for [[Google Summer of Code 2023|Google-Summer-Of-Code]
 The currently proposed projects are:
 
 1. Generalise groups
-3. Extend MDAnalysis interoperability
+2. Extend MDAnalysis interoperability
+3. Molecular volume and surface analysis
 4. Benchmarking and performance optimization
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
@@ -32,7 +33,8 @@ The table summarizes the project ideas; long descriptions come after the table (
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | medium     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta @ojeda-e|
-| 3       | [Extend MDAnalysis Interoperability](#project-3-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
+| 2       | [Extend MDAnalysis Interoperability](#project-3-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
+| 3       | [Molecular volume and surface analysis](#project-1-molecular-volume-and-surface-analysis) | easy       | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope  |
 | 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud @ojeda-e |
 
 ## Project 1: Bead and Ring Groups
@@ -71,7 +73,7 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 - @ojeda-e
 
 
-## Project 3: Extend interoperability
+## Project 2: Extend interoperability
 
 MDAnalysis has been pushing towards [interoperability objectives](https://www.mdanalysis.org/2020/08/03/roadmap/). In pursuit of this aim, we have already added converters to the ParmEd and RDKit libraries. We aim to continue this direction by focusing on other relevant packages such as MDTraj, pytraj, OpenBabel, and Psi4.
 
@@ -89,6 +91,35 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @fiona-naughton
 - @hmacdope
 
+## Project 3: Molecular volume and surface analysis
+
+It is often necessary to measure volume and surface area of a biomolecule or parts of it over a MD trajectory. MDAnalysis is currently lacking this important functionality. In this project you will implement an analysis class that calculates the molecular volume and area for an atomgroup as a function of time. See issue [#2439](https://github.com/MDAnalysis/mdanalysis/issues/2439).
+
+The [FreeSASA](http://freesasa.github.io/) library appears to be a suitable tool to integrate into MDAnalysis. It comes under MIT license and has a C core and python bindings:
+* C-library: https://github.com/mittinatten/freesasa
+* Python bindings: https://github.com/freesasa/freesasa-python
+
+> By default Lee & Richards' algorithm is used, but Shrake & Rupley's is also available.
+
+Simon Mitternacht (2016) FreeSASA: An open source C library for solvent accessible surface area calculation. F1000Research 5:189 (doi: [10.12688/f1000research.7931.1](https://doi.org/10.12688/f1000research.7931.1))
+
+### Objectives
+
+For this project you would
+
+1. figure out if [freesasa](https://github.com/mittinatten/freesasa) and  [freesasa-python](https://github.com/freesasa/freesasa-python) can be installed as pip and conda package; if necessary create the conda packages (on conda-forge)
+2. create test cases (use existing files in MDA and run external implementation for reference)
+3. create a analysis module `MDAnalysis.analysis.sasa` using the [MDAnalysis.analysis.base.AnalysisBase](https://www.mdanalysis.org/docs/documentation_pages/analysis/base.html) framework.
+
+Stretch goals
+1. benchmark performance 
+2. depending on the performance we might also want to implement a parallel version of the analysis class in [PMDA](https://www.mdanalysis.org/pmda/), which is easy once we have a standard MDAnalysis analysis class.
+
+### Mentors
+- @richardjgowers
+- @IAlibay
+- @orbeckst
+- @hmacdope
 
 ## Project 4: Benchmarking and performance optimization
 
