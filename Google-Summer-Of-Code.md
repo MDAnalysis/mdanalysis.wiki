@@ -1,12 +1,12 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2022" alt="Google Summer of Code 2022" align="right" width="33%"/>
 
-<!--
-This page will be updated for GSOC 2022 if MDAnalysis is accepted as a GSoC org (to be known on March 7 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 Contributors.)
+
+This page will be updated for GSOC 2023 if MDAnalysis is accepted as a GSoC org (to be known in early March 2023). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2022 Contributors.)
 
 ----
--->
 
-MDAnalysis is hosting  **[Google Summer of Code 2022](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!:
+
+MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!:
 
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
@@ -31,12 +31,13 @@ The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **A
 So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](https://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](https://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
 
 # Project Ideas
-Look at the [[Project Ideas 2022|GSoC 2022 Project Ideas]] page.
+Look at the [[Project Ideas 2023|GSoC 2023 Project Ideas]] page.
 
 If you have your own idea, talk to us on the mailing list.
 
 **Previous Years**
 
+- [Project Ideas 2022](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2022-Project-Ideas)
 - [Project Ideas 2021](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2021-Project-Ideas)
 - [Project Ideas 2020](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2020-Project-Ideas)
 - [Project Ideas 2019](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2019-Project-Ideas)
