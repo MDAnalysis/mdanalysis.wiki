@@ -54,18 +54,17 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following developers have expressed interest in mentoring for GSoC in 2022:
+The following developers have expressed interest in mentoring for GSoC in 2023:
 
 - Hugo [@hmacdope](https://github.com/hmacdope)
-- Micaela [@micaela-matta](https://github.com/micaela-matta)
-- Jonathan [@jbarnoud](https://github.com/jbarnoud)
-- Richard [@richardjgowers](https://github.com/richardjgowers)
-- Irfan [@IAlibay](https://github.com/IAlibay)
-- Lily [@lilyminium](https://github.com/lilyminium)
+- Orion [@orionarcher](https://github.com/orionarcher)
+- Ian [@ianmkenney](https://github.com/ianmkenney)
 - Fiona [@fiona-naughton](https://github.com/fiona-naughton)
+- Yuxuan [@yuxuanzhuang](https://github.com/yuxuanzhuang)
+- Rocco [@RMeli](https://github.com/RMeli)
+- Richard [@richardjgowers](https://github.com/richardjgowers)
+- Lily [@lilyminium](https://github.com/lilyminium)
 - Oliver [@orbeckst](https://github.com/orbeckst)
-- Estefania [@ojeda-e](https://github.com/ojeda-e)
-- Philip [@PicoCentauri](https://github.com/picocentauri)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
