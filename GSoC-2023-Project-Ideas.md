@@ -20,6 +20,7 @@ The currently proposed projects are:
 2. Extend MDAnalysis interoperability
 3. Molecular volume and surface analysis
 4. Benchmarking and performance optimization
+5. Transport property calculations
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
@@ -36,6 +37,9 @@ The table summarizes the project ideas; long descriptions come after the table (
 | 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope  |
 | 3       | [Molecular volume and surface analysis](#project-3-molecular-volume-and-surface-analysis) | medium       | 175 hours | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope  |
 | 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @jbarnoud @ojeda-e |
+| 5       | [Transport property calculations](#project-5-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
+
+Project 5: 
 
 ## Project 1: Bead and Ring Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
@@ -141,3 +145,20 @@ The goal of this project is to increase the performance assessment coverage and 
 - @jbarnoud
 - @ojeda-e
 
+I don't seem to have edit access but I wrote up this draft, happy to have any feedback
+
+## Project 5: Transport property calculations
+
+Diffusivity and conductivity are key properties of many molecular systems. MDAnalysis currently lacks a way to easily calculate these properties.
+
+### Objectives
+1. Implement self-diffusivity coefficient calculations
+2. Implement conductivity calculations with Nernst-Einstein and Green-Kubo methods
+
+### Relevant skills
+- Python
+- Mathematics/Physics
+
+### Mentors
+- @orionarcher
+- @hmacdope
