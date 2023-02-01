@@ -144,7 +144,6 @@ The goal of this project is to increase the performance assessment coverage and 
 - @jbarnoud
 - @ojeda-e
 
-I don't seem to have edit access but I wrote up this draft, happy to have any feedback
 
 ## Project 5: Transport property calculations
 
