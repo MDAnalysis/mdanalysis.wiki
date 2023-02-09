@@ -95,6 +95,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @lilyminium
 - @fiona-naughton
 - @hmacdope
+- @RMeli
 
 ## Project 3: Molecular volume and surface analysis
 
@@ -125,6 +126,7 @@ Stretch goals
 - @IAlibay
 - @orbeckst
 - @hmacdope
+- @RMeli
 
 ## Project 4: Benchmarking and performance optimization
 
@@ -144,7 +146,7 @@ The goal of this project is to increase the performance assessment coverage and 
 - @orbeckst
 - @hmacdope
 - @ojeda-e
-
+- @RMeli
 
 ## Project 5: Transport property calculations
 
@@ -175,5 +177,6 @@ Accelerating the speed of trajectory analysis is crucial with the increasing acc
 - Parallel Programming
 
 ### Mentors
-@yuxuanzhuang
-@orbeckst
+- @yuxuanzhuang
+- @orbeckst
+- @RMeli
