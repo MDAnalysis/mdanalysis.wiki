@@ -165,15 +165,15 @@ Diffusivity and conductivity are key properties of many molecular systems. MDAna
 ## Project 6: Implementation of parallel analysis in MDAnalysis
 Accelerating the speed of trajectory analysis is crucial with the increasing accessibility of exascale computational resources. MDAnalysis has, since v2.0, implemented serialization protocol for almost all the fundamental components. However, we still lack a basic framework to implement a seamless way to convert current analysis methods into parallel-ready.
 
-Objectives
+### Objectives
 - Refactor existing methods from `pmda` into AnalysisBase
 - Design code structure to accommodate different parallel engine backends e.g. dask, joblib, mpi?
 - Guess function to get the optimal number of blocks/cores
 
-Relevant skills
+### Relevant skills
 - Python
 - Parallel Programming
 
-Mentors
+### Mentors
 @yuxuanzhuang
 @orbeckst
