@@ -6,9 +6,11 @@ Please **read [our blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)**
 
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing and also see [[our GSoC FAQ|GSoC-FAQ]] for commonly asked questions.
 
-<i>To prospective applicants:</i> if you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
+### To Prospective Applicants
+If you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given this year's changes to the GSOC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
-<i>To prospective mentors:</i> MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer mailing list.
+### To Prospective Mentors
+MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer mailing list.
 
 # Overview
 
