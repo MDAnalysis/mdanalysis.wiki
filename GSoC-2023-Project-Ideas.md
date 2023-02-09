@@ -38,6 +38,8 @@ The table summarizes the project ideas; long descriptions come after the table (
 | 3       | [Molecular volume and surface analysis](#project-3-molecular-volume-and-surface-analysis) | medium       | 175 hours | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis | @orbeckst, @IAlibay, @hmacdope @yuxuanzhuang |
 | 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python                      | @hmacdope, @orbeckst, @ojeda-e |
 | 5       | [Transport property calculations](#project-5-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
+| 6       | [Implementation of parallel analysis framework](#project-6-parallel-analysis) | hard     | 350 hours   |  implement parallel framework in MDAnalysis| Python, Parallel Programming      | @yuxuanzhuang, @orbeckst |
+
 
 
 ## Project 1: Bead and Ring Groups
@@ -159,3 +161,19 @@ Diffusivity and conductivity are key properties of many molecular systems. MDAna
 ### Mentors
 - @orionarcher
 - @hmacdope
+
+## Project 6: Implementation of parallel analysis in MDAnalysis
+Accelerating the speed of trajectory analysis is crucial with the increasing accessibility of exascale computational resources. MDAnalysis has, since v2.0, implemented serialization protocol for almost all the fundamental components. However, we still lack a basic framework to implement a seamless way to convert current analysis methods into parallel-ready.
+
+Objectives
+- Refactor existing methods from `pmda` into AnalysisBase
+- Design code structure to accommodate different parallel engine backends e.g. dask, joblib, mpi?
+- Guess function to get the optimal number of blocks/cores
+
+Relevant skills
+- Python
+- Parallel Programming
+
+Mentors
+@yuxuanzhuang
+@orbeckst
