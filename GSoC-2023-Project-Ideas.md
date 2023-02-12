@@ -8,7 +8,7 @@ Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for som
 
 ### Prerequisites
 
-MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses. *You should demonstrate some experience in computational approaches in physics/biophysics, chemistry, or materials science. These can be, for example, molecular dynamics simulations or modelling, bioinformatics, cheminformatics, or other approaches that work at or near the molecular level.*
+MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modelling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
 
 ### To Prospective Applicants
 If you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given the GSoC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
