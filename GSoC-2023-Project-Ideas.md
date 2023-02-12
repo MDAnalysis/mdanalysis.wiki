@@ -90,6 +90,8 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 ### Relevant skills
 - Python
 - Any other language relevant to your chosen package (likely C++)
+- Basic knowledge of the chosen package(s)
+- Molecular Dynamics/Cheminformatics/Quantum Chemistry (depending on the chosen package)
 
 ### Mentors
 
@@ -113,15 +115,22 @@ Simon Mitternacht (2016) FreeSASA: An open source C library for solvent accessib
 
 ### Objectives
 
-For this project you would
+For this project you would:
 
 1. figure out if [freesasa](https://github.com/mittinatten/freesasa) and  [freesasa-python](https://github.com/freesasa/freesasa-python) can be installed as pip and conda package; if necessary create the conda packages (on conda-forge)
 2. create test cases (use existing files in MDA and run external implementation for reference)
 3. create a analysis module `MDAnalysis.analysis.sasa` using the [MDAnalysis.analysis.base.AnalysisBase](https://www.mdanalysis.org/docs/documentation_pages/analysis/base.html) framework.
 
-Stretch goals
+Stretch goals:
+
 1. benchmark performance 
 2. depending on the performance we might also want to implement a parallel version of the analysis class in [PMDA](https://www.mdanalysis.org/pmda/), which is easy once we have a standard MDAnalysis analysis class.
+
+### Relevant skills
+
+- Python
+- Basic knowledge of C/C++
+- Chemistry/Physics
 
 ### Mentors
 - @richardjgowers
@@ -159,10 +168,12 @@ Diffusivity and conductivity are key properties of many molecular systems. MDAna
 2. Implement conductivity calculations with Nernst-Einstein and Green-Kubo methods
 
 ### Relevant skills
+
 - Python
 - Mathematics/Physics
 
 ### Mentors
+
 - @orionarcher
 - @hmacdope
 
@@ -177,6 +188,7 @@ Accelerating the speed of trajectory analysis is crucial with the increasing acc
 ### Relevant skills
 - Python
 - Parallel Programming
+- Chemistry/Molecular Dynamics
 
 ### Mentors
 - @yuxuanzhuang
