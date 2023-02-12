@@ -24,6 +24,10 @@ The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **A
 * You have not been accepted as a GSoC Student or Contributor in GSoC more than once. (Only GSoC Students from 2020 or 2021 are eligible to apply a second time in 2022.)
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
+### Prerequisites
+
+MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses. *You should demonstrate some experience in computational approaches in physics/biophysics, chemistry, or materials science. These can be, for example, molecular dynamics simulations or modelling, bioinformatics, cheminformatics, or other approaches that work at or near the molecular level.*
+
 # How to Contact MDAnalysis
 
 **You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
