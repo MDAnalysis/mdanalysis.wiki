@@ -135,7 +135,14 @@ We keep all communications public as transparency and openness are some of the c
 
 
 ## Do I need to have knowledge of molecular simulations?
-A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are willing to learn. ("Demonstrating" in the proposal and in interactions with us means "showing evidence in the form of research and work", not just stating that you are willing to learn). Our experience shows that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
+
+This depends on the project. **Check the project requirements.** In your project proposal you should [_demonstrate_](#what-do-you-meany-by-demonstrating-in-the-proposal) that you have the required skills.
+
+If you propose your own project: A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are able and willing to learn.  
+
+("Demonstrating" in the proposal and in interactions with us means ["showing evidence in the form of research and work"](#what-do-you-meany-by-demonstrating-in-the-proposal), not just stating that you are willing to learn.)
+
+Our experience shows that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
 
 See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
 
@@ -163,6 +170,11 @@ Include a time line that demonstrates feasibility.
 Include references (citations to scientific papers, links to web pages and repositories).
 
 A proposal needs to be more than a few bullet points. It needs to clearly convey your ideas and your approach so that we can easily [evaluate](#what-are-your-evaluation-criteria) it.
+
+## What do you meany by "demonstrating" in the proposal?
+
+We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modelling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc). 
+
 
 ## What are your evaluation criteria?
 We are interested in GSoC Contributors that demonstrate to us commitment and convince us that they can be successful with their proposed project.
