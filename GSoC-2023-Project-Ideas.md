@@ -27,6 +27,7 @@ The currently proposed projects are:
 3. Molecular volume and surface analysis
 4. Benchmarking and performance optimization
 5. Transport property calculations
+6. Implementation of parallel analysis framework
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
 
