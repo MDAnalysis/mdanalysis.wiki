@@ -69,6 +69,7 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 
 - Python
 - Graph theory (eg the [NetworkX](https://networkx.org) package)
+- Molecular modelling
 - Chemistry 
 
 ### Related issues:
@@ -136,6 +137,7 @@ Stretch goals:
 
 - Python
 - Basic knowledge of C/C++
+- Molecular modelling
 - Chemistry/Physics
 
 ### Mentors
@@ -194,7 +196,7 @@ Accelerating the speed of trajectory analysis is crucial with the increasing acc
 ### Relevant skills
 - Python
 - Parallel Programming
-- Chemistry/Molecular Dynamics
+- Chemistry/Molecular Dynamics, Molecular modelling
 
 ### Mentors
 - @yuxuanzhuang
