@@ -77,7 +77,7 @@ _We are happy to work with you on refining your project ideas, based on your exp
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
-* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., from [issues marked "GSoC starter"](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22)). We ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker.
+* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., [good-first-issue issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Agood-first-issue) if you're new to using git/GitHub or from [issues marked "GSoC starter"](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) if you're up for a challenge). We ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker but note that we prefer *quality over quantity*.
 * Alternatively, if there's code you want to contribute or if you find a problem and you want to fix it just go ahead: open an issue and follow up with a pull request that references the issue.
 
 ## Can I work on multiple *GSoC starter* issues?
