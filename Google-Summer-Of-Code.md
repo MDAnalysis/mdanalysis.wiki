@@ -32,12 +32,12 @@ MDAnalysis is a Python library for the analysis of computer simulations of many-
 
 **You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
 
-So if you want to introduce yourself, discuss ideas or discuss your application then join the [MDAnalysis GSoC list](https://groups.google.com/a/mdanalysis.org/g/gsoc) mailing list (gsoc@mdanalysis.org).
+So if you want to introduce yourself, discuss ideas or discuss your application then join the [MDAnalysis GSoC mailing list][mailing list]  (gsoc@mdanalysis.org).
 
 # Project Ideas
 Look at the [[Project Ideas 2023|GSoC 2023 Project Ideas]] page.
 
-If you have your own idea, talk to us on the mailing list.
+If you have your own idea, talk to us on the [mailing list][].
 
 **Previous Years**
 
@@ -114,7 +114,7 @@ Overall, your application should make us believe that you are capable of complet
 <!--
 ### Requirements for an Application
 
-- Introduce yourself on the [MDAnalysis gsoc mailing list](https://groups.google.com/a/mdanalysis.org/g/gsoc). Tell us what you plan to work on during  the summer or what you have already done with MDAnalysis
+- Introduce yourself on the [MDAnalysis GSoC mailing list][mailing list]. Tell us what you plan to work on during  the summer or what you have already done with MDAnalysis
 - Checkout the source and run the tests from the source code (If you don't manage to setup the virtual environment don't be embarrassed to ask for help)
 - Work through the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
 - Author at least one commit in the MDAnalysis develop branch. For instance, you could
@@ -122,7 +122,7 @@ Overall, your application should make us believe that you are capable of complet
   * write a new test
   * update our documentation
 
-  Talk to us on the [MDAnalysis gsoc mailing list](https://groups.google.com/a/mdanalysis.org/g/gsoc) if you need suggestions.
+  Talk to us on the [MDAnalysis GSoC mailing list][mailing list] if you need suggestions.
 -->
 
 ### Close an issue of MDAnalysis
@@ -143,7 +143,7 @@ our documentation.
 
 To start developing for MDAnalysis have a look at
 our [guide for developers][dev-guide] and follow the workflow there.
-Write to us on the [mailing list] if you have more questions about
+Write to us on the [mailing list][] if you have more questions about
 setting up a development environment.
 
 ### Dividing your project into manageable parts
@@ -178,4 +178,4 @@ To get a feeling for the code and get some experience with our code you can go a
 [easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
 [starter issues for GSoC applicants]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22
 [dev-guide]: https://www.mdanalysis.org/UserGuide/contributing_code.html
-[mailing list]: https://groups.google.com/forum/#!forum/mdnalysis-discussion
+[mailing list]: https://groups.google.com/a/mdanalysis.org/g/gsoc
