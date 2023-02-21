@@ -32,7 +32,7 @@ MDAnalysis is a Python library for the analysis of computer simulations of many-
 
 **You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
 
-So if you want to introduce yourself, discuss ideas or your application write a mail to the [Development](https://groups.google.com/group/mdnalysis-devel) mailing list. (You can also introduce yourself on the the [Discussion](https://groups.google.com/group/mdnalysis-discussion) mailing list but we want to have technical discussions on the developer list).
+So if you want to introduce yourself, discuss ideas or discuss your application then join the [MDAnalysis GSoC list](XXXX ADD URL XXXX) mailing list (gsoc@mdanalysis.org). **TODO: ADD URL FOR GSOC LIST/forum**
 
 # Project Ideas
 Look at the [[Project Ideas 2023|GSoC 2023 Project Ideas]] page.
