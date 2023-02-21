@@ -13,15 +13,15 @@ MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withg
 
 Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
-The application window opens on  **April 4, 2022 - 18:00 UTC** and closes on **April 19, 2022 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+The application window opens on  **March 20 - 18:00 UTC** and closes on **April 4 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
 
 # Eligibility
 [Eligibility requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
-* You must be at least 18 years of age.
+* You must be at least 18 years of age when you register.
 * You must be eligible to work in the country you will reside in during the program.
-* You must be an open source beginner.
-* You have not been accepted as a GSoC Student or Contributor in GSoC more than once. (Only GSoC Students from 2020 or 2021 are eligible to apply a second time in 2022.)
+* You must be an open source beginner or a student.
+* You have not been accepted as a GSoC Student or Contributor in GSoC more than once.
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 ### Prerequisites
