@@ -5,6 +5,11 @@
 
 ----
 
+Hello, and welcome to MDAnalysis! 
+
+If you just found out about the MDAnalysis Python package from the GSoC website, you can have a look at the [MDAnalysis 2021 Trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) [YouTube] to get an overview of the scope of the MDAnalysis package.
+
+----
 
 MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!:
 
