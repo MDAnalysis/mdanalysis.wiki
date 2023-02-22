@@ -79,11 +79,11 @@ The following developers have expressed interest in mentoring for GSoC in 2023:
 
 # Am I experienced enough?
 
-The answer is generally: **Yes**. The MDAnalysis Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or algorithms we use. We think that an interested and motivated GSoC Contributor who is willing to learn is more valuable than anything else. If you are doing research in molecular simulations then we are especially interested in you — we find that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
+If you already came into contact with molecular dynamics simulations or other computer simulations of many-body systems at the molecular scale and if writing code to solve interesting problems in physics, chemistry, biochemistry and material sciences sounds exciting rather than scary, the answer is generally **YES**.
 
-We also value general software design or development experience above specific library or API knowledge.
+The MDAnalysis GSoC team is looking for creative and enthusiastic individuals, willing to learn a lot of new skills. Given the scope of MDAnalysis, some previous exposure to or experience with molecular dynamics simulations is highly beneficial. Therefore, we value domain knowledge or previous experience with molecular simulations highly, especially in combination with some Python programming experience.
 
-At the same time if you have experience with our tools (such as Python or Cython) or other molecular analysis and visualization packages make sure to let us know about that as well.
+If you are performing molecular simulations and are excited about coding, please do apply! We find that the most successful GSoC Contributors are the ones who want to use the tools that they are writing.
 
 # Our Expectations from GSoC Contributors
 
