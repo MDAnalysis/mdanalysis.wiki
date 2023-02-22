@@ -1,9 +1,14 @@
-Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
+Frequently Asked Questions for [Google Summer of Code]] with MDAnalysis.
+
+<!-- list important/changing URLs here and reference by name -->
+[blog-post]: https://www.mdanalysis.org/2023/02/22/gsoc2023/
+[mailing list]: https://groups.google.com/a/mdanalysis.org/g/gsoc
+[project-ideas]: GSoC-2023-Project-Ideas
 
 Please read
-* [GSoC 2022 with MDAnalysis blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)
+* [GSoC 2023 with MDAnalysis blog post][blog-post]
 * our [general GSoC page](Google-Summer-Of-Code)
-* our [Project ideas page](GSoC-2022-Project-Ideas)
+* our [Project ideas page][project-ideas]
 * Google's [GSoC home](https://summerofcode.withgoogle.com/) page
 * Google's [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq)
 
@@ -15,30 +20,30 @@ We grouped questions and answers in broad categories:
 4. [Proposal](#proposal)
 5. [Mentoring](#mentoring)
 
-If you have questions that are not answered here [contact](#contact) us on the developer mailing list and ask. We are happy to answer your questions.
+If you have questions that are not answered here [contact](#contact) us on the [GSoC with MDAnalysis mailing list][mailing list] and ask. We are happy to answer your questions.
 
 -----
 
 # Contact
 ## How do I contact MDAnalysis?
-All communication regarding GSoC is carried out publicly on the developer mailing list https://groups.google.com/g/mdnalysis-devel . The email address is **mdnalysis-devel@googlegroups.com**. 
+All communication regarding GSoC is carried out publicly on the [GSoC with MDAnalysis mailing list][mailing list] (managed as a Google group). The email address is **gsoc@mdanalysis.org**. 
 
-(You can also initially contact us on the user mailing list but we will eventually move conversation to the developer list.)
+(You can also initially contact us on the user mailing list but we will eventually move conversation to the gsoc@mdanalysis.org list.)
 
 Note
 1. Initial emails are screened by moderators so first posting will only happen after a delay of a few hours.
 2. **All replies go to the mailing list and not your private email address.** 
-3. Read the email replies through the public web interface https://groups.google.com/g/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+3. Read the email replies through the public web interface https://groups.google.com/a/mdanalysis.org/g/gsoc or *subscribe to gsoc@mdanalysis.org* to get the emails.
 4. **Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
 
-We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/): sign up with https://discord.gg/fXTSfDJyxE
+We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/) with a dedicated `#gsoc` channel: sign up with https://discord.gg/fXTSfDJyxE
 
 This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each applicant. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
 
 ## I never got a reply to my email!
-**All replies go to the [developer mailing list](https://groups.google.com/g/mdnalysis-devel) and not your private email address.**
+**All replies go to the [GSoC with MDAnalysis mailing list][mailing list] and not your private email address.**
 
-Read the email replies through the public web interface https://groups.google.com/g/mdnalysis-devel or *subscribe to mdnalysis-devel* to get the emails.
+Read the email replies through the public web interface https://groups.google.com/a/mdanalysis.org/g/gsoc or *subscribe to gsoc@mdanalysis.org* to get the emails.
 
 ## Do you want to see my work and learn more about me?
 Yes, please! 
@@ -49,7 +54,7 @@ Yes, please!
 
 
 # Choosing projects
-Projects are listed in the [Project Ideas List](GSoC-2022-Project-Ideas) together with approximate estimates of effort.
+Projects are listed in the [Project Ideas List][project-ideas] together with approximate estimates of effort.
 
 ## Can I do multiple projects?
 We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 175h or 350h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
