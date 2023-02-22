@@ -37,9 +37,9 @@ The table summarizes the project ideas; long descriptions come after the table (
 
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
-| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta, @ojeda-e, @yuxuanzhuang, @RMeli |
-| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope, @yuxuanzhuang, @RMeli|
-| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope, @orbeckst, @ojeda-e, @RMeli |
+| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @fiona-naughton, @richardjgowers, @yuxuanzhuang, @RMeli |
+| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @fiona-naughton, @hmacdope, @yuxuanzhuang, @RMeli|
+| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope, @orbeckst, @RMeli |
 | 4       | [Transport property calculations](#project-4-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
 | 5       | [Implementation of parallel analysis framework](#project-5-implementation-of-parallel-analysis-in-mdanalysis) | hard     | 350 hours   |  implement parallel framework in MDAnalysis| Python, Parallel Programming, Molecular Modelling      | @yuxuanzhuang, @orbeckst, @RMeli |
 
@@ -77,12 +77,9 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 ### Mentors
 
 - @richardjgowers
-- @lilyminium
 - @fiona-naughton
-- @IAlibay
-- @micaela-matta
-- @ojeda-e
 - @RMeli
+- @yuxuanzhang
 
 
 ## Project 2: Extend interoperability
@@ -100,11 +97,10 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 
 ### Mentors
 
-- @IAlibay
-- @lilyminium
 - @fiona-naughton
 - @hmacdope
 - @RMeli
+- @yuxuanzhuang
 
 <!--
 ## Project 3: Molecular volume and surface analysis
@@ -141,7 +137,6 @@ Stretch goals:
 
 ### Mentors
 - @richardjgowers
-- @IAlibay
 - @orbeckst
 - @hmacdope
 - @RMeli
@@ -165,7 +160,6 @@ The goal of this project is to increase the performance assessment coverage and 
 ### Mentors
 - @orbeckst
 - @hmacdope
-- @ojeda-e
 - @RMeli
 
 ## Project 4: Transport property calculations
