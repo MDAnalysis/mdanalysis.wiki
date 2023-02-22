@@ -1,9 +1,10 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2022" alt="Google Summer of Code 2023" align="right" width="33%"/>
 
 
-**This page will be updated for GSOC 2023 if MDAnalysis is accepted as a GSoC org** (to be known on February 22, 2023 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2023 Contributors.)
-
+<!-- **This page will be updated for GSOC 2023 if MDAnalysis is accepted as a GSoC org** (to be known on February 22, 2023 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2023 Contributors.)
 ----
+-->
+
 
 Hello, and welcome to MDAnalysis! 
 
@@ -56,7 +57,7 @@ If you have your own idea, talk to us on the [mailing list][].
 
 # Who are we?
 
-The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
+The MDAnalysis development team is friendly, cooperative and [informal](GSoC-FAQ#how-do-we-interact-with-each-other). We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
 The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
