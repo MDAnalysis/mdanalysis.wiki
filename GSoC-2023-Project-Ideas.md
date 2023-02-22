@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2022" alt="Google Summer of Code 2023" align="right" width="33%" />
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%" />
 
 Please **read [our blog post](https://www.mdanalysis.org/2023/02/22/gsoc2023/)** for important official information.
 
@@ -9,7 +9,7 @@ Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for som
 MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modelling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
 
 ### To Prospective Applicants
-If you are interested in taking part, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel). Given the GSoC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
+If you are interested in taking part, please do get in touch on the [GSoC with MDAnalysis list](https://groups.google.com/a/mdanalysis.org/g/gsoc). Given the GSoC program structure (medium and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
 ### To Prospective Mentors
 MDAnalysis welcomes new mentors, please do get in touch on the [developer list](https://groups.google.com/forum/#!forum/mdnalysis-devel) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer mailing list.
@@ -26,7 +26,7 @@ The currently proposed projects are:
 5. Transport property calculations
 6. Implementation of parallel analysis framework
 
-**Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [developer Google group](https://groups.google.com/forum/#!forum/mdnalysis-devel).
+**Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [GSoC with MDAnalysis Google group](https://groups.google.com/a/mdanalysis.org/g/gsoc).
 
 Look at the [[list of all available mentors for MDAnalysis|Google Summer Of Code#available-mentors]] for potential mentors for your project. Please send all communications to the mailing list (and don't contact mentors privately). You can certainly ask for the opinion of a specific mentor if you know that their expertise is particularly suitable for your project.
 
