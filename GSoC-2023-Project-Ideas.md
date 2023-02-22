@@ -24,7 +24,6 @@ The currently proposed projects are:
 
 1. Generalise groups
 2. Extend MDAnalysis interoperability
-3. Molecular volume and surface analysis
 4. Benchmarking and performance optimization
 5. Transport property calculations
 6. Implementation of parallel analysis framework
@@ -42,12 +41,13 @@ The table summarizes the project ideas; long descriptions come after the table (
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta, @ojeda-e, @yuxuanzhuang, @RMeli |
 | 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope, @yuxuanzhuang, @RMeli|
-| 3       | [Molecular volume and surface analysis](#project-3-molecular-volume-and-surface-analysis) | medium       | 175 hours | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis, Molecular Modelling | @orbeckst, @IAlibay, @hmacdope, @yuxuanzhuang, @RMeli |
 | 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope, @orbeckst, @ojeda-e, @RMeli |
 | 5       | [Transport property calculations](#project-5-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
 | 6       | [Implementation of parallel analysis framework](#project-6-parallel-analysis) | hard     | 350 hours   |  implement parallel framework in MDAnalysis| Python, Parallel Programming, Molecular Modelling      | @yuxuanzhuang, @orbeckst, @RMeli |
 
-
+<!--
+| 3       | [Molecular volume and surface analysis](#project-3-molecular-volume-and-surface-analysis) | medium       | 175 hours | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis, Molecular Modelling | @orbeckst, @IAlibay, @hmacdope, @yuxuanzhuang, @RMeli |
+-->
 
 ## Project 1: Bead and Ring Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
@@ -108,6 +108,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - @hmacdope
 - @RMeli
 
+<!--
 ## Project 3: Molecular volume and surface analysis
 
 It is often necessary to measure volume and surface area of a biomolecule or parts of it over a MD trajectory. MDAnalysis is currently lacking this important functionality. In this project you will implement an analysis class that calculates the molecular volume and area for an atomgroup as a function of time. See issue [#2439](https://github.com/MDAnalysis/mdanalysis/issues/2439).
@@ -147,6 +148,7 @@ Stretch goals:
 - @hmacdope
 - @RMeli
 
+-->
 ## Project 4: Benchmarking and performance optimization
 
 The performance of the MDAnalysis library is assessed by automated benchmarks with [ASV](https://github.com/airspeed-velocity/asv/). The [benchmarks](https://www.mdanalysis.org/benchmarks/) are publicly available and are updated every night.
