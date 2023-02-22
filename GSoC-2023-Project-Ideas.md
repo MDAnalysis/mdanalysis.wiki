@@ -1,8 +1,12 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%" />
 
+Hello, and welcome to MDAnalysis! 
+
 Please **read [our blog post](https://www.mdanalysis.org/2023/02/22/gsoc2023/)** for important official information.
 
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing and also see [[our GSoC FAQ|GSoC-FAQ]] for commonly asked questions.
+
+If you just found out about the MDAnalysis Python package from the GSoC website, you can have a look at the [MDAnalysis 2021 Trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) [YouTube] to get an overview of the scope of the MDAnalysis package.
 
 ### Prerequisites
 
