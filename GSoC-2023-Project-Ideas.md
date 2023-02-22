@@ -39,9 +39,9 @@ The table summarizes the project ideas; long descriptions come after the table (
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @lilyminium, @fiona-naughton, @richardjgowers, @IAlibay, @micaela-matta, @ojeda-e, @yuxuanzhuang, @RMeli |
 | 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @lilyminium, @IAlibay, @fiona-naughton, @hmacdope, @yuxuanzhuang, @RMeli|
-| 4       | [Benchmarking and performance optimization](#project-4-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope, @orbeckst, @ojeda-e, @RMeli |
-| 5       | [Transport property calculations](#project-5-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
-| 6       | [Implementation of parallel analysis framework](#project-6-parallel-analysis) | hard     | 350 hours   |  implement parallel framework in MDAnalysis| Python, Parallel Programming, Molecular Modelling      | @yuxuanzhuang, @orbeckst, @RMeli |
+| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope, @orbeckst, @ojeda-e, @RMeli |
+| 4       | [Transport property calculations](#project-4-transport-property-calculations) | medium     | 350 hours   |  write analysis code to calculate physical transport properties | Python, Physics/Mathematics      | @orionarcher, @hmacdope |
+| 5       | [Implementation of parallel analysis framework](#project-5-parallel-analysis) | hard     | 350 hours   |  implement parallel framework in MDAnalysis| Python, Parallel Programming, Molecular Modelling      | @yuxuanzhuang, @orbeckst, @RMeli |
 
 <!--
 | 3       | [Molecular volume and surface analysis](#project-3-molecular-volume-and-surface-analysis) | medium       | 175 hours | use an existing package for molecular surface area calculations to build a new analysis module | Python, MDAnalysis.analysis, Molecular Modelling | @orbeckst, @IAlibay, @hmacdope, @yuxuanzhuang, @RMeli |
@@ -147,7 +147,8 @@ Stretch goals:
 - @RMeli
 
 -->
-## Project 4: Benchmarking and performance optimization
+
+## Project 3: Benchmarking and performance optimization
 
 The performance of the MDAnalysis library is assessed by automated benchmarks with [ASV](https://github.com/airspeed-velocity/asv/). The [benchmarks](https://www.mdanalysis.org/benchmarks/) are publicly available and are updated every night.
 
@@ -167,7 +168,7 @@ The goal of this project is to increase the performance assessment coverage and 
 - @ojeda-e
 - @RMeli
 
-## Project 5: Transport property calculations
+## Project 4: Transport property calculations
 
 Diffusivity and conductivity are key properties of many molecular systems. MDAnalysis currently lacks a way to easily calculate these properties.
 
@@ -185,7 +186,7 @@ Diffusivity and conductivity are key properties of many molecular systems. MDAna
 - @orionarcher
 - @hmacdope
 
-## Project 6: Implementation of parallel analysis in MDAnalysis
+## Project 5: Implementation of parallel analysis in MDAnalysis
 Accelerating the speed of trajectory analysis is crucial with the increasing accessibility of exascale computational resources. MDAnalysis has, since v2.0, implemented serialization protocol for almost all the fundamental components. However, we still lack a basic framework to implement a seamless way to convert current analysis methods into parallel-ready.
 
 ### Objectives
