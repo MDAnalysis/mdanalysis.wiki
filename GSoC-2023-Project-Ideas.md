@@ -1,8 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2022" alt="Google Summer of Code 2023" align="right" width="33%" />
 
-<!--
-Please **read [our blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** for important official information.
--->
+Please **read [our blog post](https://www.mdanalysis.org/2023/02/22/gsoc2023/)** for important official information.
 
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing and also see [[our GSoC FAQ|GSoC-FAQ]] for commonly asked questions.
 
