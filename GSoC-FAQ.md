@@ -45,6 +45,13 @@ This discord is there to supplement, but not replace, the mailing list. We would
 
 Read the email replies through the public web interface https://groups.google.com/a/mdanalysis.org/g/gsoc or *subscribe to gsoc@mdanalysis.org* to get the emails.
 
+## How do we interact with each other?
+
+We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. 
+
+We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
+
+
 ## Do you want to see my work and learn more about me?
 Yes, please! 
 
@@ -190,11 +197,9 @@ We take into account how you interacted with us _before_ you submitted the propo
 1. as part of discussions on the mailing lists and 
 2. during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
 
-We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. 
+In addition to what is written under [How do we interact with each other?](#how-do-we-interact-with-each-other), we value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. 
 
-We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
-
-We value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. We like GSoC Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
+We like GSoC Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
 
 We see supporting each other as a fundamental aspect of the MDAnalysis community and appreciate it when GSoC Contributors help users and each other.
 
