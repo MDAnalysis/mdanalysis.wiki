@@ -165,6 +165,7 @@ The goal of this project is to increase the performance assessment coverage and 
 - @orbeckst
 - @hmacdope
 - @RMeli
+- @ianmkenney
 
 ## Project 4: Transport property calculations
 
@@ -201,3 +202,4 @@ Accelerating the speed of trajectory analysis is crucial with the increasing acc
 - @yuxuanzhuang
 - @orbeckst
 - @RMeli
+- @ianmkenney
