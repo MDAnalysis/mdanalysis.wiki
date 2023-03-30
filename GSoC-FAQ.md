@@ -127,23 +127,6 @@ No.
 We are NOT looking for contributors to open PRs on any GSoC projects before having been accepted. As a matter of policy and fairness, we will not look at any PRs directly targeted at GSoC projects. We'd like applicants to write a good proposal first. We want to see that GSoC Contributors understand the problem and that they can plan ahead (amongst other things). Overall, we will  follow [our evaluation criteria](#what-are-your-evaluation-criteria). This policy applies to all potential GSoC Contributors equally.
 
 
-## Can I contact you about the proposal before I submit it?
-
-Yes, definitely, you should contact us!
-
-You are encouraged to [[#how-should-i-contact-you-for-feedback-on-my-proposal|share draft proposals with us]] so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
-
-Our ideas list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
-
-## How should I contact you for feedback on my proposal?
-
-Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at <URL>. Please comment." Then ask us to give you feedback (via mailing list or discord).
-
-We will be able to see the draft. In your Google Doc, enable comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
-
-**Before the submission deadline, ensure that a final PDF is uploaded in the Google Summer of Code submission system.**
-
-
 ## Do I need to have knowledge of molecular simulations?
 
 This depends on the project. **Check the project requirements.** In your project proposal you should [_demonstrate_](#what-do-you-meany-by-demonstrating-in-the-proposal) that you have the required skills.
@@ -183,7 +166,24 @@ A proposal needs to be more than a few bullet points. It needs to clearly convey
 
 ## What do you meany by "demonstrating" in the proposal?
 
-We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modelling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc). 
+We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modelling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc).
+
+## Can I contact you about the proposal before I submit it?
+
+Yes, definitely, you should contact us!
+
+You are encouraged to [share draft proposals with us](#how-should-i-contact-you-for-feedback-on-my-proposal) so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
+
+Our ideas list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
+
+## How should I contact you for feedback on my proposal?
+
+Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at <URL>. Please comment." Then ask us to give you feedback (via mailing list or discord).
+
+We will be able to see the draft. In your Google Doc, enable comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
+
+**Before the submission deadline, ensure that a final PDF is uploaded in the Google Summer of Code submission system.**
+
 
 
 ## What are your evaluation criteria?
@@ -200,7 +200,6 @@ In addition to what is written under [How do we interact with each other?](#how-
 We like GSoC Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
 
 We see supporting each other as a fundamental aspect of the MDAnalysis community and appreciate it when GSoC Contributors help users and each other.
-
 
 
 ### Proposal
