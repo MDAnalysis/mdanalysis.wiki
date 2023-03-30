@@ -1,4 +1,4 @@
-Frequently Asked Questions for [Google Summer of Code]] with MDAnalysis.
+Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 
 <!-- list important/changing URLs here and reference by name -->
 [blog-post]: https://www.mdanalysis.org/2023/02/22/gsoc2023/
@@ -131,19 +131,17 @@ We are NOT looking for contributors to open PRs on any GSoC projects before havi
 
 Yes, definitely, you should contact us!
 
-You are encouraged to share draft proposals with us so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
+You are encouraged to [[#how-should-i-contact-you-for-feedback-on-my-proposal|share draft proposals with us]] so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
 
 Our ideas list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
 
 ## How should I contact you for feedback on my proposal?
 
-Once the application window opens, start an application. Create an application draft in the application site. We will be able to see the draft. If you write it as a Google Doc, we can use the comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
+Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at <URL>. Please comment." Then ask us to give you feedback (via mailing list or discord).
 
-<!--
-We keep all communications public as transparency and openness are some of the core values of our community. Share a link to a Google doc on the mailing list so that we can *comment* on a draft. (Don't include edit permissions, only you should be able to edit the doc.)
+We will be able to see the draft. In your Google Doc, enable comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
 
-(If you’re worried about being plagiarized: Once we have read your proposal and we suddenly see a second one pop up that looks like yours, we know who has been plagiarizing. Plagiarism is a major ethical breach and in all cases where we detect it or any other unethical behavior we will consider reporting the case to Google.)
--->
+**Before the submission deadline, ensure that a final PDF is uploaded in the Google Summer of Code submission system.**
 
 
 ## Do I need to have knowledge of molecular simulations?
