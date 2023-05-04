@@ -105,7 +105,7 @@ We expect you to be an engaged member of the MDAnalysis community. In particular
 - Have some code merged into our develop branch at the end of the summer to pass the final evaluation
 - The last point is a hard requirement. Make sure that your time plan includes it.
 
-** Onboarding **
+**Onboarding**
 
 For details regarding expectations for participating with MDAnalysis through GSoC, see the [[GSoC Onboarding Guide 2023]] page. 
 
