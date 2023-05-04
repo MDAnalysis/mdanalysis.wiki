@@ -162,21 +162,21 @@ It is also possible to change the project from full-time to part-time status. Th
 
 If your contributor continues to procrastinate or offer excuses for missing milestones and deadlines, it is okay to fail them during their evaluations.
 
-### Why haven’t I heard from my contributor?
+#### Why haven’t I heard from my contributor?
 
 If you didn’t get an immediate response outside of scheduled meeting times either on Discord or email, be patient. If your contributor missed a meeting, then a gentle message along the lines of “did I mix up our meeting time” to your contributor is a great idea. It may be that your contributor was in such a deep “coding zone” that they forgot the meeting, and you can reschedule it for later, or they may have other environmental or personal issues going on. First, you should speak to your contributor about the situation. If after understanding why the meeting was missed you feel your contributor is not taking the process seriously, it is time to initiate a conversation with your contributor about their underperformance. If things do not resolve themselves, contact the org admins to intervene. If there are still no improvements in behavior, mentors and org admins can decide collectively to fail the contributor during their evaluations.
 
-### Why isn’t my contributor incorporating my feedback?
+#### Why isn’t my contributor incorporating my feedback?
 
 Even after requesting better documentation/commenting of code or providing clear steps for working towards milestones, you may encounter a contributor that does not heed your advice and goes in other directions. As open source requires constant interaction between community members and the ability to consider and accept feedback, the contributor would need to learn this valuable skill to succeed in this line of work. If after trying several strategies for communication and goal setting you see no signs of improvement, you should contact the org admins to intervene. In the case of no improvement, mentors and org admins should collectively decide whether to pass or fail the student during their evaluations. It is important to keep in mind that as a mentor, it is your job to ensure the contributor has all of the tools they need to improve. If the student is putting in consistent effort but is just not quite producing the quality of code you would hope for, it is probably best to pass them to ensure they are recognized for their time and effort, but to provide detailed explanations of your concerns. However, if you feel you have done your due diligence and the student is just simply not taking the process seriously, it may be time to fail them.
 
-### What should I do if my contributor has violated the MDAnalysis Code of Conduct?
+#### What should I do if my contributor has violated the MDAnalysis Code of Conduct?
 
 When working with people for the first time, a best practice is to assume that they do not mean any harm. If your GSoC contributor makes a comment that offends another member of the community, it’s appropriate and constructive to speak up and address the issue. Assuming that the comment was the result of misunderstanding, language barriers or cultural differences, rather than a result of malice, allows you to ask questions and help your contributor adjust to the community’s communication style.  You can offer an explanation on how they could behave or phrase their comments differently in the future. 
 
 If your contributor has clearly made an intentional breach of ethics and violated the Code of Conduct (e.g., in the case of plagiarism or harassment), it is important to clearly explain to your contributor why the behavior is unethical and will not be tolerated. You should report the incident to the org admins and may follow the MDAnalysis [reporting guidelines](https://www.mdanalysis.org/pages/conduct/#reporting) to report a Code of Conduct violation. In this case, the contributor should fail the GSoC program and be reported to the Google Summer of Code organizers.
 
-### I had to fail my contributor for reason X, Y or Z. Help!
+#### I had to fail my contributor for reason X, Y or Z. Help!
 
 It is okay to fail contributors if they do not meet expectations. However, the primary goal should be to help the contributor develop into a better programmer. If you must fail a contributor, the most important thing is to ensure you thoroughly explain why you are failing them. They can then use it as a learning experience, as failure can sometimes teach more than success does. A failing evaluation should not come as a surprise: Communicate problems to the contributor and org admins right away and document them (date and summary) in case you want to reference them later.
 
