@@ -19,6 +19,7 @@ We grouped questions and answers in broad categories:
 3. [Preparation](#preparation)
 4. [Proposal](#proposal)
 5. [Mentoring](#mentoring)
+6. [Acceptance](#acceptance)
 
 If you have questions that are not answered here [contact](#contact) us on the [GSoC with MDAnalysis mailing list][mailing list] and ask. We are happy to answer your questions.
 
@@ -241,3 +242,17 @@ It should be noted that this requires a non-insignificant time commitment, somew
 As per recent years, MDAnalysis is welcoming both new mentors and experienced ones to take part. If you have experience with MDAnalysis (e.g. merged PRs, discussions on the lists, issue trackers, discord, and reviewed PRs), then we want you! There's no guarantee we can accommodate all mentors, because this also depends on the projects/students that are chosen. But the more potential mentors we have, the more GSoC contributors we can potentially take on!
 
 We recognise that being a new mentor can be a daunting task with many new responsibilities. To alleviate this, we run a "mentor mentoring program" where we pair new mentors with no prior GSoC experience with at least one experienced mentor. In this way, the new mentor always has someone to ask if necessary and can benefit from the experiences from those that have taken part in the program before.
+
+# Acceptance
+## Can you tell me if I got accepted?
+
+We can only tell you after Google has officially announced all accepted GSoC contributors. Google has the final word and they can change allocations to projects until the last minute.
+
+## What should I do when I get my acceptance notice from Google?
+
+First, celebrate! Congratulations!
+
+* Secondly, get in touch with us (email or discord). We want to schedule a meeting between you and your mentor team as soon as possible.
+* Read our [GSoC Onboarding Guide](GSoC-Onboarding-Guide-2023).
+
+In the first meeting we develop a plan for your *community bonding period* so that you can get started right away when the *coding period* begins.
