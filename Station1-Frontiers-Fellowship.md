@@ -1,6 +1,6 @@
 Hello, and welcome to MDAnalysis! 
 
-If you just found out about the MDAnalysis Python package from the Station1 Frontiers Fellowship (SFF) program, you can have a look at the [MDAnalysis 2021 Trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) [YouTube] to get an overview of the scope of the MDAnalysis package.
+If you just found out about the MDAnalysis Python package from the Station1 Frontiers Fellowship (SFF) program, we have a few [introductory videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#introductory) that can give you an idea of what problems MDAnalysis is solving.
 
 ----
 
@@ -9,33 +9,28 @@ MDAnalysis is participating as an internship and mentorship host for [Station1 r
 * The Station1 fellows will be mentored by at least two experienced MDAnalysis developers and receive support from Station1. 
 * The Station1 fellows will complete a research project contributing code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
+The following developers have volunteered to be Station1 mentors for the current round:
+- Richard [@richardjgowers](https://github.com/richardjgowers)
+- Hugo [@hmacdope](https://github.com/hmacdope)
+
 MDAnalysis intern slots for the 2023 round **have been filled**, but keep an eye out for announcements if we choose to participate again in the future. You can also work with us through [Google Summer of Code](Google-Summer-Of-Code) or [Outreachy](Outreachy).
 
+## About Us
+The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software. We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
+
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. Every member (and every Station1 fellow) agrees to follow this Code of Conduct.
+
 ## Further Information for Station1 Fellows
+Start by reading the [[Onboarding Guide 2023]] page (if you haven't done so already) and then come back here and read the whole page.
 
+### Contacting MDAnalysis
+To get started, we ask you to first introduce yourself on our [mailing list](https://groups.google.com/g/mdnalysis-devel) and/or [Discord server](https://www.mdanalysis.org/2021/03/20/discord/).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Feel free to ask any questions you have at any stage on either the mailing list or Discord. Please read the [[Onboarding Guide 2023]] for more information on getting in contact and interacting with the community.
 
-## Contacting MDAnalysis
-If you’re interested in working with MDAnalysis, we ask you first introduce yourself on our mailing list: https://groups.google.com/g/mdnalysis-devel. We also have a [discord server](https://www.mdanalysis.org/2021/03/20/discord/) (with a channel for Outreachy), but joining the discord is not a requirement. 
+### Contributing to MDAnalysis
+The best way to get started is to get your hands dirty following the [MDAnalysis User Guide](https://userguide.mdanalysis.org/stable/index.html). We suggest starting with [installing](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package and going through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html). Other sections of the User Guide go into many more details about the different capabilities of MDAnalysis.
 
-Feel free to ask any questions you have at any stage on either the mailing list or discord. Please read the [FAQ](Outreachy-FAQ) for more information on getting in contact and interacting with the community.
+Once you are a bit familiar with the MDAnalysis package, you can look at the sections of the User Guide explaining [how to contribute](https://userguide.mdanalysis.org/stable/contributing.html). There are [detailed explanations](https://userguide.mdanalysis.org/stable/contributing_code.html) on how to set up a developer environment and how to contribute to the MDAnalysis codebase. This is a great starting point for contributing to MDAnalysis and trying to solve some of the open issues.
 
-## Contributing to MDAnalysis
-The contribution period runs from **March 25th to April 22nd**. In order for us to accept an applicant as an intern, you must record at least one contribution.
-
-Start by going through out [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand the basics of MDAnalysis. You can then have a look through the rest of the [User Guide](https://userguide.mdanalysis.org/stable/index.html) to become more familiar with the library. In particular, read our [guide for contributing](https://userguide.mdanalysis.org/stable/contributing.html).
-
-When you’re ready to make a contribution, we have a list of easy tasks on our issue trackers for both the [core repository](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Aoutreachy-task) and the [user guide](https://github.com/MDAnalysis/UserGuide/issues?q=is%3Aissue+is%3Aopen+label%3Aoutreachy-task). Please read the relevant [FAQ](Outreachy-FAQ) for more information on contributing, and as always feel free to ask on the mailing list or discord if you have any questions.
-
-## Making a final application
-TBA
-
-
-
-The following developers have volunteered to be Outreachy mentors for the current round:
-- Hugo [@hmacdope](https://github.com/hmacdope)
-- Micaela [@micaela-matta](https://github.com/micaela-matta)
-- Jonathan [@jbarnoud](https://github.com/jbarnoud)
-- Richard [@richardjgowers](https://github.com/richardjgowers)
-- Fiona [@fiona-naughton](https://github.com/fiona-naughton)
+When you're ready to make a contribution, you can find several issues tagged with "[good first issue](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Agood-first-issue)" or "[Difficulty easy](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy)" on the MDAnalysis repository. As always, feel free to ask on the mailing list or Discord if you have any questions.
