@@ -107,7 +107,7 @@ We expect you to be an engaged member of the MDAnalysis community. In particular
 
 **Onboarding**
 
-For details regarding expectations for participating with MDAnalysis through GSoC, see the [[GSoC Onboarding Guide 2023]] page. 
+For details regarding expectations for participating with MDAnalysis through GSoC, see the [[Onboarding Guide 2023]] page. 
 
 # How to write a great Application
 
