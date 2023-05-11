@@ -102,7 +102,7 @@ We expect you to be an engaged member of the MDAnalysis community. In particular
 **Midterm and Final evaluations**
 
 - Set a realistic goal for mid-term. If you fail to meet your own goal we are more likely to fail you in the evaluations
-- Have some code merged into our develop branch at the end of the summer to pass the final evaluation
+- If you are working on the MDAnalysis core repo directly, you must have some code merged into our `develop` branch at the end of the summer to pass the final evaluation
 - The last point is a hard requirement. Make sure that your time plan includes it.
 
 **Onboarding**
