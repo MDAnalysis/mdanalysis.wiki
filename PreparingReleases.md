@@ -43,9 +43,8 @@ so that people using the [development branch](DevelopmentBranch) from the source
 * if everything goes well, create a new release from the newly created tag
 * this will re-trigger the github action, create the necessary distribution files and upload them to pypi
 * increment develop branch ready for next version and make PR
-* update the docs (manually change sitemapindex.xml)
 
-# Preparing distribution tar balls #
+# Preparing distribution tar balls and wheels #
 
 ## Preparing ##
 
@@ -153,11 +152,6 @@ Currently `-dev0` doc builds are not cleaned up automatically on new releases. O
 
 ## Update/create a release page on the wiki (outdated / no longer done) ##
 Create a ReleaseXYZ wiki page, modelled after e.g. [Release062](Release062) (using the [CHANGELOG](https://github.com/MDAnalysis/mdanalysis/blob/develop/package/CHANGELOG) as a reference). Also add it to the [Release Notes](Release-Notes).
-
-## Update docs  (outdated?) ##
-The docs for a release are displayed at https://docs.mdanalysis.org (also at https://docs.mdanalysis.org/stable). They are build automatically and versioned. Because the latest release (as sorted by semantic versioning) is copied to https://docs.mdanalysis.org/stable , any redirects that use https://docs.mdanalysis.org/stable will automatically update (e.g. https://www.mdanalysis.org/docs, see [DNS: Pagerules](https://github.com/MDAnalysis/MDAnalysis.github.io/wiki/DNS#existing-subdomain-forwards-cloudflare-pagerules))
-
-1. Update the version information in https://github.com/MDAnalysis/MDAnalysis.github.io/blob/master/sitemapindex.xml to point to the new docs (keeps the search on the website current).
 
 # Extra note: Test data #
 
