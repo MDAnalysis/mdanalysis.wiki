@@ -6,6 +6,15 @@ Maintenance is an important but often thankless job. Please be kind to anyone wh
 ## Responsibility
 If you're maintaining a package, be aware that many other people rely on your work, even if they don't know it. Be careful and considerate. If things go wrong (like a bad release), then do the right thing: let people know and fix the problem, be transparent.
 
+## Common tasks
+Part of maintenance are the following tasks (although that's not an exhaustive list)
+- making releases (pypi, conda-forge)
+- updating the code base for newer Python versions or to keep up with changes in dependencies
+- updating/fixing continuous integration components for newer Python versions/actions/dependencies
+- monitoring the issue tracker and triaging issues (responding, pinging appropriate developers, closing)
+- monitoring pull requests (pinging reviewers, reviewing, merging or rejecting)
+- keeping up to date to changes in the eco-system and communicating with other maintainers/developers in the MDAnalysis org
+
 
 # MDAKits
 [MDAKits](https://mdakits.mdanalysis.org/about.html) are standalone packages containing code using components from the [MDAnalysis library](https://docs.mdanalysis.org/) with the aim of solving specific scientific problems or in some form enhance the functionality of the MDAnalysis core library. An MDAKit can be written by anyone and hosted anywhere. We have a registry of kits at https://mdakits.mdanalysis.org and the MDAnalysis project maintains a number of MDAKits.
