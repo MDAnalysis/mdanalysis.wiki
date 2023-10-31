@@ -1,3 +1,10 @@
+***
+
+**THIS WIKI IS ALMOST CERTAINLY OUTDATED and most content remains here for historical reasons. Some content is here because we haven't found a better place. IF YOU WANT TO CONTRIBUTE TO MDANALYSIS, START BY READING THE [Contributor Guide](https://userguide.mdanalysis.org/stable/contributing.html) in the User Guide INSTEAD OF READING THE WIKI.**
+
+***
+
+
 # Useful Links for Developing MDAnalysis #
 
 *Searching*: *Search This Repository* functionality at the top of the page and look under the *Wiki* tab. Alternatively, you can install the [GitHub Wiki Search plugin](https://github.com/linyows/github-wiki-search) into your browser, which patches a search box into any GitHub wiki that you visit. 
