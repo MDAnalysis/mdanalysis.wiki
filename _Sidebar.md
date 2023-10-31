@@ -9,7 +9,7 @@
 [[Install]]  
 [[Release Notes|Release Notes]]  
 [[FAQ]]  
-[[Guide for Developers|Guide-for-Developers]]
+[[Guide for Developers|Guide-for-Developers]]  
 [[Guide for Maintainers]] 
 
 ### Programs ###
