@@ -60,18 +60,16 @@ The basic workflow for a release is as follows:
 
 ## What does one do as a MDAKit maintainer?
 
-@orbeckst (2023-10-31)
+Keep them alive so that users can rely on the code being available and working with the latest version of MDAnalysis. Grow them and make them thrive!
 
-In short: keeping them alive.
+Most of what is said under [Common tasks](#common-tasks) applies. Firstly, this means keeping an eye on the repo and **on the registry status**. If things break, investigate and raise issues. Then try to get people to fix them or fix them yourself if you can. Typically, make a release to chase the newest Python version or when something gets fixed. As a maintainer you have full control over a code repository and also associated components such as a PyPi project (for pip packages) or a conda-forge recipe (for conda packages).
 
-Firstly, this means keeping an eye on the repo and on the registry status. If things break, investigate and raise issues. Then try to get people to fix them or fix them yourself if you can. Typically, make a release to chase the newest Python version or when something gets fixed. As a maintainer you have full control over a code repository and also associated components such as a PyPi project (for pip packages) or a conda-forge recipe (for conda packages).
-
-Releases are automated on all of our MDAKits — you tag, then make a release in GitHub (although you should probably test the package when it is sent to test.pypi).
+Releases are automated on all of our MDAKits — you tag, then make a release in GitHub (although you should probably test the package when it is sent to test.pypi); see [Deploying a release](#deploying-a-release) for details.
 
 If you're new to maintenance then we'd like you to initially work with someone who's done this for a while. All current kits already have some maintainers but we *really like others to join and take over*!
 
 ## How to become a MDAKit maintainer in the MDAnalysis org?
-@orbeckst (2023-10-31)
+(@orbeckst's opinion (2023-10-31))
 
 Talk to MDAnalysis developers in one of the public channels (mailing lists & discord). Become known in the community by helping in the discussion forums or contributing fixes as PRs (expecially for a package you're interested in!). Ultimately, handing over full control over a repository under https://github.com/MDAnalysis requires some trust so we want to get to know you.
 
