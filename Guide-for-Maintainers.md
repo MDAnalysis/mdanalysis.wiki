@@ -34,6 +34,26 @@ Part of maintenance are the following tasks (although that's not an exhaustive l
 - Making releases (pypi, conda-forge) depending on changes to the code.
 - Acting upon any maintenance tasks / advisories which are being communicated from the MDAnalysis core development team.
 
+# Deploying a release
+
+Most packages within the MDAnalysis ecosystem have github actions implemented for automated deployment.
+This section highlights the release process for these packages. Should your package not have automated deployment, please get in contact with the MDAnalysis core team for guidance on implementing one.
+
+The basic workflow for a release is as follows:
+
+1. Make sure that you have tied off the changelog & updated any release files (these will depend on each repository).
+2. From a fully updated default branch (either `main` or `master` if you are dealing with an older repository), create & push tags:
+
+```
+git tag -m "release 0.7.2 of pyedr and panedr" v0.7.2
+git push --tags origin
+```
+
+3. Check the github actions for the repository and check that the TestPyPi upload checks have gone through successfully.
+4. Make a release on the github page of the repository using the recently uploaded tag. Make sure to include any relevant information that you might want users to know about this release.
+5. Check that the published release has triggered the github action workflow for uploading to PyPi and that it has completed successfully.
+6. Once uploaded to PyPi, the conda-forge bot should automatically open up a Pull Request on the feedstock for that package (this might take a little while). Review the Pull Request, update any dependencies as necessary, and merge it.
+7. Your release is now complete, go back to your package and update the changelog etc.. to start the next release cycle.
 
 # MDAKits
 [MDAKits](https://mdakits.mdanalysis.org/about.html) are standalone packages containing code using components from the [MDAnalysis library](https://docs.mdanalysis.org/) with the aim of solving specific scientific problems or in some form enhance the functionality of the MDAnalysis core library. An MDAKit can be written by anyone and hosted anywhere. We have a registry of kits at https://mdakits.mdanalysis.org and the MDAnalysis project maintains a number of MDAKits.
