@@ -32,6 +32,7 @@ Releases are automated on all of our MDAKits — you tag, then make a release in
 If you're new to maintenance then we'd like you to initially work with someone who's done this for a while. All current kits already have some maintainers but we *really like others to join and take over*!
 
 ## How to become a MDAKit maintainer in the MDAnalysis org?
+@orbeckst (2023-10-31)
 
-Talk to MDAnalysis developers in one of the public channels (mailing lists & discord). Become known in the community by helping in the discussion forums or contributing fixes as PRs (expecially for a package you're interested in!). Ultimately, handing over full control to a repository under https://github.com/MDAnalysis requires some trust so we want to get to know you.
+Talk to MDAnalysis developers in one of the public channels (mailing lists & discord). Become known in the community by helping in the discussion forums or contributing fixes as PRs (expecially for a package you're interested in!). Ultimately, handing over full control over a repository under https://github.com/MDAnalysis requires some trust so we want to get to know you.
 
