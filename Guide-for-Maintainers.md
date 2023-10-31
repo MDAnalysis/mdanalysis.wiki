@@ -8,12 +8,31 @@ If you're maintaining a package, be aware that many other people rely on your wo
 
 ## Common tasks
 Part of maintenance are the following tasks (although that's not an exhaustive list)
-- making releases (pypi, conda-forge)
-- updating the code base for newer Python versions or to keep up with changes in dependencies
-- updating/fixing continuous integration components for newer Python versions/actions/dependencies
-- monitoring the issue tracker and triaging issues (responding, pinging appropriate developers, closing)
-- monitoring pull requests (pinging reviewers, reviewing, merging or rejecting)
-- keeping up to date to changes in the eco-system and communicating with other maintainers/developers in the MDAnalysis org
+
+### Daily tasks
+
+- Monitoring the issue tracker and triaging issues (responding, pinging appropriate developers, closing)
+
+### Weekly tasks
+
+- Check that continuous integration is passing & still running
+- Implementing any bug fixes for any issues that might have been identified
+- Monitoring & participating in pull requests (pinging reviewers, reviewing, merging or rejecting)
+
+### Monthly-ish tasks
+
+- Check that the code is working up the latest upstream releases (MDAnalysis, numpy, scipy, etc..)
+- Updating continuous integration components for newer actions/dependencies
+
+### Yearly tasks
+
+- Update the code base for newer Python versions (roughly every October of every year).
+- Keep up to date with NEP29 by updating dependencies.
+
+### Ad-hoc tasks
+
+- Making releases (pypi, conda-forge) depending on changes to the code.
+- Acting upon any maintenance tasks / advisories which are being communicated from the MDAnalysis core development team.
 
 
 # MDAKits
