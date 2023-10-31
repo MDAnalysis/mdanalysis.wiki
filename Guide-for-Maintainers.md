@@ -44,10 +44,10 @@ The basic workflow for a release is as follows:
 1. Make sure that you have tied off the changelog & updated any release files (these will depend on each repository).
 2. From a fully updated default branch (either `main` or `master` if you are dealing with an older repository), create & push tags:
 
-```
-git tag -m "release 0.7.2 of pyedr and panedr" v0.7.2
-git push --tags origin
-```
+   ```
+   git tag -m "release 0.7.2 of pyedr and panedr" v0.7.2
+   git push --tags origin
+   ```
 
 3. Check the github actions for the repository and check that the TestPyPi upload checks have gone through successfully.
 4. Make a release on the github page of the repository using the recently uploaded tag. Make sure to include any relevant information that you might want users to know about this release.
