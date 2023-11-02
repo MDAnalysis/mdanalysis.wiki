@@ -55,6 +55,18 @@ The basic workflow for a release is as follows:
 6. Once uploaded to PyPi, the conda-forge bot should automatically open up a Pull Request on the feedstock for that package (this might take a little while). Review the Pull Request, update any dependencies as necessary, and merge it.
 7. Your release is now complete, go back to your package and update the changelog etc.. to start the next release cycle.
 
+## conda-forge
+
+conda packages are essential for the Python eco-system in which MDAnalysis lives. All MDAnalysis-related conda packages are distributed via conda-forge. As a maintainer you should also acquire an understanding how to [maintain conda-forge packages](https://conda-forge.org/docs/maintainer/00_intro.html).
+
+For each conda package there exists a **feedstock** under https://github.com/conda-forge/ and the instructions to build a conda package are called a **recipe**. As a recipe maintainer you are an admin of the feedstock.
+
+The most important points are
+- Creating a new conda-forge package: make a PR in https://github.com/conda-forge/staged-recipes/. This may take a while (days to weeks, depending on availability of reviewers).
+- The conda-forge bot will update a feedstock when a new PyPi release appears (typically within hours or a day). You then have to review the bot's PR. Do not blindly hit "approve" and merge: you do need to check that the dependencies are correctly listed (e.g., Python versions, changed dependency versions, removed a dependency).
+
+
+
 # MDAKits
 [MDAKits](https://mdakits.mdanalysis.org/about.html) are standalone packages containing code using components from the [MDAnalysis library](https://docs.mdanalysis.org/) with the aim of solving specific scientific problems or in some form enhance the functionality of the MDAnalysis core library. An MDAKit can be written by anyone and hosted anywhere. We have a registry of kits at https://mdakits.mdanalysis.org and the MDAnalysis project maintains a number of MDAKits.
 
