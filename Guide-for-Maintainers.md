@@ -85,3 +85,11 @@ If you're new to maintenance then we'd like you to initially work with someone w
 
 Talk to MDAnalysis developers in one of the public channels (mailing lists & discord). Become known in the community by helping in the discussion forums or contributing fixes as PRs (expecially for a package you're interested in!). Ultimately, handing over full control over a repository under https://github.com/MDAnalysis requires some trust so we want to get to know you.
 
+
+## How to create a conda-forge package for an MDAKit
+
+Some generic information about [creating a conda-forge "feedstock"](#conda-forge) was given above. The specific steps for a MDAKit are:
+
+...
+
+
