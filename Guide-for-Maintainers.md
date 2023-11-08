@@ -88,8 +88,8 @@ Talk to MDAnalysis developers in one of the public channels (mailing lists & dis
 
 ## How to create a conda-forge package for an MDAKit
 
-Some generic information about [creating a conda-forge "feedstock"](#conda-forge) was given above. The specific steps for a MDAKit are:
+Some generic information about [creating a conda-forge "feedstock"](#conda-forge) was given above. To submit a new package / MDAKit to conda-forge, we suggest that you follow the steps outlined in the [conda-forge documentation](https://conda-forge.org/docs/maintainer/adding_pkgs.html). 
 
-...
+We specifically recommend that you use the `grayskull` generator for an already PyPi deployed package to save you time.
 
 
