@@ -99,4 +99,11 @@ Two changes you will likely need to make to the generate `meta.yaml` are (note t
 1. The license choice is often incorrectly picked up. For example, `grayskull` may set the license to "gpl-2.0" which isn't a [correct SPDX license definition](https://conda-forge.org/docs/maintainer/adding_pkgs.html#spdx).
 2. The `home` field under `about` is not generated, you will need to add that with the link to the MDAKit.
 
+### Cython projects
 
+Projects that use Cython will have more complicated builds. A specific guide on how to write these will not be written here as it tends to change often.
+
+Here are a couple of things to take into account:
+
+1. NumPy pinning - in order to maintain ABI compatibility, you will need to consider how to handle NumPy pinning for the repository. ABI incompatibility has been mostly fixed as of NumPy 1.25, but this has yet to filter down to conda-forge. See [this page](https://conda-forge.org/docs/maintainer/knowledge_base.html#linking-numpy) for more details.
+2. Other architectures - you may need to add support for non-x86_64 architectures. These are supported by conda-forge, but you will often need to trigger the correct migration to make it happen.
