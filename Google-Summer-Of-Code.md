@@ -1,9 +1,8 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%"/>
 
 
-<!-- **This page will be updated for GSOC 2024 if MDAnalysis is accepted as a GSoC org** (to be known on February 22, 2023 - 18:00 UTC). (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2023 Contributors.)
+**This page will be updated for GSOC 2024 if MDAnalysis is accepted as a GSoC org**. (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2023 Contributors.)
 ----
--->
 
 
 Hello, and welcome to MDAnalysis! 
