@@ -23,6 +23,3 @@
 [Documentation](https://docs.mdanalysis.org/)  
 [[Tutorials]]  
 [Downloads (PyPi)](https://pypi.org/project/MDAnalysis/)  
-Mailing Lists:  
-[User discussion group](https://groups.google.com/forum/#!forum/mdnalysis-discussion)  
-[Developer mailing list](https://groups.google.com/forum/#!forum/mdnalysis-devel)  
