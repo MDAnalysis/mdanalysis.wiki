@@ -40,12 +40,13 @@ MDAnalysis is a Python library for the analysis of computer simulations of many-
 So if you want to introduce yourself, discuss ideas or discuss your application then reach us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions), under the "Google Summer of Code" category.
 
 # Project Ideas
-Look at the [[Project Ideas 2023|GSoC 2023 Project Ideas]] page.
+Look at the [[Project Ideas 2024|GSoC 2024 Project Ideas]] page.
 
 If you have your own idea, talk to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions), under the "Google Summer of Code" category.
 
 **Previous Years**
 
+- [Project Ideas 2023](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2023-Project-Ideas)
 - [Project Ideas 2022](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2022-Project-Ideas)
 - [Project Ideas 2021](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2021-Project-Ideas)
 - [Project Ideas 2020](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2020-Project-Ideas)
