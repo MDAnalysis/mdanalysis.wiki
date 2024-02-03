@@ -46,9 +46,9 @@ The table summarizes the project ideas; long descriptions come after the table (
 
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
-| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @richardjgowers, @yuxuanzhuang |
-| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @hmacdope, @yuxuanzhuang |
-| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  Write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope |
+| 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modeling                  | @richardjgowers, @yuxuanzhuang |
+| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular modeling                      | @hmacdope, @yuxuanzhuang |
+| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  Write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular modeling                      | @hmacdope |
 | 4       | [On the fly transformations](#project-4-on-the-fly-transformations)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers |
 | 5       | [Deepchem converter](#project-5-deepchem-converter)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers |
 | 6       | [2D visualization for small molecules](#project-6-2d-visualization-for-small-molecules)                                         | easy     | 90 hours  | Add basic 2D visualization functionalities for small molecule groups in notebooks                                                                   | Python, basic knowledge of MDAnalysis and RDKit                 | @cbouy |
@@ -74,7 +74,7 @@ The goal of this project is to make two such groupings, `BeadGroup` and `RingGro
 
 - Python
 - Graph theory (eg the [NetworkX](https://networkx.org) package)
-- Molecular modelling
+- Molecular modeling
 - Chemistry 
 
 ### Related issues:
@@ -98,6 +98,7 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 - Python
 - Any other language relevant to your chosen package (likely C++)
 - Basic knowledge of the chosen package(s)
+- Molecular modeling
 - Molecular Dynamics/Cheminformatics/Quantum Chemistry (depending on the chosen package)
 
 ### Mentors
@@ -119,6 +120,7 @@ The goal of this project is to increase the performance assessment coverage and 
 
 ### Relevant skills
 - Python
+- Molecular modeling
 
 ### Mentors
 - @hmacdope
