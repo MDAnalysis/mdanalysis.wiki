@@ -13,13 +13,13 @@ If you just found out about the MDAnalysis Python package from the GSoC website,
 
 ### Prerequisites
 
-MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
+MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
 
 ### To Prospective Applicants
 If you are interested in taking part, please do get in touch on the [GSoC with MDAnalysis Discussion Forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions). Given the GSoC program structure (short, medium, and long projects), letting us know of your intentions to apply and getting acquainted with the project early will be very helpful.
 
 ### To Prospective Mentors
-MDAnalysis welcomes new mentors, please do get in touch in the [developer forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/development) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer mailing list.
+MDAnalysis welcomes new mentors, please do get in touch in the [developer forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/development) if you are interested in taking part. We typically expect mentors to be familiar with our development process as evidenced by contributions to the code base and interactions on the developer forum.
 
 # Overview
 
@@ -27,9 +27,13 @@ A list of projects ideas for [[Google Summer of Code 2024|Google-Summer-Of-Code]
 
 The currently proposed projects are:
 
-1. Generalise groups
+1. Generalize groups
 2. Extend MDAnalysis interoperability
 3. Benchmarking and performance optimization
+4. On the fly transformations
+5. Deepchem converter
+6. 2D visualization for small molecules
+7. Better interfacing of Blender and MDAnalysis
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues) or contact us via the [GSoC with MDAnalysis Discussion Forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions).
 
@@ -45,7 +49,10 @@ The table summarizes the project ideas; long descriptions come after the table (
 | 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modelling                  | @richardjgowers, @yuxuanzhuang |
 | 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular Modelling                      | @hmacdope, @yuxuanzhuang |
 | 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular Modelling                      | @hmacdope |
-
+| 4       | [On the fly transformations](#project-4-on-the-fly-transformations)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers |
+| 5       | [Deepchem converter](#project-5-deepchem-converter)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers |
+| 6       | [2D visualization for small molecules](#project-6-2d-visualization)                                         | easy     | 90   | Add basic 2D visualization functionalities for small molecule groups in notebooks                                                                   | Python, basic knowledge of MDAnalysis and RDKit                 | @cbouy |
+| 7       | [Better interfacing of Blender and MDAnalysis](#project-7-interfacing-of-blender-and-mdanalysis)                                         | medium     | 350 hours   | Add functionality to visualize simple MDAnalysis results in Blender                                                                  | Python, basic knowledge of MDAnalysis, familiarity with Blender ideal                  | @BradyAJohnston, @@yuxuanzhuang |
 
 ## Project 1: Bead and Ring Groups
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
@@ -115,3 +122,61 @@ The goal of this project is to increase the performance assessment coverage and 
 
 ### Mentors
 - @hmacdope
+
+## Project 4: On the fly transformations
+
+*Add detailed description here*
+
+### Objectives
+*Add objectives here*
+
+### Relevant skills
+*Add relevant skills here*
+
+### Mentors
+- @richardjgowers
+
+## Project 5: Deepchem converter
+
+*Add detailed description here*
+
+### Objectives
+*Add objectives here*
+
+### Relevant skills
+*Add relevant skills here*
+
+### Mentors
+- @richardjgowers
+
+## Project 6: 2D visualization for small molecules
+
+MDAnalysis currently lacks visualization functionalities. While it is possible to use other compatible 3D visualization libraries such as NGLView to depict entire molecular systems, this only provides limited information (atoms and their connectivity), which may not be sufficient for small molecules such as drug-like compounds. Since the addition of the RDKit Converter, MDAnalysis has the possibility to reuse functionalities from a popular cheminformatics library, RDKit, to depict molecules by simply converting MDAnalysis atom groups to RDKit objects. This project can range from a basic 2D visualization to more enhanced depictions that include metadata or a heatmap from atom-level data.
+
+### Objectives
+- Add functionality such that small molecule groups can be easily visualized in notebooks
+
+### Relevant skills
+- Python
+- Basic knowledge of MDAnalysis
+- Basic knowledge of RDKit
+
+### Mentors
+- @cbouy
+
+## Project 7: Better interfacing of Blender and MDAnalysis
+
+Blender is industry-leading 3D modelling, animation software. Through the add-on Molecular Nodes, MDAnalysis universes are able to be imported into the 3D scene, enabling advanced rendering of molecular dynamics trajectories that is not possible inside of any other molecule viewer. Currently there is initial support for streaming of MD trajectories into the 3D viewport, and the possibility to update selections and visualize some basic analysis results inside of Blender.
+
+### Objectives
+- Add functionality such that some simple MDAnalysis results can be visualized interactively inside of Blender
+
+### Relevant skills
+- Python
+- Basic knowledge of MDAnalysis
+- Familiarity with Blender is ideal
+
+### Mentors
+- @BradyAJohnston
+- @yuxuanzhuang
+
