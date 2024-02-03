@@ -118,7 +118,7 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
-<!--
+
 ### Requirements for an Application
 
 - Introduce yourself on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category. Tell us what you plan to work on during the summer or what you have already done with MDAnalysis.
@@ -126,7 +126,6 @@ Overall, your application should make us believe that you are capable of complet
 - Work through the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
 - To start developing for MDAnalysis have a look at our [guide for developers][dev-guide] and follow the workflow there. Write to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category if you have more questions about setting up a development environment.
 
--->
 
 ### Dividing your project into manageable parts
 
