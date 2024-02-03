@@ -37,12 +37,12 @@ MDAnalysis is a Python library for the analysis of computer simulations of many-
 
 **You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
 
-So if you want to introduce yourself, discuss ideas or discuss your application then reach us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions), under the "Google Summer of Code" category.
+So if you want to introduce yourself (it is helpful if you can share your GitHub handle, project interests, and/or experience with MDAnalysis and molecular dynamics or computational chemistry), discuss ideas or discuss your application, then reach us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category.
 
 # Project Ideas
 Look at the [[Project Ideas 2024|GSoC 2024 Project Ideas]] page.
 
-If you have your own idea, talk to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions), under the "Google Summer of Code" category.
+If you have your own idea, talk to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category.
 
 **Previous Years**
 
@@ -64,7 +64,7 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following developers have expressed interest in mentoring for GSoC in 2023:
+The following developers have expressed interest in mentoring for GSoC in 2024:
 
 - Hugo [@hmacdope](https://github.com/hmacdope)
 - Orion [@orionarcher](https://github.com/orionarcher)
