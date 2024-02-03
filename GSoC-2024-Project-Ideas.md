@@ -2,13 +2,13 @@
 
 **This page is a draft.**
 
-MDAnalysis has not yet been accepted as an Organization for GSOC 2024.
+MDAnalysis has not yet been accepted as an Organization for GSoC 2024.
 
 ----
 
 Hello, and welcome to MDAnalysis! 
 
-Please **read [our blog post](https://www.mdanalysis.org/XXX)** for important official information.
+Please **read [our blog post](https://www.mdanalysis.org/XXX)** for important official information. *Note this link will be updated if MDAnalysis is accepted as an Organization for GSoC 2024.
 
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for some general information, including advice on application writing and also see [[our GSoC FAQ|GSoC-FAQ]] for commonly asked questions.
 
