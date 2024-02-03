@@ -1,9 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.png" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%" />
 
-**This page is a draft.**
-
-MDAnalysis has not yet been accepted as an Organization for GSoC 2024.
-
+**This page will be updated for GSoC 2024 if MDAnalysis is accepted as a GSoC Organization**. (Some links below are outdated/broken and will be updated as soon as we know that MDAnalysis will host GSoC 2024 Contributors.)
 ----
 
 Hello, and welcome to MDAnalysis! 
