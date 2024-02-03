@@ -1,7 +1,7 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%"/>
 
 
-**This page will be updated for GSoC 2024 if MDAnalysis is accepted as a GSoC Organization**. (Some links below are outdated and will be updated as soon as we know that MDAnalysis will host GSoC 2024 Contributors.)
+**This page will be updated for GSoC 2024 if MDAnalysis is accepted as a GSoC Organization**. (Some links below are outdated/broken and will be updated as soon as we know that MDAnalysis will host GSoC 2024 Contributors.)
 ----
 
 
@@ -11,14 +11,14 @@ If you just found out about the MDAnalysis Python package from the GSoC website,
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!:
+MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
 
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2022/03/07/gsoc2022/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/XXX)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
-The application window opens on  **March 20 - 18:00 UTC** and closes on **April 4 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+The application window opens on  **March 18 - 18:00 UTC** and closes on **April 2 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
 
 # Eligibility
@@ -31,7 +31,7 @@ The application window opens on  **March 20 - 18:00 UTC** and closes on **April 
 
 ### Prerequisites
 
-MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects usually require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modelling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
+MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
 
 # How to Contact MDAnalysis
 
