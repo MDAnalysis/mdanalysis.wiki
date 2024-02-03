@@ -124,7 +124,6 @@ Overall, your application should make us believe that you are capable of complet
 - Introduce yourself on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category. Tell us what you plan to work on during the summer or what you have already done with MDAnalysis.
 - Checkout the source and run the tests from the source code (if you don't manage to setup the virtual environment don't be embarrassed to ask for help).
 - Work through the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
-- To start developing for MDAnalysis have a look at our [guide for developers][dev-guide] and follow the workflow there. Write to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category if you have more questions about setting up a development environment.
 
 
 ### Dividing your project into manageable parts
@@ -152,6 +151,8 @@ Since this is a hard requirement, we as mentors will have an eye on that, check 
 - Show us how your code will be used with some examples. Tell us what a user can expect to get from your code at the end of GSoC.
 
 ## How to estimate time needed for development
+
+To start developing for MDAnalysis have a look at our [guide for developers][dev-guide] and follow the workflow there. Write to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category if you have more questions about setting up a development environment.
 
 To get a feeling for the code and get some experience with our code, you can go and tackle some of our [easy bugs][easy bugs]. Look at the code that you want to change, check if it follows our coding guidelines. Do some research on the API's you want to use, plan what classes you will add and how their public API will look. Write down your algorithms in pseudo code. The better your research is and the better you plan ahead, the easier it will be to judge how long a given task will take. For your time estimates you should also consider that you can do less stuff during exams and try to be a bit conservative. If you have never done anything like GSoC before you will tend to underestimate the time to complete a task. We know that giving these estimates is not easy and that also professionals have problems with it. Having a good plan, knowing its weak and strong points will help a lot. 
 
