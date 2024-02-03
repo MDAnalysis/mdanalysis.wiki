@@ -1,12 +1,17 @@
 Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 
 <!-- list important/changing URLs here and reference by name -->
-[blog-post]: https://www.mdanalysis.org/2023/02/22/gsoc2023/
-[mailing list]: https://groups.google.com/a/mdanalysis.org/g/gsoc
-[project-ideas]: GSoC-2023-Project-Ideas
+[blog-post]: https://www.mdanalysis.org/XXX
+[project-ideas]: GSoC-2024-Project-Ideas
+
+**This page is a draft.**
+
+MDAnalysis has not yet been accepted as an Organization for GSoC 2024.
+
+----
 
 Please read
-* [GSoC 2023 with MDAnalysis blog post][blog-post]
+* [GSoC 2024 with MDAnalysis blog post][blog-post]*Note the blog post link will be updated if MDAnalysis is accepted as an Organization for GSoC 2024.*
 * our [general GSoC page](Google-Summer-Of-Code)
 * our [Project ideas page][project-ideas]
 * Google's [GSoC home](https://summerofcode.withgoogle.com/) page
@@ -21,30 +26,21 @@ We grouped questions and answers in broad categories:
 5. [Mentoring](#mentoring)
 6. [Acceptance](#acceptance)
 
-If you have questions that are not answered here [contact](#contact) us on the [GSoC with MDAnalysis mailing list][mailing list] and ask. We are happy to answer your questions.
+If you have questions that are not answered here [contact](#contact) us on the [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) - under the "Google Summer of Code" category - and ask. We are happy to answer your questions.
 
 -----
 
 # Contact
 ## How do I contact MDAnalysis?
-All communication regarding GSoC is carried out publicly on the [GSoC with MDAnalysis mailing list][mailing list] (managed as a Google group). The email address is **gsoc@mdanalysis.org**. 
-
-(You can also initially contact us on the user mailing list but we will eventually move conversation to the gsoc@mdanalysis.org list.)
+All communication regarding GSoC is carried out publicly on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category
 
 Note
-1. Initial emails are screened by moderators so first posting will only happen after a delay of a few hours.
-2. **All replies go to the mailing list and not your private email address.** 
-3. Read the email replies through the public web interface https://groups.google.com/a/mdanalysis.org/g/gsoc or *subscribe to gsoc@mdanalysis.org* to get the emails.
-4. **Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
+**Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
 
 We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/) with a dedicated `#gsoc` channel: sign up with https://discord.gg/fXTSfDJyxE
 
-This discord is there to supplement, but not replace, the mailing list. We would ask that formal discussions (especially regarding project ideas) happen on the mailing list where possible. This helps us better keep records of what was discussed with each applicant. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
+This discord is there to supplement, but not replace, GitHub Discussions. We would ask that formal discussions (especially regarding project ideas) happen on GitHub Discussions where possible. This helps us better keep records of what was discussed with each applicant. The discord is suitable for less formal discussions, **however we ask that it not be used for private communication with the developers.**
 
-## I never got a reply to my email!
-**All replies go to the [GSoC with MDAnalysis mailing list][mailing list] and not your private email address.**
-
-Read the email replies through the public web interface https://groups.google.com/a/mdanalysis.org/g/gsoc or *subscribe to gsoc@mdanalysis.org* to get the emails.
 
 ## How do we interact with each other?
 
@@ -56,16 +52,16 @@ We address each other by first names or any chosen handle (so *no need* to use a
 ## Do you want to see my work and learn more about me?
 Yes, please! 
 
-* Tell us a bit more about your background, e.g., have you worked on other open source projects, have you used Python/C/C++, have you used pull requests with reviews on GitHub, have you experience with writing tests, have you participated in GSoC before ...
+* Tell us a bit more about your background, e.g., have you worked on other open source projects, have you used Python/C/C++, have you used pull requests with reviews on GitHub, do you have experience with writing tests, have you participated in GSoC before ...
 * What interests you in working in the area of computational physics/chemistry/materials?
-* Tell us about your scientific experience (e.g., if you used molecular dynamics simulations or MDAnalysis or other related software).
+* Tell us about your scientific experience (e.g., if you have used molecular dynamics simulations or MDAnalysis or other related software).
 
 
 # Choosing projects
 Projects are listed in the [Project Ideas List][project-ideas] together with approximate estimates of effort.
 
 ## Can I do multiple projects?
-We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 175h or 350h time frame of GSoC but doing more than one will unlikely be feasible. We rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
+We do not recommend doing multiple projects from the list. They are all designed to be tractable in the 90h, 175h or 350h time frame of GSoC but doing more than one will unlikely be feasible. We would rather have you do quality work than quantity. If you think you will get ahead of schedule, include some optional/stretch objectives in your proposal.
 
 ## Do I have to pick a project from the list?
 No, you don't have to pick from the list. We are open to your own project proposal. 
@@ -83,7 +79,8 @@ We suggest that you discuss your idea with us so that we can give you more insig
    Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
-2. Interact with us: contribute some code and go through the pull request/review/merge process, ask relevant questions on the mailing lists. Note that one of our **hard requirements** is that **you [must have code merged](Google-Summer-Of-Code#close-an-issue-of-mdanalysis) to be eligible to apply for GSoC with MDAnalysis** (see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+
+2. Interact with us: introduce yourself, tell us about your experience and interests and ask relevant questions on the discussion forum (see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
 
 _We are happy to work with you on refining your project ideas, based on your experience._
 
@@ -91,12 +88,8 @@ _We are happy to work with you on refining your project ideas, based on your exp
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
 * Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., [good-first-issue issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Agood-first-issue) if you're new to using git/GitHub or from [issues marked "GSoC starter"](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) if you're up for a challenge). We ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker but note that we really value seeing growth in contributors, e.g. someone who starts with an easier issue and then solves a single harder problem.
+
 * Alternatively, if there's code you want to contribute or if you find a problem and you want to fix it just go ahead: open an issue and follow up with a pull request that references the issue.
-
-## Can I work on multiple *GSoC starter* issues?
-No, applicants should only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. In assessing your contribution we will only take _one_ "GSoC starter" issue into account. 
-
-You are welcome to address as many other issues in our issue tracker.
 
 ## Can I claim an issue to work on?
 
@@ -130,7 +123,7 @@ We are NOT looking for contributors to open PRs on any GSoC projects before havi
 
 ## Do I need to have knowledge of molecular simulations?
 
-This depends on the project. **Check the project requirements.** In your project proposal you should [_demonstrate_](#what-do-you-meany-by-demonstrating-in-the-proposal) that you have the required skills.
+Most of the time yes, but this depends on the project. **Check the project requirements.** In your project proposal you should [_demonstrate_](#what-do-you-meany-by-demonstrating-in-the-proposal) that you have the required skills.
 
 If you propose your own project: A developer without knowledge of molecular simulation can do a GSoC project with us. We recommend you research your project proposal thoroughly and demonstrate to us that you are able and willing to learn.  
 
@@ -146,7 +139,7 @@ GSoC applicants will have to submit a proposal (your written application that yo
 ## Will I be selected based on my proposal alone?
 No.
 
-If you don't actively engage with us prior to submitting a proposal (and if you don't have [at least one accepted pull request with merged code](Google-Summer-Of-Code#close-an-issue-of-mdanalysis)) we will just reject your proposal, no matter how good it sounds. We need to know that we can work together.
+If you don't actively engage with us prior to submitting a proposal, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
 
 ## What needs to be in a proposal?
 See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
@@ -167,7 +160,7 @@ A proposal needs to be more than a few bullet points. It needs to clearly convey
 
 ## What do you meany by "demonstrating" in the proposal?
 
-We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modelling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc).
+We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modeling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc).
 
 ## Can I contact you about the proposal before I submit it?
 
@@ -181,7 +174,7 @@ Our ideas list is a starting point. We look forward to hear more from you and ho
 
 Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at <URL>. Please comment." Then ask us to give you feedback (via mailing list or discord).
 
-We will be able to see the draft. In your Google Doc, enable comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
+We will be able to see the draft. In your Google Doc, enable the comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
 
 **Before the submission deadline, ensure that a final PDF is uploaded in the Google Summer of Code submission system.**
 
@@ -191,10 +184,7 @@ We will be able to see the draft. In your Google Doc, enable comment feature. (D
 We are interested in GSoC Contributors that demonstrate to us commitment and convince us that they can be successful with their proposed project.
 
 ### Interactions
-We take into account how you interacted with us _before_ you submitted the proposal 
-
-1. as part of discussions on the mailing lists and 
-2. during the process of [merging your code into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
+We take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the discussion forum.
 
 In addition to what is written under [How do we interact with each other?](#how-do-we-interact-with-each-other), we value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. 
 
@@ -216,18 +206,13 @@ Yes, absolutely. You need to include
 1. original source of the code (url, repository, …)
 2. the license under which the code can be used
 
-Check that the license is compatible with [GPL v2 (or higher)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) and state it in the proposal. 
+Check that the license is compatible with [GPL v3 (or higher)](https://www.gnu.org/licenses/gpl-3.0.html) and state it in the proposal. 
 
 **Please discuss any potential licensing considerations with us in advance** — licensing is tricky business and it is very important to get it right, which can require the expert opinion of a lawyer. If your assessment of license compatibility is incorrect, we will have to ignore your proposal because we will determine that it cannot be executed. 
 
 ## Am I allowed to use AI chatbot (e.g., ChatGPT, Bard) generated content (e.g., text, code, etc.) in my proposal?
 **You must disclose any use of AI chatbot generated content in your proposal.** Your proposal will ultimately be judged on its merit, and it will *not* count against you if you use chatbot generated content. However, we will be using a tool to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
 
-## Do I really need to have merged code? I have a great proposal!!!
-
-**We will ignore proposals from any applicant who has not met our requirements**, in particular [the requirement to have code merged into MDAnalysis](Google-Summer-Of-Code#close-an-issue-of-mdanalysis).
-
-The interaction between applicant and developers over actual code is an important component in our proposal evaluation.
 
 # Mentoring
 ## What do I have to do as a mentor for MDAnalysis?
@@ -241,7 +226,7 @@ It should be noted that this requires a non-insignificant time commitment, somew
 
 As per recent years, MDAnalysis is welcoming both new mentors and experienced ones to take part. If you have experience with MDAnalysis (e.g. merged PRs, discussions on the lists, issue trackers, discord, and reviewed PRs), then we want you! There's no guarantee we can accommodate all mentors, because this also depends on the projects/students that are chosen. But the more potential mentors we have, the more GSoC contributors we can potentially take on!
 
-We recognise that being a new mentor can be a daunting task with many new responsibilities. To alleviate this, we run a "mentor mentoring program" where we pair new mentors with no prior GSoC experience with at least one experienced mentor. In this way, the new mentor always has someone to ask if necessary and can benefit from the experiences from those that have taken part in the program before.
+We recognize that being a new mentor can be a daunting task with many new responsibilities. To alleviate this, we run a "mentor mentoring program" where we pair new mentors with no prior GSoC experience with at least one experienced mentor. In this way, the new mentor always has someone to ask if necessary and can benefit from the experiences from those that have taken part in the program before.
 
 # Acceptance
 ## Can you tell me if I got accepted?
@@ -252,7 +237,7 @@ We can only tell you after Google has officially announced all accepted GSoC con
 
 First, celebrate! Congratulations!
 
-* Secondly, get in touch with us (email or discord). We want to schedule a meeting between you and your mentor team as soon as possible.
+* Secondly, get in touch with us (GitHub Discussions or discord). We want to schedule a meeting between you and your mentor team as soon as possible.
 * Read our [GSoC Onboarding Guide](GSoC-Onboarding-Guide-2023).
 
 In the first meeting we develop a plan for your *community bonding period* so that you can get started right away when the *coding period* begins.
