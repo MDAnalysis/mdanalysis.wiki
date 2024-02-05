@@ -127,16 +127,29 @@ The goal of this project is to increase the performance assessment coverage and 
 
 ## Project 4: On the fly transformations
 
-*Add detailed description here*
+The use of on-the-fly transformations for manipulating coordinates as they are read offers users a way of applying common post-simulation filters.
+This offers many advantages including not having to first preprocess their entire data (potentially multiple times), 
+and being able to use analysis modules which are unable to apply these filters themselves.
+The current code for transformations in the codebase is relatively new
+and has many directions in which it could be improved and expanded upon.
 
 ### Objectives
-*Add objectives here*
+
+Exact objectives for this project are open ended, as the project could move in many directions including documentation, product research and performance analysis.  Objectives could include some of these points:
+
+- Create documentation on how to achieve common post-simulation transformation workflows.
+- Identify missing functionality in MDAnalysis that could be implemented to achieve other common workflows
+- Create benchmarks of the above common workflows to identify the slowest steps
+- Create recommendations for where in the codebase optimisations could be applied to improve performance of transformations
 
 ### Relevant skills
-*Add relevant skills here*
+- Computational chemistry, esp. knowledge of periodic boundary conditions
+- Scientific writing for explaining transformations
+- Performance profiling of Python code
 
 ### Mentors
 - @richardjgowers
+- @cbouy
 
 ## Project 5: Deepchem converter
 
