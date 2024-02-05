@@ -168,10 +168,11 @@ MDAnalysis currently lacks visualization functionalities. While it is possible t
 
 ## Project 7: Better interfacing of Blender and MDAnalysis
 
-Blender is industry-leading 3D modelling, animation software. Through the add-on Molecular Nodes, MDAnalysis universes are able to be imported into the 3D scene, enabling advanced rendering of molecular dynamics trajectories that is not possible inside of any other molecule viewer. Currently there is initial support for streaming of MD trajectories into the 3D viewport, and the possibility to update selections and visualize some basic analysis results inside of Blender.
+Blender is industry-leading 3D modelling, animation software. Through the add-on Molecular Nodes, MDAnalysis universes are able to be imported into the 3D scene, enabling advanced rendering of molecular dynamics trajectories that is not possible inside of any other molecule viewers. Currently, there is initial support for streaming of MD trajectories into the 3D viewport, and the possibility to update selections inside of Blender.
 
 ### Objectives
-- Add functionality such that some simple MDAnalysis results can be visualized interactively inside of Blender
+- Prototype an API and a base class for visualizing analysis results in MDAnalysis with Blender.
+- Add functionality such that some simple MDAnalysis results, e.g. interatomic distances, can be visualized interactively inside Blender.
 
 ### Relevant skills
 - Python
