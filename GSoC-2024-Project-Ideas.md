@@ -147,6 +147,7 @@ MDAnalysis currently lacks visualization functionalities. While it is possible t
 
 ### Mentors
 - @cbouy
+- @hmacdope
 - @xhgchen
 
 ## Project 5: Better interfacing of Blender and MDAnalysis
