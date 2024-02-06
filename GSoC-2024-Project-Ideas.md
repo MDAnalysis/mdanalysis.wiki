@@ -47,14 +47,13 @@ The table summarizes the project ideas; long descriptions come after the table (
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Generalise Groups](#project-1-bead-and-ring-groups)                                         | hard     | 350 hours   | Generalise concept of groups                                                                   | Python, NetworkX, Molecular modeling                  | @richardjgowers, @yuxuanzhuang |
-| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular modeling                      | @hmacdope, @yuxuanzhuang |
-| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                  | medium/hard     | 175 hours   |  Write benchmarks for automated performance analysis and address performance bottlenecks | Python, Molecular modeling                      | @hmacdope |
-| 4       | [On the fly transformations](#project-4-on-the-fly-transformations)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers, @cbouy |
-| 5       | [Deepchem converter](#project-5-deepchem-converter)                                         | *easy, medium, hard*     | *90, 175, 350 hours*   | *Description*                                                                   | *Skills*                  | @richardjgowers, @hmacdope |
-| 6       | [2D visualization for small molecules](#project-6-2d-visualization-for-small-molecules)                                         | easy     | 90 hours  | Add basic 2D visualization functionalities for small molecule groups in notebooks                                                                   | Python, basic knowledge of MDAnalysis and RDKit                 | @cbouy, @hmacdope |
-| 7       | [Better interfacing of Blender and MDAnalysis](#project-7-better-interfacing-of-blender-and-mdanalysis)                                         | medium     | 350 hours   | Add functionality to visualize simple MDAnalysis results in Blender                                                                  | Python, basic knowledge of MDAnalysis, familiarity with Blender ideal                  | @BradyAJohnston, @yuxuanzhuang |
+| 2       | [Extend MDAnalysis Interoperability](#project-2-extend-interoperability)                  | medium     | 350 hours   | Extend converters module to other relevant packages                                            | Python, Molecular modeling                      | @hmacdope, @yuxuanzhuang, @xhgchen |
+| 3       | [On the fly transformations](#project-4-on-the-fly-transformations)                  | medium/hard     | 175/350 hours   |  Expand on code for on-the-fly transformations through documentation, product research or performance optimization | Python, Molecular modeling, Computational chemistry, Scientific writing, Performance profiling                      | @richardjgowers, @cbouy, @hmacdope, @xhgchen |
+| 4       | [2D visualization for small molecules](#project-6-2d-visualization-for-small-molecules)                                         | easy     | 90 hours  | Add basic 2D visualization functionalities for small molecule groups in notebooks                                                                   | Python, basic knowledge of MDAnalysis and RDKit                 | @cbouy, @hmacdope, @xhgchen |
+| 5       | [Better interfacing of Blender and MDAnalysis](#project-7-better-interfacing-of-blender-and-mdanalysis)                                         | medium     | 350 hours   | Add functionality to visualize simple MDAnalysis results in Blender                                                                  | Python, basic knowledge of MDAnalysis, familiarity with Blender ideal                  | @BradyAJohnston, @yuxuanzhuang |
 
 ## Project 1: Bead and Ring Groups
+
 It is common to want to consider a group of atoms as a single site/particle, for example defining the position of a water molecule (or a larger solvent) as its center of mass. 
 It then follows that it is useful to consider many such groupings as an array of quasi-particles, leading to something like an `AtomGroup`-Group, e.g. a Group representing a solvent where each item in the Group is a single molecule.
 The goal of this project is to make two such groupings, `BeadGroup` and `RingGroup`:
@@ -105,33 +104,12 @@ MDAnalysis has been pushing towards [interoperability objectives](https://www.md
 
 - @hmacdope
 - @yuxuanzhuang
+- @xhgchen
 
+## Project 3: On the fly transformations
 
-## Project 3: Benchmarking and performance optimization
-
-The performance of the MDAnalysis library is assessed by automated benchmarks with [ASV](https://github.com/airspeed-velocity/asv/). The [benchmarks](https://www.mdanalysis.org/benchmarks/) are publicly available and are updated every night.
-
-The goal of this project is to increase the performance assessment coverage and identify code that should be improved.
-
-### Objectives
-1. Write benchmark cases.
-2. Analyze the performance history to identify code that needs to be improved.
-3. Optimize the code for at least one of the discovered performance bottlenecks.
-
-### Relevant skills
-- Python
-- Molecular modeling
-
-### Mentors
-- @hmacdope
-
-## Project 4: On the fly transformations
-
-The use of on-the-fly transformations for manipulating coordinates as they are read offers users a way of applying common post-simulation filters.
-This offers many advantages including not having to first preprocess their entire data (potentially multiple times), 
-and being able to use analysis modules which are unable to apply these filters themselves.
-The current code for transformations in the codebase is relatively new
-and has many directions in which it could be improved and expanded upon.
+The use of on-the-fly transformations for manipulating coordinates as they are read offers users a way of applying common post-simulation filters. This offers many advantages including not having to first preprocess their entire data (potentially multiple times), 
+and being able to use analysis modules which are unable to apply these filters themselves. The current code for transformations in the codebase is relatively new and has many directions in which it could be improved and expanded upon.
 
 ### Objectives
 
@@ -140,9 +118,11 @@ Exact objectives for this project are open ended, as the project could move in m
 - Create documentation on how to achieve common post-simulation transformation workflows.
 - Identify missing functionality in MDAnalysis that could be implemented to achieve other common workflows
 - Create benchmarks of the above common workflows to identify the slowest steps
-- Create recommendations for where in the codebase optimisations could be applied to improve performance of transformations
+- Create recommendations for where in the codebase optimizations could be applied to improve performance of transformations
 
 ### Relevant skills
+- Python
+- Molecular Modeling
 - Computational chemistry, esp. knowledge of periodic boundary conditions
 - Scientific writing for explaining transformations
 - Performance profiling of Python code
@@ -150,21 +130,10 @@ Exact objectives for this project are open ended, as the project could move in m
 ### Mentors
 - @richardjgowers
 - @cbouy
+- @hmacdope
+- @xhgchen
 
-## Project 5: Deepchem converter
-
-*Add detailed description here*
-
-### Objectives
-*Add objectives here*
-
-### Relevant skills
-*Add relevant skills here*
-
-### Mentors
-- @richardjgowers
-
-## Project 6: 2D visualization for small molecules
+## Project 4: 2D visualization for small molecules
 
 MDAnalysis currently lacks visualization functionalities. While it is possible to use other compatible 3D visualization libraries such as NGLView to depict entire molecular systems, this only provides limited information (atoms and their connectivity), which may not be sufficient for small molecules such as drug-like compounds. Since the addition of the RDKit Converter, MDAnalysis has the possibility to reuse functionalities from a popular cheminformatics library, RDKit, to depict molecules by simply converting MDAnalysis atom groups to RDKit objects. This project can range from a basic 2D visualization to more enhanced depictions that include metadata or a heatmap from atom-level data.
 
@@ -178,10 +147,11 @@ MDAnalysis currently lacks visualization functionalities. While it is possible t
 
 ### Mentors
 - @cbouy
+- @xhgchen
 
-## Project 7: Better interfacing of Blender and MDAnalysis
+## Project 5: Better interfacing of Blender and MDAnalysis
 
-Blender is industry-leading 3D modelling, animation software. Through the add-on Molecular Nodes, MDAnalysis universes are able to be imported into the 3D scene, enabling advanced rendering of molecular dynamics trajectories that is not possible inside of any other molecule viewers. Currently, there is initial support for streaming of MD trajectories into the 3D viewport, and the possibility to update selections inside of Blender.
+Blender is industry-leading 3D modeling, animation software. Through the add-on Molecular Nodes, MDAnalysis universes are able to be imported into the 3D scene, enabling advanced rendering of molecular dynamics trajectories that is not possible inside of any other molecule viewers. Currently, there is initial support for streaming of MD trajectories into the 3D viewport, and the possibility to update selections inside of Blender.
 
 ### Objectives
 - Prototype an API and a base class for visualizing analysis results in MDAnalysis with Blender.
