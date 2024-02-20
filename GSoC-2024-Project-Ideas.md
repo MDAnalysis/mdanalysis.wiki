@@ -29,9 +29,7 @@ The currently proposed projects are:
 
 1. Generalize groups
 2. Extend MDAnalysis interoperability
-3. Benchmarking and performance optimization
 4. On the fly transformations
-5. Deepchem converter
 6. 2D visualization for small molecules
 7. Better interfacing of Blender and MDAnalysis
 
