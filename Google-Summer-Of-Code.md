@@ -122,8 +122,8 @@ Overall, your application should make us believe that you are capable of complet
 ### Requirements for an Application
 
 - Introduce yourself on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category. Tell us what you plan to work on during the summer or what you have already done with MDAnalysis.
-- Checkout the source and run the tests from the source code (if you don't manage to setup the virtual environment don't be embarrassed to ask for help).
-- Work through the [tutorial](https://www.mdanalysis.org/MDAnalysisTutorial/) to understand how MDAnalysis is being used.
+- [Install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package, checkout the source and run the tests from the source code (if you don't manage to setup the virtual environment don't be embarrassed to ask for help).
+- Work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 
 
 ### Dividing your project into manageable parts
