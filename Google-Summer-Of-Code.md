@@ -113,7 +113,7 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 1. Make sure you've thought about the project and understand what it entails
 2. Don't be afraid to come up with original solutions to the problem
 3. Don't be afraid to give us lots of detail about how you would approach the project
-4. Think about the time you need to complete the work and show us your plan – is it going to be a small (90h), midsize (175h) or long (350h) project?
+4. Think about the time you need to complete the work and show us your plan – is it going to be a small (90h), medium (175h) or large (350h) project?
 5. [Contact us](#how-to-contact-mdanalysis) early! The earlier you contact us the earlier you will be able to get feedback from us to improve your application
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
