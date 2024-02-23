@@ -1,7 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%"/>
 
 
-**This page will be updated for GSoC 2024 if MDAnalysis is accepted as a GSoC Organization**. (Some links below are outdated/broken and will be updated as soon as we know that MDAnalysis will host GSoC 2024 Contributors.)
 ----
 
 
@@ -11,12 +10,12 @@ If you just found out about the MDAnalysis Python package from the GSoC website,
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2023](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2024](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
 
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/XXX)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2024/02/23/gsoc2024/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
 The application window opens on  **March 18 - 18:00 UTC** and closes on **April 2 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
@@ -32,12 +31,6 @@ The application window opens on  **March 18 - 18:00 UTC** and closes on **April 
 ### Prerequisites
 
 MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
-
-# How to Contact MDAnalysis
-
-**You should contact us before submitting your application,** because we want to get to know you and we want to figure out if we will be able to work together. We will be happy to advise you on most aspects of the process. Getting in touch first is especially important if you are planning to apply to work on an original idea, rather than one of our suggestions.
-
-So if you want to introduce yourself (it is helpful if you can share your GitHub handle, project interests, and/or experience with MDAnalysis and molecular dynamics or computational physics/chemistry/materials), discuss ideas or discuss your application, then reach us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category.
 
 # Project Ideas
 Look at the [[Project Ideas 2024|GSoC 2024 Project Ideas]] page.
@@ -114,17 +107,50 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 2. Don't be afraid to come up with original solutions to the problem
 3. Don't be afraid to give us lots of detail about how you would approach the project
 4. Think about the time you need to complete the work and show us your plan – is it going to be a small (90h), medium (175h) or large (350h) project?
-5. [Contact us](#how-to-contact-mdanalysis) early! The earlier you contact us the earlier you will be able to get feedback from us to improve your application
+5. Complete [preliminary requirements for your application](#requirements-for-an-application) early! The earlier you complete these requirements, the earlier you will be able to get feedback from us to improve your application.
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
 
 ### Requirements for an Application
 
-- Introduce yourself on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category. Tell us what you plan to work on during the summer or what you have already done with MDAnalysis.
-- [Install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package, checkout the source and run the tests from the source code (if you don't manage to setup the virtual environment don't be embarrassed to ask for help).
-- Work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
+- Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 15, 2024.
+- **If you have been invited to proceed with your application (based on your pre-proposal)** [merge a pull request](#merging-a-pull-request) in the mdanalysis repo.
 
+#### Submitting a pre-proposal
+We ask you to submit a short *pre-proposal* so that we can evaluate if you are a good fit for work on MDAnalysis. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis.
+
+**We require GSoC applicants to submit a pre-proposal** that will determine who is then invited to attempt a [pull request](#merging-a-pull-request). If you are invited to attempt a pull request and ultimately submit a full application, the pre-proposal will help you gather some of the information you will need to include. 
+
+Submit your pre-proposal via [this submission form](https://forms.gle/wbKZDWmzAk1GVMgR6) **as soon as possible, but no later than March 15, 2024**. You should prepare the following information for your pre-proposal:
+* Email Address
+* GitHub Handle
+* Real Name (optional)
+* Basic Information on Your Background (e.g., Education, Relevant Experience with MDAnalysis and Molecular Dynamics or Computational Physics/Chemistry/Materials)
+* Project Title
+* Project Size (90h, 175h, 350h)
+* **Problem:** Describe the problem to be solved. What is the background? What is the overarching question? You can also comment on why this is an interesting or difficult problem. Clearly define the overall goal of what you want to find out.
+* **Approach:** Describe how you are going to reach your goal (i.e., answer the overarching question). Which algorithms are you going to use? Are there any libraries or other packages you want to use? Do you need to research different solutions? Be as concrete as possible; you want to convince your audience that it is feasible to solve this problem and you have an idea how to tackle it.
+* **Objectives:** Use a numbered list to state 3–5 measurable non-trivial outcomes that you need to achieve in order to reach the overall goal. These are the milestones that you have to reach; they are possibly dependent on each other. For each objective it must be clear how to decide if you fulfilled it or not. Objectives are formulated in terms of actions and deliverables.
+
+#### Merge a pull request (*if you are invited to based on your pre-proposal*)
+
+GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project by merging a pull request *prior* to submitting their full application on the [GSoC website](https://summerofcode.withgoogle.com/). 
+
+You must have *at least one commit in the development branch of MDAnalysis* in
+order to be eligible. Note that the earlier you submit your pre-proposal (which are reviewed on a rolling basis), the more time you may have to work on having code merged!   
+
+We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy) and
+suggested [GSOC Starter issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) to work on in our issue tracker
+on GitHub. *We only accept one [GSOC Starter issue](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) per
+applicant* so that all contributors invited to attempt pull requests get a chance. If you want to dive deeper, we
+encourage you to tackle some of the other issues in our issue tracker. We also appreciate contributions which add more tests or update/improve our documentation.
+
+To start developing for MDAnalysis have a look at our guide on
+[contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
+about setting up a development environment or how to contribute.
 
 ### Dividing your project into manageable parts
 
