@@ -1,17 +1,13 @@
 Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 
 <!-- list important/changing URLs here and reference by name -->
-[blog-post]: https://www.mdanalysis.org/XXX
+[blog-post]: https://www.mdanalysis.org/2024/02/23/gsoc2024/
 [project-ideas]: GSoC-2024-Project-Ideas
-
-**This page is a draft.**
-
-MDAnalysis has not yet been accepted as an Organization for GSoC 2024.
 
 ----
 
 Please read
-* [GSoC 2024 with MDAnalysis blog post][blog-post]*Note the blog post link will be updated if MDAnalysis is accepted as an Organization for GSoC 2024.*
+* [GSoC 2024 with MDAnalysis blog post][blog-post]
 * our [general GSoC page](Google-Summer-Of-Code)
 * our [Project ideas page][project-ideas]
 * Google's [GSoC home](https://summerofcode.withgoogle.com/) page
@@ -72,22 +68,32 @@ We suggest that you discuss your idea with us so that we can give you more insig
 # Preparation
 ## What should I do for a successful proposal?
 
-1. Become familiar with MDAnalysis: What is it used for, how is it used.
+1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
 
-   Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch our [introductory videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#introductory).
+   The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)*
 
-   Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html)  and get a feel for how MDAnalysis is used.
+2. Become familiar with MDAnalysis: What is it used for, how is it used.
+
+   Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch our [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) and [introductory videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#introductory).
+
+   Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html) and get a feel for how MDAnalysis is used.
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
 
-2. Interact with us: introduce yourself, tell us about your experience and interests and ask relevant questions on the discussion forum (see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+3. Submit a pre-proposal ( [submission link here](https://forms.gle/wbKZDWmzAk1GVMgR6) ) *before March 15, 2024*: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
 
-_We are happy to work with you on refining your project ideas, based on your experience._
+   MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* We strive to inform you of a decision, via the email you provide with your pre-proposal, within a week of your submission.
+
+   _We are happy to work with you on refining your project ideas, based on your experience._ Ask relevant questions on the discussion forum. For more information, see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+
+4. Have a pull request merged (***only** if you are invited to based on your pre-proposal*)
+
+   GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project by merging a pull request *prior* to submitting their full application. You must have *at least one commit in the development branch of MDAnalysis* in order to be eligible. Learn more under [How do I find out how to contribute code?](#how-do-i-find-out-how-to-contribute-code).
 
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
-* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., [good-first-issue issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Agood-first-issue) if you're new to using git/GitHub or from [issues marked "GSoC starter"](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) if you're up for a challenge). We ask that applicants only complete one "GSoC starter" labelled issues so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker but note that we really value seeing growth in contributors, e.g. someone who starts with an easier issue and then solves a single harder problem.
+* Check our [issue tracker](https://github.com/MDAnalysis/mdanalysis/issues) and find something to work on (e.g., [good-first-issue issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aissue+is%3Aopen+label%3Agood-first-issue) if you're new to using git/GitHub or from [issues marked "GSoC starter"](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) if you're up for a challenge). We ask that applicants only complete one "GSoC starter" labelled issue so that there are enough left for other applicants. You are welcome to address as many other issues in our issue tracker as you'd like, but note that we really value seeing growth in contributors, e.g., someone who starts with an easier issue and then solves a single harder problem.
 
 * Alternatively, if there's code you want to contribute or if you find a problem and you want to fix it just go ahead: open an issue and follow up with a pull request that references the issue.
 
@@ -139,7 +145,7 @@ GSoC applicants will have to submit a proposal (your written application that yo
 ## Will I be selected based on my proposal alone?
 No.
 
-If you don't actively engage with us prior to submitting a proposal, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
+If you don't submit a pre-proposal before March 15, 2024 and actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
 
 ## What needs to be in a proposal?
 See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
@@ -160,7 +166,7 @@ A proposal needs to be more than a few bullet points. It needs to clearly convey
 
 ## What do you meany by "demonstrating" in the proposal?
 
-We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g. GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modeling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc).
+We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on e.g., GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modeling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc.).
 
 ## Can I contact you about the proposal before I submit it?
 
@@ -206,7 +212,7 @@ Yes, absolutely. You need to include
 1. original source of the code (url, repository, …)
 2. the license under which the code can be used
 
-Check that the license is compatible with [GPL v3 (or higher)](https://www.gnu.org/licenses/gpl-3.0.html) and state it in the proposal. 
+Check that the license is compatible with [GNU LGPL v2.1 (or higher)](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html) and state it in the proposal. 
 
 **Please discuss any potential licensing considerations with us in advance** — licensing is tricky business and it is very important to get it right, which can require the expert opinion of a lawyer. If your assessment of license compatibility is incorrect, we will have to ignore your proposal because we will determine that it cannot be executed. 
 
