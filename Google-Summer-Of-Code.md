@@ -120,17 +120,17 @@ Overall, your application should make us believe that you are capable of complet
 - **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal) in the mdanalysis repo.
 
 #### Submitting a pre-proposal
-We ask you to submit a short *pre-proposal* so that we can evaluate if you are a good fit for work on MDAnalysis. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis.
+We ask you to submit a short *pre-proposal* so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis. 
 
-**We require GSoC applicants to submit a pre-proposal** that will determine who is then invited to attempt a [pull request](#merging-a-pull-request). If you are invited to attempt a pull request and ultimately submit a full application, the pre-proposal will help you gather some of the information you will need to include. 
+**We require GSoC applicants to submit a pre-proposal** that will determine who is then invited to attempt a pull request (see below). If you are invited to attempt a pull request and ultimately submit a full application, the pre-proposal will help you gather some of the information you will need to include. 
 
 Submit your pre-proposal via [this submission form](https://forms.gle/wbKZDWmzAk1GVMgR6) **as soon as possible, but no later than March 15, 2024**. You should prepare the following information for your pre-proposal:
-* Email Address
-* GitHub Handle
-* Real Name (optional)
-* Basic Information on Your Background (e.g., Education, Relevant Experience with MDAnalysis and Molecular Dynamics or Computational Physics/Chemistry/Materials)
-* Project Title
-* Project Size (90h, 175h, 350h)
+* Email address
+* GitHub handle
+* Real name (optional)
+* Basic information on your background (e.g., education, relevant experience with MDAnalysis and molecular dynamics or computational physics/chemistry/materials)
+* Project title
+* Project size (90h, 175h, 350h)
 * **Problem:** Describe the problem to be solved. What is the background? What is the overarching question? You can also comment on why this is an interesting or difficult problem. Clearly define the overall goal of what you want to find out.
 * **Approach:** Describe how you are going to reach your goal (i.e., answer the overarching question). Which algorithms are you going to use? Are there any libraries or other packages you want to use? Do you need to research different solutions? Be as concrete as possible; you want to convince your audience that it is feasible to solve this problem and you have an idea how to tackle it.
 * **Objectives:** Use a numbered list to state 3–5 measurable non-trivial outcomes that you need to achieve in order to reach the overall goal. These are the milestones that you have to reach; they are possibly dependent on each other. For each objective it must be clear how to decide if you fulfilled it or not. Objectives are formulated in terms of actions and deliverables.
