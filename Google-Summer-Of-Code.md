@@ -117,7 +117,7 @@ Overall, your application should make us believe that you are capable of complet
 - Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 - [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 15, 2024.
-- **If you have been invited to proceed with your application (based on your pre-proposal)** [merge a pull request](#merging-a-pull-request) in the mdanalysis repo.
+- **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal) in the mdanalysis repo.
 
 #### Submitting a pre-proposal
 We ask you to submit a short *pre-proposal* so that we can evaluate if you are a good fit for work on MDAnalysis. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis.
@@ -135,7 +135,7 @@ Submit your pre-proposal via [this submission form](https://forms.gle/wbKZDWmzAk
 * **Approach:** Describe how you are going to reach your goal (i.e., answer the overarching question). Which algorithms are you going to use? Are there any libraries or other packages you want to use? Do you need to research different solutions? Be as concrete as possible; you want to convince your audience that it is feasible to solve this problem and you have an idea how to tackle it.
 * **Objectives:** Use a numbered list to state 3–5 measurable non-trivial outcomes that you need to achieve in order to reach the overall goal. These are the milestones that you have to reach; they are possibly dependent on each other. For each objective it must be clear how to decide if you fulfilled it or not. Objectives are formulated in terms of actions and deliverables.
 
-#### Merge a pull request (*if you are invited to based on your pre-proposal*)
+#### Have a pull request merged (*if you are invited to based on your pre-proposal*)
 
 GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project by merging a pull request *prior* to submitting their full application on the [GSoC website](https://summerofcode.withgoogle.com/). 
 
