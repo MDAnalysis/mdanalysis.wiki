@@ -1,4 +1,4 @@
-<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2023" alt="Google Summer of Code 2023" align="right" width="33%"/>
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2024" alt="Google Summer of Code 2024" align="right" width="33%"/>
 
 
 ----
@@ -15,7 +15,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2024](https://summerofcode.withg
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2024/02/23/gsoc2024/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2024/02/27/gsoc2024/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
 The application window opens on  **March 18 - 18:00 UTC** and closes on **April 2 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
