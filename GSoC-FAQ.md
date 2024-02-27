@@ -1,7 +1,7 @@
 Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 
 <!-- list important/changing URLs here and reference by name -->
-[blog-post]: https://www.mdanalysis.org/2024/02/23/gsoc2024/
+[blog-post]: https://www.mdanalysis.org/2024/02/27/gsoc2024/
 [project-ideas]: GSoC-2024-Project-Ideas
 
 ----
