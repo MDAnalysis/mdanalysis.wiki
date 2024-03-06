@@ -36,7 +36,7 @@ In short, interested applicants should complete the following steps to contribut
 
 1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
 2. Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
-3. Additional resources relevant to each Outreachy project is listed under the "Familiarize yourself with MDAnalysis" section of the **Project Contribution Information** sections on the [MDAnalysis community landing page](https://www.outreachy.org/outreachy-june-2024-internship-round/communities/mdanalysis/); read carefully and make sure to interact with these resources.
+3. Additional resources relevant to each Outreachy project are listed under the "Familiarize yourself with MDAnalysis" section of the **Project Contribution Information** sections on the [MDAnalysis community landing page](https://www.outreachy.org/outreachy-june-2024-internship-round/communities/mdanalysis/); read carefully and make sure to interact with these resources.
 4. [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than **March 22, 2024**.
 
 ### Submitting a pre-proposal
