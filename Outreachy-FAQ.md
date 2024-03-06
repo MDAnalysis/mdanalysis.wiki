@@ -11,6 +11,7 @@ Questions have been broadly grouped into related categories. More will be added 
 
 1. [Contacting MDAnalysis](#contact)
 2. [The contribution period](#contributing)
+3. [Submitting your final application](#application)
 
 If you have questions that are not answered here [contact](#contact) us on the [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions) - under the "Outreachy" category - and ask. We are happy to answer your questions.
 
