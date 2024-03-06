@@ -15,7 +15,7 @@ The MDAnalysis community values diversity and is committed to providing a produc
 The following developers have expressed interest in mentoring for Outreachy in 2024:
 
 - Jenna [@jennaswa](https://github.com/jennaswa)
-- Micaela [@micaela-matta](https://github.com/micaela-matta
+- Micaela [@micaela-matta](https://github.com/micaela-matta)
 
 # How to Write a Great Application
 
