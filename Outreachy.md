@@ -1,8 +1,18 @@
+----
+
+Hello, and welcome to MDAnalysis! 
+
+If you just found out about the MDAnalysis Python package from the Outreachy website, you can have a look at the [MDAnalysis 2021 Trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) (YouTube) to get an overview of the scope of the MDAnalysis package.
+
+----
+
 MDAnalysis is participating in [Outreachy](https://www.outreachy.org/) for the May 2024 cohort. 
 
 For applicants who have passed the initial application period, we have [two available projects](https://www.outreachy.org/apply/project-selection/#mdanalysis) for the May 2024 round. Please read below for guidelines on how to get involved if you’re interested in working with us. We also have a page for [Frequently Asked Questions](Outreachy-FAQ) that we’ll update as we encounter them.
 
 The final application deadline is **April 2, 2024 at 4pm UTC**. See the [full timeline here](https://www.outreachy.org/docs/applicant/#outreachy-schedule).
+
+Feel free to ask any questions on the [Outreachy with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/outreachy-discussions). We are also happy to chat on our [MDAnalysis Discord server](https://discord.com/channels/807348386012987462/) in the #outreachy channel (join with the public [invitation link](https://www.mdanalysis.org/#participating)).
 
 # Who are we?
 
@@ -27,7 +37,7 @@ Firstly, think about your choice of project carefully. You're going to be doing 
 4. Think about the time you need to complete the work and show us your plan 
 5. Complete [preliminary requirements for your application](#requirements-for-an-application) early! The earlier you complete these requirements, the earlier you will be able to get feedback from us to improve your application.
 
-Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
+Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us on the [Outreachy with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/outreachy-discussions); we're happy to advise you.
 
 ## Requirements for an Application
 The contribution period runs from **March 4th to April 2nd**. In order for us to accept an applicant as an intern, you must record at least one contribution.
