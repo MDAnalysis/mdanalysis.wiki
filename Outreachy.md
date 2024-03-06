@@ -8,7 +8,7 @@ The final application deadline is **April 2, 2024 at 4pm UTC**. See the [full ti
 
 The MDAnalysis development team is friendly, cooperative and [informal](Outreachy-FAQ#how-do-we-interact-with-each-other). We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software. We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every Outreachy Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
 
 ## Available mentors
 
