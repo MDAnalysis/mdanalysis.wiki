@@ -47,13 +47,13 @@ In short, interested applicants should complete the following steps to contribut
 1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
 2. Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 3. Additional resources relevant to each Outreachy project are listed under the "Familiarize yourself with MDAnalysis" section of the **Project Contribution Information** sections on the [MDAnalysis community landing page](https://www.outreachy.org/outreachy-june-2024-internship-round/communities/mdanalysis/); read carefully and make sure to interact with these resources.
-4. [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than **March 22, 2024**.
+4. [Submit a pre-proposal](#submitting-a-pre-proposal) before **March 22, 2024**.
 
 ### Submitting a pre-proposal
 We ask you to submit a short *pre-proposal* so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting Outreachy project than being rejected later by MDAnalysis. 
 
 **We require Outreachy applicants to submit a pre-proposal** that will determine who is then invited to ultimately submit a full application. The pre-proposal will help you gather some of the information you will need to include. 
 
-Submit your pre-proposal for the project you are interested in via the following submission forms **as soon as possible, but no later than March 22, 2024**:
+Submit your pre-proposal for the project you are interested in via the following submission forms **no later than March 22, 2024**:
 * [Develop a communications strategy for a growing MDAnalysis user and contributor base](https://forms.gle/gVW7cxcdXWUPd1bj6)
 * [Enhance installation and training materials to support accessible MDAnalysis workshops](https://forms.gle/zHQyUPWftqFgeiVc6)
