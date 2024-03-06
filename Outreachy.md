@@ -12,7 +12,7 @@ For applicants who have passed the initial application period, we have [two avai
 
 The final application deadline is **April 2, 2024 at 4pm UTC**. See the [full timeline here](https://www.outreachy.org/docs/applicant/#outreachy-schedule).
 
-Feel free to ask any questions on the [Outreachy with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/outreachy-discussions). We are also happy to chat on our [MDAnalysis Discord server](https://discord.com/channels/807348386012987462/) in the #outreachy channel (join with the public [invitation link](https://www.mdanalysis.org/#participating)).
+Feel free to ask any questions on the [Outreachy with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/outreachy-discussions). We are also happy to chat on our [MDAnalysis Discord server](https://discord.com/channels/807348386012987462/) in the `#outreachy` channel (join with the public [invitation link](https://www.mdanalysis.org/#participating)).
 
 # Who are we?
 
