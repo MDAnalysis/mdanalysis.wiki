@@ -49,7 +49,7 @@ We love a casual and relaxed vibe at MDAnalysis, and refer to each other by firs
 
 1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
 
-   The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)*
+   The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every Outreachy Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)*
 
 2. Become familiar with MDAnalysis: What is it used for, how is it used.
 
@@ -93,7 +93,7 @@ In addition to what is written under [How do we interact with each other?](#how-
 
 We like Outreachy Contributors to demonstrate that they can learn and take advice on board, that they can teach themselves, and make use of help such as existing documentation, training materials, or publications. 
 
-We see supporting each other as a fundamental aspect of the MDAnalysis community and appreciate it when GSoC Contributors help users and each other.
+We see supporting each other as a fundamental aspect of the MDAnalysis community and appreciate it when Outreachy Contributors help users and each other.
 
 ### Application
 
