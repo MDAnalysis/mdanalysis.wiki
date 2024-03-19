@@ -73,6 +73,10 @@ We love a casual and relaxed vibe at MDAnalysis, and refer to each other by firs
 
 Out of fairness to everyone and to ease the review process, please make sure your complete answers are included in the text box of the form. However, you may provide links to supplemental items if you'd like (e.g., to demonstrate previous projects you have done, etc.). 
 
+## How can I record my pre-proposal as my contribution to MDAnalysis on the Outreachy website?
+
+Since the pre-proposal is a Google form, it is recommended to copy your answers into a separate Google Doc. Make sure that your Google Doc is publicly available for others to view. You can then list the link to your Google Doc to record the contribution on the Outreachy website. See also Outreachy's guidance on [making contributions](https://www.outreachy.org/docs/applicant/#make-contributions) in their [Applicant Guide](https://www.outreachy.org/docs/applicant/).
+
 ## Should I start implementing some of the tasks listed in the **Project Description** for the project I am interested in?
 
 No. Decisions related to the MDAnalysis project are made in consultation with project leaders under the current [governance structure](https://www.mdanalysis.org/about/#governance). We therefore ask you to wait on implementing widespread surveys, communication strategies, etc. during the contribution period. If you are selected as an Outreachy intern to work with MDAnalysis, you will work alongside your mentors and the project leaders to fine-tune and effectively implement your project ideas.
