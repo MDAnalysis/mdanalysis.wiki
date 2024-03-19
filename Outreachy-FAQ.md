@@ -69,6 +69,10 @@ We love a casual and relaxed vibe at MDAnalysis, and refer to each other by firs
 
    _We are happy to work with you on refining your project ideas, based on your experience._ Ask relevant questions on the discussion forum. For more information, see also [Will I be selected based on my application alone?](#will-i-be-selected-based-on-my-application-alone)).
 
+## Am I allowed to include links to a Google Doc or other document in the pre-proposal form?
+
+Out of fairness to everyone and to ease the review process, please make sure your complete answers are included in the text box of the form. However, you may provide links to supplemental items if you'd like (e.g., to demonstrate previous projects you have done, etc.). 
+
 ## Should I start implementing some of the tasks listed in the **Project Description** for the project I am interested in?
 
 No. Decisions related to the MDAnalysis project are made in consultation with project leaders under the current [governance structure](https://www.mdanalysis.org/about/#governance). We therefore ask you to wait on implementing widespread surveys, communication strategies, etc. during the contribution period. If you are selected as an Outreachy intern to work with MDAnalysis, you will work alongside your mentors and the project leaders to fine-tune and effectively implement your project ideas.
