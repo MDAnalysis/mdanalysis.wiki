@@ -178,7 +178,7 @@ Our ideas list is a starting point. We look forward to hear more from you and ho
 
 ## How should I contact you for feedback on my proposal?
 
-Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at <URL>. Please comment." Then ask us to give you feedback (via mailing list or discord).
+Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at (*insert URL here*). Please comment." Then ask us to give you feedback (via discussion forum or discord).
 
 We will be able to see the draft. In your Google Doc, enable the comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
 
