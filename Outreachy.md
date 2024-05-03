@@ -27,6 +27,21 @@ The following developers have expressed interest in mentoring for Outreachy in 2
 - Jenna [@jennaswa](https://github.com/jennaswa)
 - Micaela [@micaela-matta](https://github.com/micaela-matta)
 
+# Our Expectations from Outreachy Interns
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being an Outreachy Intern for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
+
+## Communication
+
+* Write a short report for us at least every 2 weeks (a short blog post every week is ideal!).
+* Commit early and commit often! Push to GitHub or share documents/other products you're working on so that we can see and review your work.
+* Actively work on our project timeline and communicate with us prior to the start of your internship period.
+* Communicate every working day with your mentor. Just say "Hello" if you like. It can be via Discord, email, Skype, Zoom, GitHub comments, etc.
+* If there is a reason why you can't work or can't contact us on a regular basis, please make us aware of this.
+
+## Onboarding
+
+For details regarding expectations for participating with MDAnalysis through GSoC, see the [Contributor and Mentor Onboarding Guide](https://github.com/MDAnalysis/mdanalysis/wiki/Contributor-and-Mentor-Onboarding-Guide) page.
+
 # How to Write a Great Application
 
 Firstly, think about your choice of project carefully. You're going to be doing it for a couple of months, so it's important that you choose something you're going to enjoy. Once you've made your mind up:
@@ -57,7 +72,3 @@ We ask you to submit a short *pre-proposal* so that we can evaluate your underst
 Submit your pre-proposal for the project you are interested in via the following submission forms **no later than March 22, 2024**:
 * [Develop a communications strategy for a growing MDAnalysis user and contributor base](https://forms.gle/gVW7cxcdXWUPd1bj6)
 * [Enhance installation and training materials to support accessible MDAnalysis workshops](https://forms.gle/zHQyUPWftqFgeiVc6)
-
-**Onboarding**
-
-For details regarding expectations for participating with MDAnalysis through Outreachy, see the [[Contributor and Mentor Onboarding Guide]] page. 
