@@ -1,6 +1,12 @@
-# General
-
 This guide is meant to establish guidelines and provide important resources for contributors and mentors participating in the [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSoC), [Outreachy](https://www.outreachy.org/), and Station1 programs. Original text included in this onboarding guide is courtesy of the [GSoC Mentor Guide](https://google.github.io/gsocguides/mentor/) and [GSoC Contributor/Student Guide](https://google.github.io/gsocguides/student/) and is modified by MDAnalysis.
+
+**Table of contents**
+1. [General](#general) — **everyone** participating in a program with MDAnalysis *needs to read this section*
+2. [Contributors/Students](#for-contributorsstudents) — **participants** (and mentors) need to read this section, too
+3. [Mentors](#for-mentors) — **mentors** need to read this section
+
+# General
+Everyone participating in a program with MDAnalysis *needs to read this section*.
 
 ## Code of Conduct
 
