@@ -94,7 +94,7 @@ Please reference the Station1 Frontiers Fellowship website for an overview of [h
 
 ### Who to Communicate With
 
-In addition to your mentors and org admins for the GSoC, Outreachy or Station1 programs, you will likely interact with members of the wider MDAnalysis community through public forums and the code review process. This includes all developers that have expressed interest in mentoring for the [GSoC](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#available-mentors), [Outreachy](https://www.outreachy.org/alums/2024-05/) or Station1 programs, as well as the MDAnalysis [core developers](https://www.mdanalysis.org/about/#mdanalysis-core-developers).
+In addition to your mentors and org admins for the GSoC, Outreachy or Station1 programs, you will likely interact with members of the wider MDAnalysis community through public forums and the code review process. This includes all developers that have expressed interest in mentoring for the [GSoC](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#available-mentors), [Outreachy](https://github.com/MDAnalysis/mdanalysis/wiki/Outreachy#available-mentors) or Station1 programs, as well as the MDAnalysis [core developers](https://www.mdanalysis.org/about/#mdanalysis-core-developers).
 
 ### Giving Status Reports
 
