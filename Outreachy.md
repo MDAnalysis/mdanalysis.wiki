@@ -57,3 +57,7 @@ We ask you to submit a short *pre-proposal* so that we can evaluate your underst
 Submit your pre-proposal for the project you are interested in via the following submission forms **no later than March 22, 2024**:
 * [Develop a communications strategy for a growing MDAnalysis user and contributor base](https://forms.gle/gVW7cxcdXWUPd1bj6)
 * [Enhance installation and training materials to support accessible MDAnalysis workshops](https://forms.gle/zHQyUPWftqFgeiVc6)
+
+**Onboarding**
+
+For details regarding expectations for participating with MDAnalysis through Outreachy, see the [[Contributor and Mentor Onboarding Guide]] page. 
