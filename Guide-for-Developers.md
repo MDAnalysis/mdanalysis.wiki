@@ -40,7 +40,7 @@ For maintainers/release managers
 * [Semantic Versioning](SemanticVersioning)
 
 ## Continuous integration
-* Summary of our current [continuous integration strategy](CI strategy)
+* Summary of our current [continuous integration strategy](CI-strategy)
 
 Notes on configuring our CI providers.
 * [GitHub actions](GitHub-Actions)
