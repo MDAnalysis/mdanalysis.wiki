@@ -40,9 +40,11 @@ For maintainers/release managers
 * [Semantic Versioning](SemanticVersioning)
 
 ## Continuous integration
+* Summary of our current [continuous integration strategy](CI strategy)
+
 Notes on configuring our CI providers.
-* [Travis CI](Travis-CI)
-* [AppVeyor](AppVeyor)
+* [GitHub actions](GitHub-Actions)
+* [Azure](Azure)
 
 ## Website and repository management ##
 * [OAuth tokens for doc deployment](OAuth-tokens-for-doc-deployment)
