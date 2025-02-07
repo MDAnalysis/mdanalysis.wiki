@@ -30,7 +30,7 @@ The application window opens on  **March 18 - 18:00 UTC** and closes on **April 
 
 ### Prerequisites
 
-MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. Therefore, our GSoC projects require a basic knowledge and hands-on experience of molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials). *For our suggested projects, please check carefully the project descriptions to see the associated desirable skills.*
+MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. For Google Summer of Code we are also collaborating with other organizations and software projects that use MDAnalysis. Our GSoC projects generally require a basic knowledge and hands-on experience in specific areas,  so *for our suggested projects, please check carefully the project descriptions to see the associated desirable skills.* Broadly speaking, we found that applicants with experience in molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials) are very successful.
 
 # Project Ideas
 Look at the [[Project Ideas 2024|GSoC 2024 Project Ideas]] page.
@@ -70,7 +70,9 @@ The following developers have expressed interest in mentoring for GSoC in 2024:
 
 # Am I experienced enough?
 
-If you already came into contact with molecular dynamics simulations or other computer simulations of many-body systems at the molecular scale and if writing code to solve interesting problems in physics, chemistry, biochemistry and material sciences sounds exciting rather than scary, the answer is generally **YES**.
+Individual projects have specific skill requirements so you should definitely check those first. 
+
+Generally speaking, if you already came into contact with molecular dynamics simulations or other computer simulations of many-body systems at the molecular scale and if writing code to solve interesting problems in physics, chemistry, biochemistry, and material sciences sounds exciting rather than scary, the answer is generally **YES**.
 
 The MDAnalysis GSoC team is looking for creative and enthusiastic individuals, willing to learn a lot of new skills. Given the scope of MDAnalysis, some previous exposure to or experience with molecular dynamics simulations is highly beneficial. Therefore, we value domain knowledge or previous experience with molecular simulations highly, especially in combination with some Python programming experience.
 
