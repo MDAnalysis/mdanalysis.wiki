@@ -1,8 +1,10 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2024" alt="Google Summer of Code 2024" align="right" width="33%"/>
 
-
 ----
 
+**IMPORTANT:** THIS PAGE IS ONLY A DRAFT. Given that there is an application process for organizations — such as MDAnalysis — to participate in the [GSoC](https://summerofcode.withgoogle.com/) program, there is no guarantee that MDAnalysis will be selected by Google as a participating GSoC organization. Once we know more, we will share updates on our [public communication channels](https://www.mdanalysis.org/#participating).
+
+----
 
 Hello, and welcome to MDAnalysis! 
 
@@ -10,14 +12,14 @@ If you just found out about the MDAnalysis Python package from the GSoC website,
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2024](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2025](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
 
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2024/02/27/gsoc2024/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2025/02/28/gsoc2025/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
-The application window opens on  **March 18 - 18:00 UTC** and closes on **April 2 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+The application window opens on  **March 24 - 18:00 UTC** and closes on **April 8 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
 
 # Eligibility
@@ -33,12 +35,13 @@ The application window opens on  **March 18 - 18:00 UTC** and closes on **April 
 MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. For Google Summer of Code we are also collaborating with other organizations and software projects that use MDAnalysis. Our GSoC projects generally require a basic knowledge and hands-on experience in specific areas,  so *for our suggested projects, please check carefully the project descriptions to see the associated desirable skills.* Broadly speaking, we found that applicants with experience in molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials) are very successful.
 
 # Project Ideas
-Look at the [[Project Ideas 2024|GSoC 2024 Project Ideas]] page.
+Look at the [[Project Ideas 2025|GSoC 2025 Project Ideas]] page.
 
 If you have your own idea, talk to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category.
 
 **Previous Years**
 
+- [Project Ideas 2025](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2024-Project-Ideas)
 - [Project Ideas 2023](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2023-Project-Ideas)
 - [Project Ideas 2022](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2022-Project-Ideas)
 - [Project Ideas 2021](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2021-Project-Ideas)
@@ -57,13 +60,16 @@ The MDAnalysis community values diversity and is committed to providing a produc
 
 ## Available mentors
 
-The following developers have expressed interest in mentoring for GSoC in 2024:
+The following developers have expressed interest in mentoring for GSoC this year:
 
 - Brady [@BradyAJohnston](https://github.com/BradyAJohnston)
 - Cédric [@cbouy](https://github.com/cbouy)
-- Hugo [@hmacdope](https://github.com/hmacdope)
-- Richard [@richardjgowers](https://github.com/richardjgowers)
-- Xu Hong [@xhgchen](https://github.com/xhgchen)
+- Fiona [@fiona-naughton](https://github.com/fiona-naughton)
+- Jeremy [@jeremyleung521](https://github.com/jeremyleung521)
+- Lawson [@ljwoods2](https://github.com/ljwoods2)
+- Lillian [@ltchong](https://github.com/ltchong)
+- Oliver [@orbeckst](https://github.com/orbeckst)
+- Valerij [@talagayev](https://github.com/talagayev)
 - Yuxuan [@yuxuanzhuang](https://github.com/yuxuanzhuang)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
