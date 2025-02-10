@@ -41,7 +41,7 @@ If you have your own idea, talk to us on [GitHub Discussions](https://github.com
 
 **Previous Years**
 
-- [Project Ideas 2025](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2024-Project-Ideas)
+- [Project Ideas 2024](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2024-Project-Ideas)
 - [Project Ideas 2023](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2023-Project-Ideas)
 - [Project Ideas 2022](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2022-Project-Ideas)
 - [Project Ideas 2021](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2021-Project-Ideas)
