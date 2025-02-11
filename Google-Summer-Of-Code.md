@@ -72,6 +72,10 @@ The following developers have expressed interest in mentoring for GSoC this year
 - Valerij [@talagayev](https://github.com/talagayev)
 - Yuxuan [@yuxuanzhuang](https://github.com/yuxuanzhuang)
 
+The following developers will serve as organization administrators for GSoC this year:
+- Irfan [@IAlibay](https://github.com/IAlibay)
+- Jenna [@jennaswa](https://github.com/jennaswa)
+
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
 # Am I experienced enough?
