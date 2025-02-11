@@ -107,6 +107,7 @@ MDAnalysis is currently an option for extracting and analyzing simulation data f
 - [@jeremyleung521](https://github.com/jeremyleung521)
 - [@ltchong](https://github.com/ltchong)
 - [@fiona-naughton](https://github.com/fiona-naughton)
+- [@orbeckst](https://github.com/orbeckst)
 
 ### Expected Size of Project
 
@@ -428,6 +429,7 @@ Structural prediction tools like [OpenFold](https://github.com/aqlaboratory/open
 ### Possible Mentors
 
 - [@ljwoods2](https://github.com/ljwoods2)
+- [@orbeckst](https://github.com/orbeckst)
 
 ### Expected Size of Project
 
