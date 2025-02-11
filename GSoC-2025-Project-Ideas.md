@@ -185,7 +185,7 @@ MDAnalysis’s core data structure for holding trajectory data, the timestep, is
 - https://github.com/MDAnalysis/mdanalysis/issues/4713
 - https://github.com/MDAnalysis/mdanalysis/issues/4598
 - https://github.com/MDAnalysis/mdanalysis/issues/4561
-- https://github.com/MDAnalysis/mdanalysis/issues/2865) (not as related but this is an alternative solution)
+- https://github.com/MDAnalysis/mdanalysis/issues/2865
 
 ### Possible Mentors
 
@@ -406,15 +406,15 @@ Easy/Medium
 
 ### Summary
 
-The goal of this project is to expose the predicted local distance difference test metric (pLDDT), a measure of per-residue local confidence of structural prediction to users via the MDAnalysis topology system.
+The goal of this project is to expose per-molecule and inter-molecular structural prediction confidence metrics to users via the MDAnalysis topology system.
 
 ### Detailed Description
 
-Structural prediction tools like [OpenFold](https://github.com/aqlaboratory/openfold) are increasingly important for in-silico estimations of protein structure and of binding probability between molecules. However, working with the raw output of prediction tools is challenging and often requires bespoke tools made by researchers prone to inefficiency and errors. MDAnalysis’s topology system provides a robust, natural interface for working with per-residue (like pLDDT) and between-residue/chain metrics. This project seeks to build the foundation for working with structural prediction confidence metrics in MDAnalysis.
+Structural prediction tools like [OpenFold](https://github.com/aqlaboratory/openfold) are increasingly important for in-silico estimations of protein structure and of binding probability between molecules. However, working with the raw output of prediction tools is challenging and often requires bespoke tools made by researchers prone to inefficiency and errors. MDAnalysis’s topology system provides a robust, natural interface for working with per-residue (like pLDDT) and between-residue/chain metrics (like a contact probabilities matrix). This project seeks to build the foundation for working with structural prediction confidence metrics in MDAnalysis.
 
 ### Expected Outcomes
 
-1. Modifications of the PDBParser to associate a confidence metric with each residue
+1. Modifications of the PDBParser to associate confidence metrics with each residue
 
 ### Relevant Skills
 
