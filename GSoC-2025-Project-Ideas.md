@@ -166,6 +166,8 @@ This project aims to improve MDAnalysis’s viability in high-performance cluste
 
 MDAnalysis’s core data structure for holding trajectory data, the timestep, is extremely useful for providing a highly uniform interface for various readers, however, its eager approach to memory management, where trajectory frames are loaded into the object one step at a time, constrains analysis speed compared to the increasingly popular lazily-loaded paradigm used in recent packages like [Dask](https://www.dask.org/) and [Polars](https://pola.rs/). In HPC or cloud computing environments where minimizing analysis time is a necessity for making MDAnalysis viable at scale, having a lazy interface for new readers to target and existing ones to adapt to along with a sample implementation with H5MD and basic analysis classes that build on it would provide immediate benefits for HPC MDAnalysis users and a future platform for ensuring MDAnalysis is a tool that can scale with its users’ projects.
 
+MDAnalysis already has a [`timeseries` API for readers](https://github.com/MDAnalysis/mdanalysis/blob/b79c77da31e50975c537d72a5c95cc77047f0a3e/package/MDAnalysis/coordinates/base.py#L992) which provides a natural starting place for a similar `lazy_timeseries` interface which would include an additional argument to select between coordinates, velocities, and forces. Existing readers can implement `lazy_timeseries` by first simply passing the `numpy.ndarray` result of calling `timeseries` into a Dask array, but certain readers like the [`H5MDReader`](https://github.com/MDAnalysis/mdanalysis/blob/b79c77da31e50975c537d72a5c95cc77047f0a3e/package/MDAnalysis/coordinates/H5MD.py) or [`ZarrH5MDReader`](https://github.com/Becksteinlab/zarrtraj) and can receive a proper lazy implementation.
+
 ### Expected Outcomes
 
 1. MDAKit with lazy reader and timeseries interface code
@@ -412,9 +414,11 @@ The goal of this project is to expose per-molecule and inter-molecular structura
 
 Structural prediction tools like [OpenFold](https://github.com/aqlaboratory/openfold) are increasingly important for in-silico estimations of protein structure and of binding probability between molecules. However, working with the raw output of prediction tools is challenging and often requires bespoke tools made by researchers prone to inefficiency and errors. MDAnalysis’s topology system provides a robust, natural interface for working with per-residue (like pLDDT) and between-residue/chain metrics (like a contact probabilities matrix). This project seeks to build the foundation for working with structural prediction confidence metrics in MDAnalysis.
 
+After this project is complete, users will be able to access [confidence metrics](https://github.com/google-deepmind/alphafold3/blob/main/docs/output.md) via Numpy arrays associated with (or between) each [`AtomGroup`](https://userguide.mdanalysis.org/stable/atomgroup.html) in a way that is consistent with current [MDA atom selection](https://userguide.mdanalysis.org/stable/selections.html)
+
 ### Expected Outcomes
 
-1. Modifications of the PDBParser to associate confidence metrics with each residue
+1. Modifications of the PDBParser to associate confidence metrics with and between each `AtomGroup`
 
 ### Relevant Skills
 
