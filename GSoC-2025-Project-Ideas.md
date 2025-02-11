@@ -38,7 +38,7 @@ The currently proposed projects are:
 6. Continuous (i.e., non-binary) Interaction Fingerprints (IFPs)
 7. Improving ProLIF's 2D interaction visualizations
 8. Benchmarking and performance optimization
-9. Integrating OpenFolds' per-residue local confidence metric into the topology system
+9. Integrating OpenFolds’ structural prediction confidence metrics into the topology system
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Contact us via the [GSoC with MDAnalysis Discussion Forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) (or if your project is a specific feature you'd want to add, raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues).)
 
@@ -75,7 +75,7 @@ The table summarizes the project ideas; long descriptions come after the table (
 | 6       | [Continuous (i.e., non-binary) interaction fingerprints (IFPs)](#project-6-continuous-ie-non-binary-interaction-fingerprints-ifps)                                         | hard     | 350 hours   | Define thresholds for interactions and implement continuous encoding for interactions                                                                   | Python, RDKit, compchem                  | [@cbouy](https://github.com/cbouy), [@talagayev](https://github.com/talagayev) |
 | 7       | [Improving ProLIF's 2D interaction visualizations](#project-7-improving-prolifs-2d-interaction-visualizations)                                         | medium     | 90/175 hours   | Improve ProLIF's "LigNetwork" plot and add 2D visualizations to summarize information in IFPs                                                                   | Python, JavaScript                  | [@cbouy](https://github.com/cbouy), [@talagayev](https://github.com/talagayev) |
 | 8       | [Benchmarking and performance optimization](#project-8-benchmarking-and-performance-optimization)                                         | easy/medium     | 175/350 hours   | Write benchmarks for automated performance analysis and address performance bottlenecks                                                                   | Python/ASV, Cython                  | [@orbeckst](https://github.com/orbeckst), [@ljwoods2](https://github.com/ljwoods2) |
-| 9       | [Integrating OpenFolds' per-residue local confidence metric into the topology system](#project-9-integrating-openfolds-per-residue-local-confidence-metric-into-the-topology-system)                                         | easy/medium     | 90 hours   | Expose the predicted local distance difference test metric (pLDDT) via the MDAnalysis topology system                                                                   | OpenFold or structural prediction tools more generally, Python, Solving parsing problems                  | [@ljwoods2](https://github.com/ljwoods2), [@orbeckst](https://github.com/orbeckst) |
+| 9       | [Integrating OpenFolds’ structural prediction confidence metrics into the topology system](#project-9-integrating-openfolds-structural-prediction-confidence-metrics-into-the-topology-system)                                         | easy/medium     | 90 hours   | Expose the predicted local distance difference test metric (pLDDT) via the MDAnalysis topology system                                                                   | OpenFold or structural prediction tools more generally, Python, Solving parsing problems                  | [@ljwoods2](https://github.com/ljwoods2), [@orbeckst](https://github.com/orbeckst) |
 
 ## Project 1: Integrating MDAnalysis streaming analysis within WESTPA propagators
 
@@ -402,7 +402,7 @@ Medium/Large (175/350 hours)
 
 Easy/Medium
 
-## Project 9: Integrating OpenFolds’ per-residue local confidence metric into the topology system
+## Project 9: Integrating OpenFolds’ structural prediction confidence metrics into the topology system
 
 ### Summary
 
