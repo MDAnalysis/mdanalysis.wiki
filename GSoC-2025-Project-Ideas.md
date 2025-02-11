@@ -285,7 +285,7 @@ Medium
 
 ### Summary
 
-IFPs use cutoff values for defining the different expected distances and angles that interactions must follow, leading to cases slightly outside of these thresholds to not be detected at all. This project aims to bring an alternative (continuous) encoding for interactions so that such cases may still be accounted for in subsequent analysis.
+IFPs use cutoff values for defining the different expected distances and angles that interactions must follow, leading to cases slightly outside of these thresholds to not be detected at all. This project aims to bring an alternative (continuous) encoding for interactions in [ProLIF (an MDAKit)](https://mdakits.mdanalysis.org/ProLIF.html) so that such cases may still be accounted for in subsequent analysis.
 
 ### Detailed Description
 
