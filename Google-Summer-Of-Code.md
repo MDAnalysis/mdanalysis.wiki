@@ -126,7 +126,7 @@ Overall, your application should make us believe that you are capable of complet
 
 ### Requirements for an Application
 
-- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
+- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 1](GSoC-2025-Project-Ideas#project-1-integrating-mdanalysis-streaming-analysis-within-westpa-propagators), [Project 2](GSoC-2025-Project-Ideas#project-2-dashboard-for-tracking-westpa-simulation-progress)]).
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 - [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 15, 2024.
 - **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal) in the mdanalysis repo.
