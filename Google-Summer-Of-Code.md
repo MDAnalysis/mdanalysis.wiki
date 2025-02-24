@@ -17,10 +17,9 @@ MDAnalysis is hosting  **[Google Summer of Code 2025](https://summerofcode.withg
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2025/02/28/gsoc2025/)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2025/02/28/gsoc2025)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
 The application window opens on  **March 24 - 18:00 UTC** and closes on **April 8 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
-
 
 # Eligibility
 [Eligibility requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
@@ -123,12 +122,11 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
-
 ### Requirements for an Application
 
 - Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 1](GSoC-2025-Project-Ideas#project-1-integrating-mdanalysis-streaming-analysis-within-westpa-propagators), [Project 2](GSoC-2025-Project-Ideas#project-2-dashboard-for-tracking-westpa-simulation-progress)]).
-- Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Quide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
-- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 15, 2024.
+- Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 21, 2025.
 - **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal) in the mdanalysis repo.
 
 #### Submitting a pre-proposal
@@ -136,11 +134,11 @@ We ask you to submit a short *pre-proposal* so that we can evaluate your underst
 
 **We require GSoC applicants to submit a pre-proposal** that will determine who is then invited to attempt a pull request (see below). If you are invited to attempt a pull request and ultimately submit a full application, the pre-proposal will help you gather some of the information you will need to include. 
 
-Submit your pre-proposal via [this submission form](https://forms.gle/wbKZDWmzAk1GVMgR6) **as soon as possible, but no later than March 15, 2024**. You should prepare the following information for your pre-proposal:
+Submit your pre-proposal via [this submission form](https://docs.google.com/forms/d/e/1FAIpQLSeOxd8b9MrHLtsQ6o8N7uq02P0CdyvyoWnQ1dhmJD_vW1Jh1w/viewform?usp=dialog) **as soon as possible, but no later than March 21, 2025**. You should prepare the following information for your pre-proposal:
 * Email address
 * GitHub handle
 * Real name (optional)
-* Basic information on your background (e.g., education, relevant experience with MDAnalysis and molecular dynamics or computational physics/chemistry/materials)
+* Basic information on your background (e.g., education, relevant experience with MDAnalysis/WESTPA/Molecular Nodes and molecular dynamics or computational physics/chemistry/materials, other relevant skills)
 * Project title
 * Project size (90h, 175h, 350h)
 * **Problem:** Describe the problem to be solved. What is the background? What is the overarching question? You can also comment on why this is an interesting or difficult problem. Clearly define the overall goal of what you want to find out.
@@ -158,7 +156,7 @@ We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=
 suggested [GSOC Starter issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) to work on in our issue tracker
 on GitHub. *We only accept one [GSOC Starter issue](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) per
 applicant* so that all contributors invited to attempt pull requests get a chance. If you want to dive deeper, we
-encourage you to tackle some of the other issues in our issue tracker. We also appreciate contributions which add more tests or update/improve our documentation.
+encourage you to tackle some of the other issues in our issue tracker. We also appreciate contributions which add more tests or update/improve our documentation. Note that some of the [[GSoC 2025 Project Ideas]] include related issues that you might want to explore.
 
 To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
