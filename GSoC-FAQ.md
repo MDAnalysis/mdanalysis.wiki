@@ -89,7 +89,7 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 
 4. Have a pull request merged (***only** if you are invited to based on your pre-proposal*)
 
-   GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project by merging a pull request *prior* to submitting their full application. You must have *at least one commit in the development branch of MDAnalysis* in order to be eligible. Learn more under [How do I find out how to contribute code?](#how-do-i-find-out-how-to-contribute-code).
+   GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project (or a partner software organization/project) by merging a pull request *prior* to submitting their full application. You must have *at least one commit within the MDAnalysis (or a relevant partner project) organization* in order to be eligible. Learn more under [How do I find out how to contribute code?](#how-do-i-find-out-how-to-contribute-code).
 
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
