@@ -60,6 +60,14 @@ A great overview of the project is the talk given at the [Blender Conference in 
 
 It’s important to first familiarize yourself with using Blender and Molecular Nodes via a GUI and some of the quirks that go along with it, before trying to write code for it.
 
+### ProLIF
+
+[ProLIF](https://github.com/chemosim-lab/ProLIF) was one of the first packages to be part of the MDAKit ecosystem. It’s a Python library designed to generate interaction fingerprints for any kind of molecular complex in MD trajectories, docking simulations, or experimental structures.
+
+An interaction fingerprint encodes interactions between molecules as a bitvector. The interactions are detected by looking up atoms that match predefined molecular patterns (using SMARTS queries) and satisfy geometrical constraints (distance, angle, dihedral…).
+
+You can find more details about the package in the original [publication](https://doi.org/10.1186/s13321-021-00548-6) (note that some details have changed since then), in the [MDAnalysis UGM 2023 presentation slides](https://github.com/MDAnalysis/UGM2023/blob/main/presentation_materials/bouysset_cedric/slides.pdf), or in the [tutorials](https://prolif.readthedocs.io/en/stable/source/tutorials.html).
+
 ------
 # Project summary
 
