@@ -147,9 +147,12 @@ Submit your pre-proposal via [this submission form](https://docs.google.com/form
 
 #### Have a pull request merged (*if you are invited to based on your pre-proposal*)
 
-GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project by merging a pull request *prior* to submitting their full application on the [GSoC website](https://summerofcode.withgoogle.com/). 
+GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project (and/or with a relevant [partner software project](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2025-Project-Ideas#collaborations) by merging a pull request *prior* to submitting their full application on the [GSoC website](https://summerofcode.withgoogle.com/). As is relevant to the [[GSoC project idea|GSoC 2025 Project Ideas]] you are interested in, you should submit your PR in one of the following repositories:
+* MDAnalysis organization (https://github.com/MDAnalysis/)
+* Molecular Nodes repository (https://github.com/BradyAJohnston/MolecularNodes)
+* ProLIF repository (https://github.com/chemosim-lab/ProLIF)
 
-You must have *at least one commit in the development branch of MDAnalysis* in
+You must have *at least one commit merged in MDAnalysis or a [collaborating organization](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2025-Project-Ideas#collaborations)* in
 order to be eligible. Note that the earlier you submit your pre-proposal (which are reviewed on a rolling basis), the more time you may have to work on having code merged!   
 
 We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy) and
