@@ -81,7 +81,7 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
 
-3. Submit a pre-proposal ( [submission link here](https://docs.google.com/forms/d/e/1FAIpQLSeOxd8b9MrHLtsQ6o8N7uq02P0CdyvyoWnQ1dhmJD_vW1Jh1w/viewform?usp=dialog) ) *before March 21, 2025*: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
+3. Submit a pre-proposal ( Find the submission link in our [GSoC 2025 with MDAnalysis blog post][blog-post] ) *before March 21, 2025*: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
 
    MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* We strive to inform you of a decision, via the email you provide with your pre-proposal, within a week of your submission.
 
