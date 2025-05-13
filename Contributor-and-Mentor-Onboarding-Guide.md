@@ -10,9 +10,9 @@ Everyone participating in a program with MDAnalysis *needs to read this section*
 
 ## Code of Conduct
 
-The MDAnalysis community subscribes to a [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) that all members must agree and adhere to. Please read it carefully.
+The MDAnalysis community subscribes to a [Code of Conduct](https://www.mdanalysis.org/conduct/) that all members must agree and adhere to. Please read it carefully.
 
-If you want to [report a Code of Conduct violation](https://www.mdanalysis.org/pages/conduct/#reporting), please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfgkrs_KSZLCTdd72WKSeZdBtLB6f-TdE7WK0ZmliIxzdck6Q/viewform). All reports will be kept confidential. Only [MDAnalysis Code of Conduct Committee members](https://www.mdanalysis.org/pages/conduct/#enforcement) can view the online report form. The online form gives you the option to keep your report anonymous or request that we follow up with you directly.
+If you want to [report a Code of Conduct violation](https://www.mdanalysis.org/conduct/#reporting), please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfgkrs_KSZLCTdd72WKSeZdBtLB6f-TdE7WK0ZmliIxzdck6Q/viewform). All reports will be kept confidential. Only [MDAnalysis Code of Conduct Committee members](https://www.mdanalysis.org/conduct/#enforcement) can view the online report form. The online form gives you the option to keep your report anonymous or request that we follow up with you directly.
 
 ## Communication
 
@@ -59,7 +59,7 @@ A summary of important dates throughout the Outreachy program is available in th
 
 ### Guidelines
 
-In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https://www.mdanalysis.org/pages/conduct/), contributors should embrace the following principles, guidelines and actions to ensure the program is a welcoming and positive experience for all participants.
+In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https://www.mdanalysis.org/conduct/), contributors should embrace the following principles, guidelines and actions to ensure the program is a welcoming and positive experience for all participants.
 
 1. **Be open and transparent.** Open source communication can vary a lot, but a core value held in common is that sharing code is good. Working on code together means a lot of things: transparency, directness and cooperation are common words to describe the process. Disagreements about code are respectfully aired in public. Do not fear the process, and practice participating publicly. Ask questions if community members use terminology or abbreviations that you do not understand, as the clarification could also be a benefit to others.
 2. **Be proactive.** If you rely solely on your mentor to keep track of and enforce the schedule of work, your project is almost guaranteed to fail. Be proactive in keeping the schedule you’ve agreed to and proposing modifications before deadlines pass. To be respectful of your mentors’ time, come prepared to meetings. Never be afraid to ask questions, but remember you are going to be more successful in receiving a good answer if you try to be specific and do a bit of background investigation first. 
@@ -82,7 +82,7 @@ Remember that everyone is coming from different backgrounds and has different co
 
 #### Something my mentor has said or done made me feel unsafe or unwelcome. What should I do?
 
-Our [Code of Conduct ](https://www.mdanalysis.org/pages/conduct/) clearly states that we do not tolerate any form of harassment by anyone, including mentors. If you would like to file a report, you may contact the org admins or follow [MDAnalysis’s reporting guidelines](https://www.mdanalysis.org/pages/conduct/#reporting). You may also follow [NumFOCUS’s Code of Conduct](https://numfocus.org/code-of-conduct) violation reporting guidelines if you would like to contact a third-party outside of the MDAnalysis community.
+Our [Code of Conduct ](https://www.mdanalysis.org/conduct/) clearly states that we do not tolerate any form of harassment by anyone, including mentors. If you would like to file a report, you may contact the org admins or follow [MDAnalysis’s reporting guidelines](https://www.mdanalysis.org/conduct/#reporting). You may also follow [NumFOCUS’s Code of Conduct](https://numfocus.org/code-of-conduct) violation reporting guidelines if you would like to contact a third-party outside of the MDAnalysis community.
 
 ## How GSoC Works
 
@@ -180,7 +180,7 @@ The Community Bonding Period and/or first month of your program is when you work
 
 ### Guidelines
 
-In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https://www.mdanalysis.org/pages/conduct/), mentors should embrace the following principles, guidelines and actions to ensure the program is a welcoming and positive experience for all participants.
+In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https://www.mdanalysis.org/conduct/), mentors should embrace the following principles, guidelines and actions to ensure the program is a welcoming and positive experience for all participants.
 
 1. **Be available.** GSoC and Station1 contributors are not experienced project members and will need more time and support to contribute code than the core team. Mentors should expect to spend 2-4 hours per week for each contributor. Some weeks may be more, some weeks may be less. More time spent during the community bonding period and the first few weeks of the program can lead to more successful and engaged contributors.
 2. **Be responsive and communicative.** While it is important to give your contributor the independence to work through challenging tasks on their own, it is important to ensure your contributor is not left stuck. Be patient, communicate often and be sure to talk with contributors about roadblocks. Be sure to promptly (i.e., within 2 business days) respond to requests for information and or requests for comment on committed code. If you, the mentor, need to miss a deadline, make sure you communicate this to your contributor well in advance.
@@ -212,7 +212,7 @@ Even after requesting better documentation/commenting of code or providing clear
 
 When working with people for the first time, a best practice is to assume that they do not mean any harm. If your contributor makes a comment that offends another member of the community, it’s appropriate and constructive to speak up and address the issue. Assuming that the comment was the result of misunderstanding, language barriers or cultural differences, rather than a result of malice, allows you to ask questions and help your contributor adjust to the community’s communication style.  You can offer an explanation on how they could behave or phrase their comments differently in the future. 
 
-If your contributor has clearly made an intentional breach of ethics and violated the Code of Conduct (e.g., in the case of plagiarism or harassment), it is important to clearly explain to your contributor why the behavior is unethical and will not be tolerated. You should report the incident to the org admins and may follow the MDAnalysis [reporting guidelines](https://www.mdanalysis.org/pages/conduct/#reporting) to report a Code of Conduct violation. In this case, the contributor should fail the GSoC program and be reported to the Google Summer of Code organizers (for GSoC contributors), Outreachy organizers (for Outreachy interns) or Station1 organizers (for Station1 contributors).
+If your contributor has clearly made an intentional breach of ethics and violated the Code of Conduct (e.g., in the case of plagiarism or harassment), it is important to clearly explain to your contributor why the behavior is unethical and will not be tolerated. You should report the incident to the org admins and may follow the MDAnalysis [reporting guidelines](https://www.mdanalysis.org/conduct/#reporting) to report a Code of Conduct violation. In this case, the contributor should fail the GSoC program and be reported to the Google Summer of Code organizers (for GSoC contributors), Outreachy organizers (for Outreachy interns) or Station1 organizers (for Station1 contributors).
 
 #### I had to fail my contributor for reason X, Y or Z. Help!
 
