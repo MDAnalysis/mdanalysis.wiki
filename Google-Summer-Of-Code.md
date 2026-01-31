@@ -1,9 +1,9 @@
-<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2024" alt="Google Summer of Code 2024" align="right" width="33%"/>
+<img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2026" alt="Google Summer of Code 2024" align="right" width="33%"/>
 
 ----
-<!--
+
 **IMPORTANT:** THIS PAGE IS ONLY A DRAFT. Given that there is an application process for organizations — such as MDAnalysis — to participate in the [GSoC](https://summerofcode.withgoogle.com/) program, there is no guarantee that MDAnalysis will be selected by Google as a participating GSoC organization. Once we know more, we will share updates on our [public communication channels](https://www.mdanalysis.org/#participating).
--->
+
 ----
 
 Hello, and welcome to MDAnalysis! 
@@ -12,14 +12,14 @@ If you just found out about the MDAnalysis Python package from the GSoC website,
 
 ----
 
-MDAnalysis is hosting  **[Google Summer of Code 2025](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
+MDAnalysis is hosting  **[Google Summer of Code 2026](https://summerofcode.withgoogle.com/) Contributors**. In short (more details below — please read the whole page if you are interested!):
 
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org).
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2025/02/28/gsoc2025)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/UPDATE_ME)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
-The application window opens on  **March 24 - 18:00 UTC** and closes on **April 8 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+The application window opens on  **March 16, 2026 - 18:00 UTC** and closes on **March 31, 2026 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
 # Eligibility
 [Eligibility requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) are described in the [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq): 
@@ -34,12 +34,13 @@ The application window opens on  **March 24 - 18:00 UTC** and closes on **April 
 MDAnalysis is a Python library for the analysis of computer simulations of many-body systems at the molecular scale, spanning use cases from interactions of drugs with proteins to novel materials. For Google Summer of Code we are also collaborating with other organizations and software projects that use MDAnalysis. Our GSoC projects generally require a basic knowledge and hands-on experience in specific areas,  so *for our suggested projects, please check carefully the project descriptions to see the associated desirable skills.* Broadly speaking, we found that applicants with experience in molecular dynamics simulations and the associated analyses, or equivalent experience in simulations and modeling of molecular systems (physics, biophysics, chemistry, or materials) are very successful.
 
 # Project Ideas
-Look at the [[Project Ideas 2025|GSoC 2025 Project Ideas]] page.
+Look at the [[Project Ideas 2026|GSoC 2026 Project Ideas]] page.
 
 If you have your own idea, talk to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category.
 
 **Previous Years**
 
+- [Project Ideas 2025](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2025-Project-Ideas)
 - [Project Ideas 2024](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2024-Project-Ideas)
 - [Project Ideas 2023](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2023-Project-Ideas)
 - [Project Ideas 2022](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2022-Project-Ideas)
@@ -55,25 +56,23 @@ If you have your own idea, talk to us on [GitHub Discussions](https://github.com
 The MDAnalysis development team is friendly, cooperative and [informal](GSoC-FAQ#how-do-we-interact-with-each-other). We consist of people from a wide range of backgrounds, including students, PhD-candidates, postdocs, professors and researchers actively using this software.
 We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
-The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).*
+The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/conduct/).*
 
 ## Available mentors
 
 The following developers have expressed interest in mentoring for GSoC this year:
 
 - Brady [@BradyAJohnston](https://github.com/BradyAJohnston)
-- Cédric [@cbouy](https://github.com/cbouy)
-- Fiona [@fiona-naughton](https://github.com/fiona-naughton)
-- Jeremy [@jeremyleung521](https://github.com/jeremyleung521)
-- Lawson [@ljwoods2](https://github.com/ljwoods2)
-- Lillian [@ltchong](https://github.com/ltchong)
 - Oliver [@orbeckst](https://github.com/orbeckst)
 - Valerij [@talagayev](https://github.com/talagayev)
 - Yuxuan [@yuxuanzhuang](https://github.com/yuxuanzhuang)
+- Matthias [@HeydenLabASU](https://github.com/HeydenLabASU)
+- Amru [@amruthesht](https://github.com/amruthesht)
 
 The following developers will serve as organization administrators for GSoC this year:
-- Irfan [@IAlibay](https://github.com/IAlibay)
 - Jenna [@jennaswa](https://github.com/jennaswa)
+- Irfan [@IAlibay](https://github.com/IAlibay)
+- Oliver [@orbeckst](https://github.com/orbeckst)
 
 (For Mentors: see the [[Mentoring GSoC]] resource.)
 
@@ -89,7 +88,7 @@ If you are performing molecular simulations and are excited about coding, please
 
 # Our Expectations from GSoC Contributors
 
-We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC Contributor for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/).
+We expect you to be an engaged member of the MDAnalysis community. In particular, by being a GSoC Contributor for MDAnalysis you agree to obey and uphold our [Code of Conduct](https://www.mdanalysis.org/conduct/).
 
 **Communication**
 
@@ -124,11 +123,27 @@ Overall, your application should make us believe that you are capable of complet
 
 ### Requirements for an Application
 
-- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 1](GSoC-2025-Project-Ideas#project-1-integrating-mdanalysis-streaming-analysis-within-westpa-propagators), [Project 2](GSoC-2025-Project-Ideas#project-2-dashboard-for-tracking-westpa-simulation-progress)]).
+- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/).
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+<!--
 - [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 21, 2025.
 - **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal).
+-->
+- Engage with the MDAnalysis community through code/documentation contributions and discussions
 
+#### Code/documentation contributions
+
+We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy) and
+suggested [GSOC Starter issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) to work on in our issue tracker
+on GitHub. *We only accept one [GSOC Starter issue](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) per
+applicant* so that all contributors  get a chance. If you want to dive deeper, we
+encourage you to tackle some of the other issues in our issue tracker. We also appreciate contributions which add more tests or update/improve our documentation. Note that some of the [[GSoC 2026 Project Ideas]] may include related issues that you might want to explore.
+
+To start developing for MDAnalysis have a look at our guide on
+[contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
+about setting up a development environment or how to contribute.
+
+<!--
 #### Submitting a pre-proposal
 We ask you to submit a short *pre-proposal* so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis. 
 
@@ -165,9 +180,11 @@ To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
 about setting up a development environment or how to contribute.
 
+-->
+
 ### Dividing your project into manageable parts
 
-We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
 During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
 
