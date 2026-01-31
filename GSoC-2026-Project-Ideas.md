@@ -108,8 +108,8 @@ Finally, the dashboard may include basic event detection and warning mechanisms,
 
 ### Possible Mentors
 
-- [@HeydenLab](https://github.com/HeydenLab) (Matthias Heyden, ASU)
-- [@amrutesht](https://github.com/amrutesht) (Amrutesh Thirumalaiswamy, ASU)
+- [@HeydenLab](https://github.com/HeydenLab)
+- [@amrutesht](https://github.com/amrutesht)
 - [@orbeckst](https://github.com/orbeckst)
 
 ### Expected Size of Project
