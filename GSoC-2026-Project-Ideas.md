@@ -41,6 +41,8 @@ Look at the [list of all available mentors for MDAnalysis](https://github.com/MD
 
 ## Collaborations
 
+For GSOC, MDAnalysis collaborates with other projects that have direct links with MDAnalysis and where it is especially useful to draw on the combined mentoring expertise.
+
 ### Molecular Nodes
 
 Built as an add-on for the popular and industry-leading 3D software [Blender](https://www.blender.org/), [Molecular Nodes](https://bradyajohnston.github.io/MolecularNodes/)(MN) enables import and visualization of complex molecular datasets inside of Blender. Many formats are supported such as static structures, electron density maps, EM (electromagnetic) tomography data and importantly, molecular dynamics simulation trajectories, powered by MDAnalysis. Blender is primarily intended for use via a GUI by artists, but scripting via the python API is also possible, with many potential avenues for automated animation and rendering.
@@ -51,9 +53,13 @@ It's important to first familiarize yourself with using Blender and Molecular No
 
 
 ------
+
 # Project summary
 
 The table summarizes the project ideas; long descriptions come after the table (or click on the links under each project name). The difficulty is a somewhat subjective ranking, where *easy* means that we know pretty much what needs to be done, *medium* requires some additional research into best solutions as part of the project, and *hard* is high risk/high reward where we think a solution exists but we will have to work with the student to find it and implement it. The project size is either 90 h (small), 175 h (medium) or 350 h (large) projects.
+
+Each project has one *primary mentor* assigned and potentially multiple additional mentors.
+Each primary mentor will only *mentor a single GSoC project*, even if listed as a potential mentor for multiple projects in the table. Mentor availability will be taken into account during the project selection process.
 
 | project | name                                                                                                                                                      | difficulty | project size | description                                                                                    | skills                      | mentors                                |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
@@ -70,7 +76,7 @@ This project will develop a browser-based, real-time dashboard for molecular dyn
 
 ### Detailed Description
 
-Modern molecular dynamics (MD) simulations can run for days or weeks, yet most analysis workflows remain strictly post-hoc, requiring trajectory files to be written to disk and analyzed only after completion. Recently, we introduced IMDv3, a TCP/IP-based streaming protocol implemented in major MD engines such as LAMMPS, NAMD3, and GROMACS, together with a Python package, imdclient, that simplifies consuming these live data streams. In parallel, the MDAnalysis project now includes a reader that can access IMDv3 streams as if they were conventional trajectory files.
+Modern molecular dynamics (MD) simulations can run for days or weeks, yet most analysis workflows remain strictly post-hoc, requiring trajectory files to be written to disk and analyzed only after completion. Recently, we introduced IMDv3, a TCP/IP-based streaming protocol implemented in major MD engines such as LAMMPS, NAMD3, and GROMACS, together with a Python package, [imdclient](https://github.com/Becksteinlab/imdclient), that simplifies consuming these live data streams. In parallel, the MDAnalysis project now includes a reader ([IMDReader](https://docs.mdanalysis.org/stable/documentation_pages/coordinates/IMD.html))that can access IMDv3 streams as if they were conventional trajectory files.
 
 The goal of this Google Summer of Code project is to build a browser-based dashboard that connects to a running MD simulation via imdclient/MDAnalysis and provides real-time feedback to users. At its most basic level, the dashboard will display simulation progress (e.g., current timestep or frame number) and connection status. Beyond this, the project will focus on interactive, live analysis: users should be able to select atoms or groups using familiar MDAnalysis selection syntax and compute properties on the fly as new frames arrive.
 
