@@ -214,7 +214,7 @@ This project aims to improve MDAnalysis's trajectory reading performance by impl
 
 ### Detailed Description
 
-One of the more annoying "features" of some readers (especially XTC and TRR) is that they *always* build a hidden frame index on first opening the file. For large files, this can take hours during which the user has no idea what's happening. 
+A general assumption in MDAnalysis has been for a long time that a trajectory reader can access arbitrary frames in a trajectory file, corresponding to the usage in MDAnalysis of `ts = u.trajectory[frame]`. However, many trajectory formats do not support random access natively. To get around this problem, some MDAnalysis trajectory readers (in particular the ones for XTC and TRR formats) *always* build a hidden frame index on first opening the file by rapidly scanning the whole file. (MDAnalysis calls this frame index *offsets*.) For large files, this "rapid scan" can still take hours during which the user has no idea what's happening.
 
 This project proposes implementing "lazy trajectory loading" whereby we eschew index building if we are only iterating forward and instead resort to frame-by-frame loading (or possibly use the header-seeking trick from the index building for larger step sizes). In a way, this treats these files more like *streams* than random-access trajectories.
 
@@ -239,6 +239,7 @@ The behavior could potentially be made user-configurable at the Universe level w
 ### Related issues/PRs/etc.:
 
 - https://github.com/MDAnalysis/mdanalysis/issues/3793
+- [Notes on offsets for the XDRBaseReader](https://docs.mdanalysis.org/stable/documentation_pages/coordinates/XDR.html#MDAnalysis.coordinates.XDR.XDRBaseReader)
 
 ### Possible Mentors
 
