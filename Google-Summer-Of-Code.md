@@ -68,6 +68,8 @@ The following developers have expressed interest in mentoring for GSoC this year
 - Yuxuan [@yuxuanzhuang](https://github.com/yuxuanzhuang)
 - Matthias [@HeydenLabASU](https://github.com/HeydenLabASU)
 - Amru [@amruthesht](https://github.com/amruthesht)
+- Jeremy [@jeremyleung521](https://github.com/jeremyleung521)
+- Lillian [@ltchong](https://github.com/ltchong)
 
 The following developers will serve as organization administrators for GSoC this year:
 - Jenna [@jennaswa](https://github.com/jennaswa)
