@@ -72,8 +72,8 @@ Each primary mentor will only *mentor a single GSoC project*, even if listed as 
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------|
 | 1       | [Dashboard for tracking MD simulation progress with the new streaming interface](#project-1-dashboard-for-tracking-md-simulation-progress-with-the-new-streaming-interface)                                         | easy/medium     | 175/350 hours   | Create a web-based dashboard for real-time monitoring and analysis of MD simulations                                                                   | Python (frontend UI, multiprocessing), Networking (TCP/IP)                  | [@HeydenLab](https://github.com/HeydenLab) [@amrutesht](https://github.com/amrutesht) [@orbeckst](https://github.com/orbeckst) |
 | 2       | [Better interfacing of Blender and MDAnalysis](#project-2-better-interfacing-of-blender-and-mdanalysis)                                         | medium     | 350 hours   | Improve how Blender and Molecular Nodes interface with MDAnalysis to import and animate MD trajectories                                                                   | Python, MDAnalysis, Blender (and programming via its Python API)                  |  [@bradyajohnston](https://github.com/bradyajohnston) |
-| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                                         | easy/medium     | 90/175/350 hours   | Write benchmarks for automated performance analysis and address performance bottlenecks                                                                   | Python/ASV, Cython                  | [@orbeckst](https://github.com/orbeckst) [@yuxuanzhuang](https://github.com/yuxuanzhuang) |
-| 4       | [Lazy trajectory loading and indexing](#project-4-lazy-trajectory-loading-and-indexing)                                         | medium     | 175/350 hours   | Improve performance of trajectory reading by implementing lazy indexing                                                                   | Python, trajectory I/O, performance optimization                  | [@yuxuanzhuang](https://github.com/yuxuanzhuang) [@orbeckst](https://github.com/orbeckst) |
+| 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                                         | easy/medium     | 90/175/350 hours   | Write benchmarks for automated performance analysis and address performance bottlenecks                                                                   | Python/ASV, Cython                  | [@orbeckst](https://github.com/orbeckst) [@yuxuanzhuang](https://github.com/yuxuanzhuang) [@talagayev](https://github.com/talagayev) |
+| 4       | [Lazy trajectory loading and indexing](#project-4-lazy-trajectory-loading-and-indexing)                                         | medium     | 175/350 hours   | Improve performance of trajectory reading by implementing lazy indexing                                                                   | Python, trajectory I/O, performance optimization                  | [@yuxuanzhuang](https://github.com/yuxuanzhuang) [@orbeckst](https://github.com/orbeckst) [@talagayev](https://github.com/talagayev) |
 | 5       | [Dashboard for tracking WESTPA simulation progress](#project-5-dashboard-for-tracking-westpa-simulation-progress)                                         | easy     | 90 hours   | Create a graphical user interface to report MD trajectory progress                                                                   | Python (frontend UI, multiprocessing), Networking (TCP/IP)                  | [@jeremyleung521](https://github.com/jeremyleung521), [@ltchong](https://github.com/ltchong) |
 | 6       | [Interface for post-analysis analysis ("crawling") of WESTPA simulations](#project-6-interface-for-post-analysis-crawling-of-WESTPA-simulation)                                         | easy     | 90 hours   | Create an interface for reading, analyzing, and writing post-simulation data from WESTPA HDF5 Framework             | Python (frontend UI, multiprocessing), HDF5 Format (h5py, hdf5)         | [@jeremyleung521](https://github.com/jeremyleung521), [@ltchong](https://github.com/ltchong) |
 
@@ -206,6 +206,7 @@ The [MDAnalysis Roadmap](https://www.mdanalysis.org/2023/10/25/towards_3.0/) emp
 
 - [@orbeckst](https://github.com/orbeckst)
 - [@yuxuanzhuang](https://github.com/yuxuanzhuang)
+- [@talagayev](https://github.com/talagayev)
 
 ### Expected Size of Project
 
@@ -256,6 +257,7 @@ The behavior could potentially be made user-configurable at the Universe level w
 
 - [@yuxuanzhuang](https://github.com/yuxuanzhuang)
 - [@orbeckst](https://github.com/orbeckst)
+- [@talagayev](https://github.com/talagayev)
 
 ### Expected Size of Project
 
