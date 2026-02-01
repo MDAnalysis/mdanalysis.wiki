@@ -121,8 +121,6 @@ Finally, the dashboard may include basic event detection and warning mechanisms,
 - [@HeydenLab](https://github.com/HeydenLab)
 - [@amrutesht](https://github.com/amrutesht)
 - [@orbeckst](https://github.com/orbeckst)
-- [@jeremyleung521](https://github.com/jeremyleung521)
-- [@ltchong](https://github.com/ltchong)
 
 
 ### Expected Size of Project
