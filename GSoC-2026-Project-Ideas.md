@@ -34,6 +34,8 @@ The currently proposed projects are:
 2. Better interfacing of Blender and MDAnalysis
 3. Benchmarking and performance optimization
 4. Lazy trajectory loading and indexing
+5. Dashboard for tracking WESTPA simulation progress
+6. Interface for post-analysis analysis ("crawling") of WESTPA simulations
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Contact us via the [GSoC with MDAnalysis Discussion Forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) (or if your project is a specific feature you'd want to add, raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues).)
 
@@ -51,6 +53,11 @@ A great overview of the project is the talk given at the [Blender Conference in 
 
 It's important to first familiarize yourself with using Blender and Molecular Nodes via a GUI and some of the quirks that go along with it, before trying to write code for it.
 
+### WESTPA
+
+[WESTPA](http://westpa.github.io/westpa) (The Weighted Ensemble Simulation Toolkit with Parallelization and Analysis) is a high-performance Python framework for applying the weighted ensemble (WE) path sampling strategy, which enables simulations of processes that are orders of magnitude longer than the simulations themselves. A WE simulation involves an iterative process: many MD simulations are executed in parallel and periodically evaluated to be replicated or terminated based on a set WE resampling criteria. To rigorously apply WE resampling, the MD simulations are analyzed during run time with tools such as MDAnalysis to determine the state of the simulated system.
+
+Read the [WE Overview](https://westpa.github.io/westpa/overview.html); [install the WESTPA package](https://github.com/westpa/westpa/wiki/Installing-WESTPA); and work through tutorials 7.1 and 7.5 of our [tutorials suite](https://github.com/westpa/tutorials) to start learning more about WESTPA.
 
 ------
 
@@ -67,6 +74,9 @@ Each primary mentor will only *mentor a single GSoC project*, even if listed as 
 | 2       | [Better interfacing of Blender and MDAnalysis](#project-2-better-interfacing-of-blender-and-mdanalysis)                                         | medium     | 350 hours   | Improve how Blender and Molecular Nodes interface with MDAnalysis to import and animate MD trajectories                                                                   | Python, MDAnalysis, Blender (and programming via its Python API)                  |  [@bradyajohnston](https://github.com/bradyajohnston) |
 | 3       | [Benchmarking and performance optimization](#project-3-benchmarking-and-performance-optimization)                                         | easy/medium     | 90/175/350 hours   | Write benchmarks for automated performance analysis and address performance bottlenecks                                                                   | Python/ASV, Cython                  | [@orbeckst](https://github.com/orbeckst) [@yuxuanzhuang](https://github.com/yuxuanzhuang) |
 | 4       | [Lazy trajectory loading and indexing](#project-4-lazy-trajectory-loading-and-indexing)                                         | medium     | 175/350 hours   | Improve performance of trajectory reading by implementing lazy indexing                                                                   | Python, trajectory I/O, performance optimization                  | [@yuxuanzhuang](https://github.com/yuxuanzhuang) [@orbeckst](https://github.com/orbeckst) |
+| 5       | [Dashboard for tracking WESTPA simulation progress](#project-5-dashboard-for-tracking-westpa-simulation-progress)                                         | easy     | 90 hours   | Create a graphical user interface to report MD trajectory progress                                                                   | Python (frontend UI, multiprocessing), Networking (TCP/IP)                  | [@jeremyleung521](https://github.com/jeremyleung521), [@ltchong](https://github.com/ltchong) |
+| 6       | [Interface for post-analysis analysis ("crawling") of WESTPA simulations](#project-6-interface-for-post-analysis-crawling-of-WESTPA-simulation)                                         | easy     | 90 hours   | Create an interface for reading, analyzing, and writing post-simulation data from WESTPA HDF5 Framework             | Python (frontend UI, multiprocessing), HDF5 Format (h5py, hdf5)         | [@jeremyleung521](https://github.com/jeremyleung521), [@ltchong](https://github.com/ltchong) |
+
 
 ## Project 1: Dashboard for tracking MD simulation progress with the new streaming interface
 
@@ -111,6 +121,9 @@ Finally, the dashboard may include basic event detection and warning mechanisms,
 - [@HeydenLab](https://github.com/HeydenLab)
 - [@amrutesht](https://github.com/amrutesht)
 - [@orbeckst](https://github.com/orbeckst)
+- [@jeremyleung521](https://github.com/jeremyleung521)
+- [@ltchong](https://github.com/ltchong)
+
 
 ### Expected Size of Project
 
@@ -253,3 +266,80 @@ Medium/Large (175/350 hours)
 ### Difficulty Rating
 
 Medium
+
+## Project 5: Dashboard for tracking WESTPA simulation progress
+
+### Summary
+
+[WESTPA](#westpa) simulations involve running multiple MD trajectories in parallel, which makes it hard to track progress. This project aims to create a graphical user interface that exploits MDAnalysis’s streaming ability and WESTPA’s work managers to monitor the progress of a WESTPA simulation.
+
+### Detailed Description
+
+While [WESTPA](https://westpa.github.io/westpa) simulations [report status](https://github.com/westpa/westpa/blob/32bf2ca0d710f55c38e60d7f35b63d653ab01c92/src/westpa/core/sim_manager.py#L179) at regular intervals, these iterations could last minutes to hours, leaving users unsure of the intermediate progress or time estimate. The task here will involve creating a graphical user interface reporting trajectory progress and completion time estimates through MDAnalysis’s streaming abilities and extracting relevant information from WESTPA’s [work managers](https://github.com/westpa/westpa/wiki/Work-Managers-and-Running-with-MPI) ([ZMQ](https://github.com/westpa/westpa/blob/westpa2/src/westpa/work_managers/zeromq/core.py), python [multiprocessing](https://github.com/westpa/westpa/tree/westpa2/src/westpa/work_managers)) and [data managers](https://github.com/westpa/westpa/blob/westpa2/src/westpa/core/data_manager.py).
+
+### Expected Outcomes
+
+1. New CLI tool for WESTPA tracking simulation progress
+2. MDAnalysis module for aggregating/tracking multiple simulations
+
+### Relevant Skills
+
+- Python (frontend UI, multiprocessing)
+- Networking (TCP/IP)
+
+### Related issues/PRs/etc.:
+
+Not applicable
+
+### Possible Mentors
+
+- [@jeremyleung521](https://github.com/jeremyleung521)
+- [@ltchong](https://github.com/ltchong)
+
+### Expected Size of Project
+
+Small (90 hours)
+
+### Difficulty Rating
+
+Easy
+
+## Project 6: Interface for post-analysis analysis ("crawling") of WESTPA simulations
+
+### Summary
+
+[WESTPA](#westpa) simulations involve running multiple MD trajectories in parallel. This makes post-simulation extraction of features and observables (that were not saved during the simulation) somewhat cumbersome. This project aims to create a simpler method for analyzing and extracting data from WESTPA simulation saved using the HDF5 Trajectory Storage Framework.
+
+### Detailed Description
+
+While users who wish to extract more data from their trajectories/WE Simulation can use [`w_crawl`](https://github.com/westpa/westpa/wiki/man:w_crawl), it requires writing and testing custom Python code to get it right. The task here is to simplify the process for users who have already saved their trajectory data with WESTPA's HDF5 Trajectory Storage Framework ("HDF5 Framework"), just by loading their [`west.h5` file](https://github.com/westpa/westpa/wiki/HDF5-File-Organization-of-Simulation-Data#user-content-Overall_structure_of_westh5). The resulting code for this project would read in the "west.h5" as a MDAnalysis universe object, allowing users to run analysis (and save the data) promptly and save it back into the west.h5 file as auxiliary data. Code that translates the topology in the HDF5 Framework to that of MDAnalysis has already been written and included in the source code of v2022.13.
+
+
+### Expected Outcomes
+
+1. New CLI/Python tool for analyzing trajectory data saved with WESTPA HDF5 Trajectory Storage Framework
+2. New MDAnalysis/MDAKit parser for WESTPA west.h5 files (turns west.h5 + related iteration files into a MDAnalysis Universe object)
+
+### Relevant Skills
+
+- Python (frontend UI, multiprocessing)
+- HDF5 (h5py, hdf5)
+
+### Related issues/PRs/etc.:
+
+- [WESTPA 2.0 Paper](https://pubs.acs.org/doi/full/10.1021/acs.jctc.1c01154)
+- Tutorial 7.5 from [WESTPA 2.0 Tutorials](https://livecomsjournal.org/index.php/livecoms/article/view/v5i1e1655)
+- HDF5 Framework update https://github.com/westpa/westpa/pull/484
+
+### Possible Mentors
+
+- [@jeremyleung521](https://github.com/jeremyleung521)
+- [@ltchong](https://github.com/ltchong)
+
+### Expected Size of Project
+
+Small (90 hours)
+
+### Difficulty Rating
+
+Easy
