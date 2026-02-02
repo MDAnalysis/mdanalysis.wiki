@@ -70,6 +70,7 @@ The following developers have expressed interest in mentoring for GSoC this year
 - Amru [@amruthesht](https://github.com/amruthesht)
 - Jeremy [@jeremyleung521](https://github.com/jeremyleung521)
 - Lillian [@ltchong](https://github.com/ltchong)
+- Nilay [@nilay-v3rma](https://github.com/nilay-v3rma)
 
 The following developers will serve as organization administrators for GSoC this year:
 - Jenna [@jennaswa](https://github.com/jennaswa)
