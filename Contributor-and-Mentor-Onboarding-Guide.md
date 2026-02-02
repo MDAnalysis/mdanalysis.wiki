@@ -12,7 +12,7 @@ Everyone participating in a program with MDAnalysis *needs to read this section*
 
 The MDAnalysis community subscribes to a [Code of Conduct](https://www.mdanalysis.org/conduct/) that all members must agree and adhere to. Please read it carefully.
 
-If you want to [report a Code of Conduct violation](https://www.mdanalysis.org/conduct/#reporting), please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfgkrs_KSZLCTdd72WKSeZdBtLB6f-TdE7WK0ZmliIxzdck6Q/viewform). All reports will be kept confidential. Only [MDAnalysis Code of Conduct Committee members](https://www.mdanalysis.org/conduct/#enforcement) can view the online report form. The online form gives you the option to keep your report anonymous or request that we follow up with you directly.
+If you want to [report a Code of Conduct violation](https://www.mdanalysis.org/conduct/#how-to-report), please fill out [this form](https://numfocus.typeform.com/to/ynjGdT?typeform-source=numfocus.org). All reports will be kept confidential. Only [NumFOCUS Code of Conduct Working Group members](https://www.mdanalysis.org/conduct/#who-will-receive-your-report) can view the online report form. The online form gives you the option to keep your report anonymous or request a direct follow-up.
 
 ## Communication
 
