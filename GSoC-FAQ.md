@@ -39,7 +39,7 @@ This discord is there to supplement, but not replace, GitHub Discussions. We wou
 
 
 ## How do we interact with each other?
-We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)) respectful and professional behavior between _all_ community members. 
+We require (as stated in our [Code of Conduct](https://www.mdanalysis.org/conduct/)) respectful and professional behavior between _all_ community members. 
 
 We address each other by first names or any chosen handle (so *no need* to use any honorifics or titles such as Madam/Sir/Dr/Professor).
 
