@@ -195,7 +195,7 @@ We are interested in GSoC Contributors that demonstrate to us commitment and con
 
 
 ### Interactions
-We take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the discussion forum.
+We take into account how you interacted with us _before_ you submitted the proposal as part of discussions on the discussion forum. Interactions also means **code contributions**, so you are encouraged to address existing issues in any of our projects. We want to see that you can go through the pull request process productively.
 
 In addition to what is written under [How do we interact with each other?](#how-do-we-interact-with-each-other), we value engaged discussions that focus on essential details and are carried out in a timely and efficient fashion. 
 
