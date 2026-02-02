@@ -223,7 +223,7 @@ Check that the license is compatible with [GNU LGPL v3 (or higher)](https://www.
 
 
 ## Am I allowed to use AI chatbot (e.g., ChatGPT, Bard, Claude, DeepSeek, etc.) generated content (e.g., text, code, etc.) in my proposal?
-**You must disclose any use of AI chatbot generated content in your proposal.** Your proposal will ultimately be judged on its merit, and it will *not* count against you if you use chatbot generated content. However, we will be using a tool to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
+**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and disclose any use of AI chatbot generated content in your proposal.** Your proposal will ultimately be judged on its merit, and it will *not* count against you if you use chatbot generated content. However, we will be using a tool to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
 
 
 # Mentoring
