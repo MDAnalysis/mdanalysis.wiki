@@ -82,7 +82,7 @@ Remember that everyone is coming from different backgrounds and has different co
 
 #### Something my mentor has said or done made me feel unsafe or unwelcome. What should I do?
 
-Our [Code of Conduct ](https://www.mdanalysis.org/conduct/) clearly states that we do not tolerate any form of harassment by anyone, including mentors. If you would like to file a report, you may contact the org admins or follow [MDAnalysis’s reporting guidelines](https://www.mdanalysis.org/conduct/#reporting). You may also follow [NumFOCUS’s Code of Conduct](https://numfocus.org/code-of-conduct) violation reporting guidelines if you would like to contact a third-party outside of the MDAnalysis community.
+Our [Code of Conduct ](https://www.mdanalysis.org/conduct/) clearly states that we do not tolerate any form of harassment by anyone, including mentors. If you would like to file a report, you may contact the org admins or follow [MDAnalysis’s reporting guidelines](https://www.mdanalysis.org/conduct/#how-to-report).
 
 ## How GSoC Works
 
