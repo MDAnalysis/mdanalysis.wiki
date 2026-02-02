@@ -30,7 +30,7 @@ If you have questions that are not answered here [contact](#contact) us on [GitH
 ## How do I contact MDAnalysis?
 All communication regarding GSoC is carried out publicly on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category
 
-###Note
+***NOTE:***
 **Please do not email other developers/mentors privately, we prefer that communication be done publicly.**
 
 We also have a [discord: MDAnalysis server](https://discord.com/channels/807348386012987462/) with a dedicated `#gsoc` channel: sign up with https://discord.gg/fXTSfDJyxE.
