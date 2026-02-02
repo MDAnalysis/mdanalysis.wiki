@@ -7,7 +7,7 @@ Frequently Asked Questions for [[Google Summer of Code]] with MDAnalysis.
 ----
 
 Please read
-* [GSoC 2026 with MDAnalysis blog post][blog-post]
+* [GSoC 2026 with MDAnalysis blog post][blog-post] (*NOTE:* This resource will only exist if MDAnalysis is accepted by Google as a mentoring organization)
 * our [general GSoC page](Google-Summer-Of-Code)
 * our [Project ideas page][project-ideas]
 * Google's [GSoC home](https://summerofcode.withgoogle.com/) page
