@@ -36,7 +36,7 @@ Although some people prefer text-only communication, mentor-contributor groups s
   2. halfway through the program
   3. before the capstone poster presentation
 
-Mentor-contributor groups should swap contact information between each other and the org admins right away. If your contact information changes, be sure to tell people. The org admins can always be reached through the MDAnalysis [Discord server](https://discord.com/channels/807348386012987462/) (jennaswa, highspeedmode), MDAnalysis [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions), or by email ([community@mdanalysis.org](mailto:community@mdanalysis.org), [ialibay@mdanalysis.org](mailto:ialibay@mdanalysis.org)).
+Mentor-contributor groups should swap contact information between each other and the org admins right away. If your contact information changes, be sure to tell people. The org admins can always be reached through the MDAnalysis [Discord server](https://discord.com/channels/807348386012987462/) (jennaswa, highspeedmode, orbeckst), MDAnalysis [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions), or by email ([community@mdanalysis.org](mailto:community@mdanalysis.org), [ialibay@mdanalysis.org](mailto:ialibay@mdanalysis.org), [orbeckst@mdanalysis.org](orbeckst@mdanalysis.org)).
 
 ## Important Dates
 
