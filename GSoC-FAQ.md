@@ -69,9 +69,9 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 # Preparation
 ## What should I do for a successful proposal?
 
-1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)
+1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/)
 
-   The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/pages/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/pages/conduct/)*
+   The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/conduct/)*
 
 2. Become familiar with MDAnalysis: What is it used for? How is it used?
 
@@ -80,7 +80,7 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
    Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html) and get a feel for how MDAnalysis is used.
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
-
+<!--
 3. Submit a pre-proposal ( Find the submission link in our [GSoC 2025 with MDAnalysis blog post][blog-post] ) *before March 21, 2025*: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
 
    MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* We strive to inform you of a decision, via the email you provide with your pre-proposal, within a week of your submission.
@@ -90,7 +90,7 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 4. Have a pull request merged (***only** if you are invited to based on your pre-proposal*)
 
    GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project (or a partner software organization/project) by merging a pull request *prior* to submitting their full application. You must have *at least one commit within the MDAnalysis (or a relevant partner project) organization* in order to be eligible. Learn more under [How do I find out how to contribute code?](#how-do-i-find-out-how-to-contribute-code).
-
+-->
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
