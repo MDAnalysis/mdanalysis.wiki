@@ -128,7 +128,7 @@ Overall, your application should make us believe that you are capable of complet
 
 - Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/).
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
-- Engage with the MDAnalysis community through [code/documentation contributions](#code-documentation-contributions) and discussions
+- Engage with the MDAnalysis community through [code/documentation contributions](#codedocumentation-contributions) and discussions
 <!--
 - [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 21, 2025.
 - **If you have been invited to proceed with your application (based on your pre-proposal)** [have a pull request merged](#have-a-pull-request-merged-if-you-are-invited-to-based-on-your-pre-proposal).
