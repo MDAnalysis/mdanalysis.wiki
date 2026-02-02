@@ -16,7 +16,7 @@ Then continue with the [Quick Start Guide](https://userguide.mdanalysis.org/stab
 
 The [published papers on MDAnalysis](https://www.mdanalysis.org/pages/citations/) contain high-level descriptions of the structures and philosophy of the library together with examples of its use.
 
-To get help, report problems, and just become part of the MDAnalysis community, see [Participating](https://www.mdanalysis.org/#participating).
+To get help, report problems, and just become part of the MDAnalysis community, see [Asking Questions and Getting Help](https://www.mdanalysis.org/pages/community/#ask-questions--get-help).
 
 *This Wiki is primarily for developers and specific pages/information that hasn't found another place elsewhere. As a user, you'll probably find what you need in the [User Guide](https://userguide.mdanalysis.org) or via the [MDAnalysis web site](https://www.mdanalysis.org/).*
 
@@ -31,6 +31,6 @@ See [citing MDAnalysis](http://www.mdanalysis.org/pages/citations/).
 
 MDAnalysis was originally inspired by the Schulten Group's [MDTools](http://www.ks.uiuc.edu/Development/MDTools/) for Python, and the DCD reading code is derived from VMD's [catdcd](http://www.ks.uiuc.edu/Development/MDTools/catdcd/). MDAnalysis is GPL licensed, except for some 3rd party code that is included under GPL-compatible licenses; for instance the dcd reading code is under the [UIUC Open Source Licence](http://www.ks.uiuc.edu/Development/MDTools/catdcd/license.html). See the files [AUTHORS](https://github.com/MDAnalysis/mdanalysis/blob/master/package/AUTHORS) and [LICENSE](https://github.com/MDAnalysis/mdanalysis/blob/master/package/LICENSE) in the distribution for details.
 
-Some time-critical routines are written in C or [cython](http://cython.org) and require a working C compiler. The minimum required version of Python is 3.9. MDAnalysis has been successfully used on Linux, Mac OS X and Windows.
+Some time-critical routines are written in C or [cython](http://cython.org) and require a working C compiler. MDAnalysis follows [SPEC 0](https://scientific-python.org/specs/spec-0000/) for determining the minimum supported Python version. It runs on Linux, Mac OS X (ARM64 and Interl) and Windows.
 
-The **MDAnalysis 'Atom' Logo** was designed by **Christian Beckstein** and is licensed under a [Creative Commons Attribution-NoDerivs 3.0 Unported License](http://creativecommons.org/licenses/by-nd/3.0/).
+The **MDAnalysis 'Atom' Logo** was designed by **Christian Beckstein**. MDAnalysis™ and the MDAnalysis logo are a trademark of [NumFOCUS](https://numfocus.org/), the [fiscal sponsor of the MDAnalysis Project](https://numfocus.org/project/mdanalysis).
