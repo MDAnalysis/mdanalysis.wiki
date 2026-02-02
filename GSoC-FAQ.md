@@ -222,10 +222,10 @@ Check that the license is compatible with [GNU LGPL v3 (or higher)](https://www.
 **Please discuss any potential licensing considerations with us in advance** — licensing is tricky business and it is very important to get it right, which can require the expert opinion of a lawyer. If your assessment of license compatibility is incorrect, we will have to ignore your proposal because we will determine that it cannot be executed. 
 
 
-## Am I allowed to use AI chatbot (e.g., ChatGPT, Bard, Claude, DeepSeek, etc.) generated content (e.g., text, code, etc.) in my proposal?
-**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and disclose any use of AI chatbot generated content in your proposal.** In short, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared.** Read the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) in full to ensure any use of AI is compliant.
+## Am I allowed to use AI chatbot (e.g., ChatGPT, Gemini, Claude, DeepSeek, etc.) generated content (e.g., text, code, etc.) in my proposal?
+**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and disclose any use of AI generated content in your proposal.** In short, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared.** Read the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) in full to ensure any use of AI is compliant.
 
-We will be using a tool to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
+We may be using tools to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
 
 
 # Mentoring
