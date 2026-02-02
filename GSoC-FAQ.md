@@ -150,7 +150,7 @@ GSoC applicants will have to submit a proposal (your written application that yo
 ## Will I be selected based on my proposal alone?
 No.
 
-If you don't submit a pre-proposal before March 21, 2025 and actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
+If you don't <!--submit a pre-proposal before March 21, 2025 and -->actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
 
 ## What needs to be in a proposal?
 See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
