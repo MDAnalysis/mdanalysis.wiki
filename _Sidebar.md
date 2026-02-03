@@ -2,9 +2,10 @@
 [About](https://www.mdanalysis.org/about/)       
 [GNU GPL v2 code license](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)  
 [Core Developers](https://github.com/orgs/MDAnalysis/teams/coredevs)
+[Community](https://www.mdanalysis.org/pages/community/)
+[Code of Conduct](https://www.mdanalysis.org/conduct/)
 
 ### Essentials ###
-[Code of Conduct](https://www.mdanalysis.org/pages/conduct)   
 [[Downloads]]  
 [[Install]]  
 [[Release Notes|Release Notes]]  
@@ -19,7 +20,7 @@
 [[Station1 Frontiers Fellowship]]
 
 ### Links ###
-[@mdanalysis](https://twitter.com/mdanalysis) on Twitter  
-[Documentation](https://docs.mdanalysis.org/)  
-[[Tutorials]]  
-[Downloads (PyPi)](https://pypi.org/project/MDAnalysis/)  
+[User Guide](https://userguide.mdanalysis.org/)
+[Documentation](https://docs.mdanalysis.org/)   
+[Downloads (PyPi)](https://pypi.org/project/MDAnalysis/) 
+[MDAnalysis @ NumFOCUS](https://numfocus.org/project/mdanalysis) 
