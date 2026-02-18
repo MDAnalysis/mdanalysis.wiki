@@ -114,7 +114,9 @@ We expect you to be an engaged member of the MDAnalysis community. In particular
 
 For details regarding expectations for participating with MDAnalysis through GSoC, see the [[Contributor and Mentor Onboarding Guide]] page. 
 
-# How to write a great Application
+# Application Process
+
+### How to write a good Application
 
 Firstly, think about your choice of project carefully, you're going to be doing it for a couple of months, so it's important that you choose something you're going to enjoy. Once you've made your mind up:
 
