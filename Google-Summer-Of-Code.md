@@ -1,10 +1,12 @@
 <img src="https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-Vertical.svg" title="Google Summer of Code 2026" alt="Google Summer of Code 2024" align="right" width="33%"/>
 
+<!--
 ----
 
 **IMPORTANT:** THIS PAGE IS ONLY A DRAFT. Given that there is an application process for organizations — such as MDAnalysis — to participate in the [GSoC](https://summerofcode.withgoogle.com/) program, there is no guarantee that MDAnalysis will be selected by Google as a participating GSoC organization. Once we know more, we will share updates on our [public communication channels](https://www.mdanalysis.org/pages/community/), in particular in the [Announcement](https://github.com/MDAnalysis/mdanalysis/discussions/categories/announcements) discussion.
 
 ----
+-->
 
 Hello, and welcome to MDAnalysis! 
 
