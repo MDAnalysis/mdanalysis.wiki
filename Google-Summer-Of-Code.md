@@ -132,16 +132,12 @@ Overall, your application should make us believe that you are capable of complet
 - Agree to be bound by our [AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and [WESTPA](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)/molecularnodes. (to be discussed) 
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 - Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
-<!--
 - [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 9, 2026.
 
 - **Selected applicants (based on your pre-proposal)** will be invited to schedule a short 15-minute video interview (Google Chat) with one or more developers/mentors. The interview may be recorded.
 
 - **Selected applicants** from the interview will be invited to submit a full-proposal for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
 
--->
-
-<!--
 #### Submitting a pre-proposal
 We ask you to submit a short *pre-proposal* so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to an interview or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis. 
 
@@ -176,8 +172,6 @@ encourage you to tackle some of the other issues in our issue tracker or create 
 To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
 about setting up a development environment or how to contribute.
-
--->
 
 ### Dividing your project into manageable parts
 
