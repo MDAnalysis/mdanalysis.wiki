@@ -175,7 +175,9 @@ To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
 about setting up a development environment or how to contribute.
 
-### Dividing your project into manageable parts
+### Project expectations
+
+#### Dividing your project into manageable parts
 
 We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
