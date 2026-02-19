@@ -135,7 +135,7 @@ Overall, your application should make us believe that you are capable of complet
 - Agree to be bound by the **AI Policy of the project that you want to work with**, namely
   - [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)
   - [WESTPA AI Policy](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)
-  - MolecularNodes AI Policy (TO BE ADDED)
+  - MolecularNodes AI Policy (UPDATED POLICY WILL BE ADDED SOON, until then the [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) applies)
 
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 
