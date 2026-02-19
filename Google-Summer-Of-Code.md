@@ -131,36 +131,48 @@ Overall, your application should make us believe that you are capable of complet
 ### Application Requirements and Timeline
 
 - Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 5](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-5-dashboard-for-tracking-westpa-simulation-progress), [Project 6](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-6-interface-for-post-analysis-analysis-crawling-of-westpa-simulations)]).
-- Agree to be bound by our [AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and [WESTPA](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)/molecularnodes. (to be discussed) 
+
+- Agree to be bound by the **AI Policy of the project that you want to work with**, namely
+  - [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)
+  - [WESTPA AI Policy](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)
+  - MolecularNodes AI Policy (TO BE ADDED)
+
 - Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+
 - Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
-- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than March 9, 2026.
 
-- **Selected applicants (based on your pre-proposal)** will be invited to schedule a short 15-minute [video interview](#video-interview) (Google Chat) with one or more developers/mentors. The interview may be recorded.
+- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than **March 9, 2026**.
 
-- **Selected applicants** from the interview will be invited to submit a [full-proposal](#full-proposal) for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
+- **Selected applicants (based on your pre-proposal)** will be invited to schedule a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. The interview may be recorded.
+
+- **Selected applicants** from the interview will be invited to **submit a [full-proposal](#full-proposal)** for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
+
 
 #### Interactions and Engagement with MDAnalysis
 
 GSoC contributors with MDAnalysis should demonstrate that they have been seriously engaged with the MDAnalysis project (and/or with a relevant [partner software project](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#collaborations). Submitting a pull request is a great way to know you as a good candidate. As is relevant to the [[GSoC project idea|GSoC 2026 Project Ideas]] you are interested in, you should submit your PR in one of the following repositories:
 * MDAnalysis organization (https://github.com/MDAnalysis/)
+* WESTPA organization (https://github.com/westpa)
 * Molecular Nodes repository (https://github.com/BradyAJohnston/MolecularNodes)
 
 We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy) and
 suggested [GSOC Starter issues](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3A%22GSOC+Starter%22) to work on in our issue tracker
 on GitHub. If you want to dive deeper, we
-encourage you to tackle some of the other issues in our issue tracker or create a new one. We also appreciate contributions which add more tests or update/improve our documentation. Note that some of the [[GSoC 2026 Project Ideas]] include related issues that you might want to explore.
+encourage you to tackle some of the other issues in our issue tracker or create a new one. We also appreciate contributions which add more tests or update/improve our documentation. Note that some of the [[GSoC 2026 Project Ideas]] include related issues that you might want to explore. Ultimately we want to know if you can work collaboratively (authentic communication, receptive to feedback, able to do distributed code development with `git` and GitHub), if you can write code *and understand your own and other's code*, if you are self-motivated, and if you can complete work.
 
 To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
 about setting up a development environment or how to contribute.
 
 #### Submitting a pre-proposal
-We ask you to submit a short *pre-proposal* so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. MDAnalysis developers will review your proposal and then either invite you to an interview or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis. 
 
-**We require GSoC applicants to submit a pre-proposal** that will determine who is then invited for a [video interview](#Video-Interview). If you are invited to an interview and qualify to submit a full application, the pre-proposal will help you gather some of the information you will need to include. 
+**We require GSoC applicants to submit a short pre-proposal** so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. The pre-proposal will help you gather some of the key information you will also need to include in a full GSoC proposal.
 
-Submit your pre-proposal via [this submission form](https://docs.google.com/forms/d/e/1FAIpQLSecYgZDLxSKHkHt0vSVwcfInDPG46xyHxb2XBIKl_KjZUHF4A/viewform?usp=publish-editor) **as soon as possible, but no later than March 9, 2026**. You should prepare the following information for your pre-proposal:
+Applicants may only submit **one** pre-proposal.
+
+MDAnalysis developers will review your pre-proposal and then either **invite you to a [video interview](#Video-Interview)** or tell you that we will **not consider your application**. *Please note that this decision is final.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis.
+
+Submit your pre-proposal via the [MDAnalysis GSOC pre-proposal submission form](https://docs.google.com/forms/d/e/1FAIpQLSecYgZDLxSKHkHt0vSVwcfInDPG46xyHxb2XBIKl_KjZUHF4A/viewform?usp=publish-editor) **as soon as possible, but no later than March 9, 2026**. You should prepare the following information for your pre-proposal:
 * Email address
 * GitHub handle
 * Real name (optional)
@@ -174,35 +186,55 @@ Submit your pre-proposal via [this submission form](https://docs.google.com/form
 
 
 #### Video Interview
+
 Applicants who are invited for a video interview will be contacted no earlier than 72 hours after they submit their pre-proposal. During the interview (15 minutes), you will discuss your pre-proposal with 1-2 developers. The video may be recorded for evaluation by other developers/mentors. During the interview, you will be required to share your (full) screen and respond live to questions. The interview may involve live programing and discussions of code sections of MDAnalysis that are relevant for your project. The interview will be conducted using Google Chats or an equivalent video conferencing software.
 
+Within one week of your interview you will be informed if you are invited to submit the [Full Proposal](#full-proposal).
+
+
 #### Full proposal
-(Text to be added)
-##### Dividing your project into manageable parts
 
-We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+Your **full proposal** is submitted to Google via the GSoC site. In your proposal you select *MDAnalysis* as the organization.
 
-During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
+We will only review proposals that were invited after the interview.
 
-Since this is a hard requirement, we as mentors will have an eye on that, check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
+Your application should include answers to the following questions; in the following we write "MDAnalysis" but if you want to work with one of the partner projects then you should also emphasize experience and work relevant to that project.
 
-### Your application should include answers to the following questions.
-
-#### General
+##### General
 - Why are you interested in working with us?
 - What programming experience do you have?
 - What scientific experience do you have that would be relevant for your proposed project?
 - How does your proposed project relate to your research area or academic/professional goals and interests?
-- Have you used MDAnalysis for your research already?
+- Have you used MDAnalysis (or a partner project) for your research already?
 - Do you have any exams during GSoC or have you planned a vacation during the summer?
 
-#### Project specific
+##### Project specific
 - What problem does your proposed project address? What does it do that cannot be done yet with MDAnalysis, or how will it improve an aspect of the existing software?
 - What are the key ideas in your project?
 - How will you solve the problem outlined above — tell us the details.
 - Show us how your code will be used with some examples. Tell us what a user can expect to get from your code at the end of GSoC.
 
-## How to estimate time needed for development
+##### Interactions with us
+Tell us how you've been working with MDAnalysis or a partner project. Include specifics such as issue numbers/PRs and developers (you can mention GitHub or discord handles) that you had conversations with. Describe how your contribution improved the project. What did you learn from the interactions?
+
+Point out any interactions with us since you submitted your pre-proposal.
+
+
+##### Timeline
+
+We want to see that you are proposing a *feasible* project. Include a realistic timeline of work with the major milestones that you need to accomplish.
+
+
+###### Dividing your project into manageable parts
+
+We require that at the end of GSoC, all of our GSoC Contributors have at least one commit in our `develop` branch or in another relevant repository before the end of the summer . The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+
+During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
+
+Since this is a hard requirement, we as mentors will have an eye on that, check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
+
+
+###### How to estimate time needed for development
 
 To start developing for MDAnalysis have a look at our [guide for developers][dev-guide] and follow the workflow there. Write to us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) under the "Google Summer of Code" category if you have more questions about setting up a development environment.
 

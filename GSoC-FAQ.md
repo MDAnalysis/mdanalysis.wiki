@@ -73,25 +73,28 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/)
 
    The MDAnalysis community values diversity and is committed to providing a productive, harassment-free environment to every member. Our [Code of Conduct](https://www.mdanalysis.org/conduct/) explains the values that we as a community uphold. *Every member (and every GSoC Contributor) agrees to follow the [Code of Conduct](https://www.mdanalysis.org/conduct/)*
+   
+2. Read and understand the [AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md). (If you want to work with a partner project, also read and understand their AI Policy).
 
-2. Become familiar with MDAnalysis: What is it used for? How is it used?
+3. Become familiar with MDAnalysis: What is it used for? How is it used?
 
    Are you familiar with computer simulations of atoms and molecules? If not, learn a little bit about "molecular dynamics simulations". You can also watch our [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o) and [introductory videos](https://www.mdanalysis.org/pages/learning_MDAnalysis/#introductory).
 
    Work through the [MDAnalysis Quick Start Guide](https://www.mdanalysis.org/UserGuide/examples/quickstart.html) and get a feel for how MDAnalysis is used.
 
    We understand that making you use our software is a sizable initial ask but on the other hand, MDAnalysis is relatively complicated software that is used in research by many people. We are happy to [help answer questions](#contact) as you go along. 
-<!--
-3. Submit a pre-proposal ( Find the submission link in our [GSoC 2025 with MDAnalysis blog post][blog-post] ) *before March 21, 2025*: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
 
-   MDAnalysis developers will review your proposal and then either invite you to continue with your application and work on an issue to get involved in the code development or tell you that we will not consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* We strive to inform you of a decision, via the email you provide with your pre-proposal, within a week of your submission.
+4. Interact with the community and contribute.
 
-   _We are happy to work with you on refining your project ideas, based on your experience._ Ask relevant questions on the [discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions). For more information, see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+5. Submit a pre-proposal (Find the submission link in our [GSoC 2026 with MDAnalysis blog post][blog-post]) by the stated deadline: introduce yourself, tell us about your experience and interests and show us that you have a solid understanding of your proposed project. 
 
-4. Have a pull request merged (***only** if you are invited to based on your pre-proposal*)
+   MDAnalysis developers will review your proposal and then either invite you to a short video interview or tell you that we will not further consider your application. *Please note that this decision is final, and applicants should only submit **one** pre-proposal.* 
 
-   GSoC contributors with MDAnalysis will need to demonstrate that they have been seriously engaged with the MDAnalysis project (or a partner software organization/project) by merging a pull request *prior* to submitting their full application. You must have *at least one commit within the MDAnalysis (or a relevant partner project) organization* in order to be eligible. Learn more under [How do I find out how to contribute code?](#how-do-i-find-out-how-to-contribute-code).
--->
+  Ask relevant questions on the [discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions). For more information, see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
+  
+6. Applicants who pass the video interview will be invited to submit their GSOC proposal for full consideration. Read our [Application Requirements](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#requirements-for-an-application) for guidance on what is expected in a good proposal and the Q&A below.
+
+
 ## How do I find out how to contribute code?
 Read [Contributing to MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html). Then find something to work on:
 
@@ -151,7 +154,7 @@ GSoC applicants will have to submit a proposal (your written application that yo
 ## Will I be selected based on my proposal alone?
 No.
 
-If you don't <!--submit a pre-proposal before March 21, 2025 and -->actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
+If you don't submit a pre-proposal, pass the interview stage, and actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
 
 ## What needs to be in a proposal?
 See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
@@ -175,15 +178,15 @@ A proposal needs to be more than a few bullet points. It needs to clearly convey
 We look for evidence that you have certain skills or knowledge. For instance, to demonstrate that you know a programming language well, point to public code on, e.g., GitHub and summarize your contributions to a software project. For demonstrating familiarity with, e.g., modeling software, reference academic publications that you are an author on or other public works (blog posts, ...) — we want to be able to look at your products, not just hear your words. For demonstrating knowledge of, e.g., physics or chemistry, summarize your relevant education and write a few sentences that show us that you understand how your knowledge relates to the problem at hand (e.g., using the proper terminology, referencing the appropriate literature, etc.).
 
 
-## Can I contact you about the proposal before I submit it?
-Yes, definitely, you should contact us!
+## Can I contact you about the full proposal before I submit it?
+Yes, you can contact us for the **full proposal** (after you passed the interview stage).
 
 You are encouraged to [share draft proposals with us](#how-should-i-contact-you-for-feedback-on-my-proposal) so that we can help you refine the proposal. The idea is that it is best for you and us if the proposal is crystal clear about what you are going to do. Vague proposals are of no use to anyone. Lots of detail and technical discussions are good in a proposal!  Show us that you understand the problem and you have an idea how to solve it during GSoC.
 
 Our ideas list is a starting point. We look forward to hear more from you and how you think you can improve MDAnalysis. We are happy to work _with you_ to formulate the key ideas of your proposal.
 
 
-## How should I contact you for feedback on my proposal?
+## How should I contact you for feedback on my full proposal?
 Once the application window opens, *start an application.* Create an application draft in the application site as a PDF. Inside the PDF, *include a link to Google Doc with your draft* and write a sentence such as "Draft of my GSOC proposal at (*insert URL here*). Please comment." Then ask us to give you feedback (via [discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) or [discord](https://discord.com/channels/807348386012987462/)).
 
 We will be able to see the draft. In your Google Doc, enable the comment feature. (Don't include edit permissions, only you should be able to edit the doc.) 
