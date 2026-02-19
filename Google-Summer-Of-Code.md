@@ -152,7 +152,7 @@ Overall, your application should make us believe that you are capable of complet
 
 GSoC contributors with MDAnalysis should demonstrate that they have been seriously engaged with the MDAnalysis project (and/or with a relevant [partner software project](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#collaborations). Submitting a pull request is a great way to know you as a good candidate. As is relevant to the [[GSoC project idea|GSoC 2026 Project Ideas]] you are interested in, you should submit your PR in one of the following repositories:
 * MDAnalysis organization (https://github.com/MDAnalysis/)
-* WESTPA organization (https://github.com/westpa)
+* WESTPA organization (https://github.com/westpa/westpa)
 * Molecular Nodes repository (https://github.com/BradyAJohnston/MolecularNodes)
 
 We have a list of [easy bugs](https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy) and
