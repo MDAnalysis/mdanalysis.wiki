@@ -39,7 +39,7 @@ The currently proposed projects are:
 3. Benchmarking and performance optimization
 4. Lazy trajectory loading and indexing
 5. Dashboard for tracking WESTPA simulation progress
-6. Interface for post-analysis analysis ("crawling") of WESTPA simulations
+6. Interface for post-simulation analysis ("crawling") of WESTPA simulations
 
 **Or work on your own idea!** Get in contact with us to propose an idea and we will work with you to flesh it out into a full project. Contact us via the [GSoC with MDAnalysis Discussion Forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) (or if your project is a specific feature you'd want to add, raise an issue in the [Issue Tracker](/MDAnalysis/mdanalysis/issues)).
 
