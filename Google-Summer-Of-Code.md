@@ -191,9 +191,7 @@ about setting up a development environment or how to contribute.
 - How will you solve the problem outlined above — tell us the details.
 - Show us how your code will be used with some examples. Tell us what a user can expect to get from your code at the end of GSoC.
 
-### Project expectations
-
-#### Dividing your project into manageable parts
+##### Dividing your project into manageable parts
 
 We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
