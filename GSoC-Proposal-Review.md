@@ -19,13 +19,13 @@ A Google spreadsheet with students and proposals is prepared and shared with all
 ## Criteria
 scale: 10: best; 1: worst
 - **significance** (Does the proposal solve an important problem for us, are the objectives clear?)
-- **student** (Does the student have the right background and skills, will they be able to learn skills they don't have but need for the project, are they teachable?)
+- **applicant** (Does the applicant have the right background and skills, will they be able to learn skills they don't have but need for the project, are they teachable?)
 - **approach** (Did the student describe a feasible path towards achieving the objectives?)
-- **interaction with us** (How did they communicate with us, both during working on their PR and during proposal writing?)
+- **interaction with us** (How did they communicate with us, e.g., during working on a PR and during proposal writing? How did they do during the video interview?)
 
 We are using a weighted average for the above scores:
 ```
-score = 0.1 * significance + 0.2 * student + 0.4 * approach + 0.3 * interaction
+score = 0.1 * significance + 0.2 * student + 0.3 * approach + 0.4 * interaction
 ```
 with the emphasis on metrics that might be important for completing the project successfully.
 
