@@ -116,7 +116,7 @@ For details regarding expectations for participating with MDAnalysis through GSo
 
 # Application Process
 
-### How to write a good Application
+### Getting started with your Application
 
 Firstly, think about your choice of project carefully, you're going to be doing it for a couple of months, so it's important that you choose something you're going to enjoy. Once you've made your mind up:
 
@@ -124,11 +124,11 @@ Firstly, think about your choice of project carefully, you're going to be doing 
 2. Don't be afraid to come up with original solutions to the problem
 3. Don't be afraid to give us lots of detail about how you would approach the project
 4. Think about the time you need to complete the work and show us your plan – is it going to be a small (90h), medium (175h) or large (350h) project?
-5. Complete [preliminary requirements for your application](#requirements-for-an-application) early! The earlier you complete these requirements, the earlier you will be able to get feedback from us to improve your application.
+5. Complete [preliminary requirements for your application](#application-requirements-and-timeline) early! The earlier you complete these requirements, the earlier you will be able to get feedback from us to improve your application.
 
 Overall, your application should make us believe that you are capable of completing the project and delivering the functionality to our users. If you aren't sure about anything, get in touch with us, we're happy to advise you.
 
-### Requirements for an Application
+### Application Requirements and Timeline
 
 - Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 5](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-5-dashboard-for-tracking-westpa-simulation-progress), [Project 6](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-6-interface-for-post-analysis-analysis-crawling-of-westpa-simulations)]).
 - Agree to be bound by our [AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and [WESTPA](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)/molecularnodes. (to be discussed) 
@@ -175,16 +175,6 @@ To start developing for MDAnalysis have a look at our guide on
 [contributing to MDAnalysis][dev-guide] and write to us on the [GSoC with MDAnalysis discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions) if you have more questions
 about setting up a development environment or how to contribute.
 
-### Project expectations
-
-#### Dividing your project into manageable parts
-
-We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
-
-During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
-
-Since this is a hard requirement, we as mentors will have an eye on that, check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
-
 ### Your application should include answers to the following questions.
 
 #### General
@@ -200,6 +190,16 @@ Since this is a hard requirement, we as mentors will have an eye on that, check 
 - What are the key ideas in your project?
 - How will you solve the problem outlined above — tell us the details.
 - Show us how your code will be used with some examples. Tell us what a user can expect to get from your code at the end of GSoC.
+
+### Project expectations
+
+#### Dividing your project into manageable parts
+
+We require that all of our GSoC Contributors have at least one commit in our `develop` branch before the end of the summer or in another relevant repository. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+
+During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
+
+Since this is a hard requirement, we as mentors will have an eye on that, check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
 
 ## How to estimate time needed for development
 
