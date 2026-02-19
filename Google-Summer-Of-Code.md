@@ -130,22 +130,16 @@ Overall, your application should make us believe that you are capable of complet
 
 ### Application Requirements and Timeline
 
-- Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 5](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-5-dashboard-for-tracking-westpa-simulation-progress), [Project 6](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-6-interface-for-post-analysis-analysis-crawling-of-westpa-simulations)]).
-
-- Agree to be bound by the **AI Policy of the project that you want to work with**, namely
-  - [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)
-  - [WESTPA AI Policy](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)
-  - MolecularNodes AI Policy (UPDATED POLICY WILL BE ADDED SOON, until then the [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) applies)
-
-- Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
-
-- Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
-
-- [Submit a pre-proposal](#submitting-a-pre-proposal) as soon as possible, but no later than **March 9, 2026**.
-
-- **Selected applicants (based on your pre-proposal)** will be invited to schedule a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. The interview may be recorded.
-
-- **Selected applicants** from the interview will be invited to **submit a [full proposal](#full-proposal)** for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
+1. Agree to be bound by our [Code of Conduct](https://www.mdanalysis.org/conduct/) (and [WESTPA's Code of Conduct](https://github.com/westpa/westpa/wiki/Code-of-Conduct) if you are applying for a WESTPA collaboration project [i.e., [Project 5](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-5-dashboard-for-tracking-westpa-simulation-progress), [Project 6](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas#project-6-interface-for-post-analysis-analysis-crawling-of-westpa-simulations)]).
+2. Agree to be bound by the **AI Policy of the project that you want to work with**, namely
+   - [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)
+   - [WESTPA AI Policy](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)
+   - MolecularNodes AI Policy (UPDATED POLICY WILL BE ADDED SOON, until then the [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) applies)
+3. Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
+4. Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
+5. Submit a **[pre-proposal](#submitting-a-pre-proposal)** as soon as possible, but no later than **March 9, 2026**.
+6. Participate in a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. **Selected applicants (based on your pre-proposal)** will be invited to schedule the interview. The interview may be recorded.
+7. Submit a **[full proposal](#full-proposal)** for the final stage of the selection process. **Selected applicants from the interview stage** will be invited to submit a proposal. Full proposal applications from applicants who were not invited will not be reviewed.
 
 
 #### Interactions and Engagement with MDAnalysis
