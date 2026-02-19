@@ -145,7 +145,7 @@ Overall, your application should make us believe that you are capable of complet
 
 - **Selected applicants (based on your pre-proposal)** will be invited to schedule a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. The interview may be recorded.
 
-- **Selected applicants** from the interview will be invited to **submit a [full-proposal](#full-proposal)** for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
+- **Selected applicants** from the interview will be invited to **submit a [full proposal](#full-proposal)** for the final stage of the selection process. Full proposal applications from applicants who were not invited will not be reviewed.
 
 
 #### Interactions and Engagement with MDAnalysis
