@@ -243,6 +243,14 @@ To start developing for MDAnalysis have a look at our [guide for developers][dev
 
 To get a feeling for the code and get some experience with our code, you can go and tackle some of our [easy bugs][easy bugs]. Look at the code that you want to change, check if it follows our coding guidelines. Do some research on the API's you want to use, plan what classes you will add and how their public API will look. Write down your algorithms in pseudo code. The better your research is and the better you plan ahead, the easier it will be to judge how long a given task will take. For your time estimates you should also consider that you can do less stuff during exams and try to be a bit conservative. If you have never done anything like GSoC before you will tend to underestimate the time to complete a task. We know that giving these estimates is not easy and that also professionals have problems with it. Having a good plan, knowing its weak and strong points will help a lot. 
 
+#### Project selection
+Our ranking process is described in [GSoC Proposal Review][GSoC-Proposal-Review]. We take into account the applicant, their interactions with us, and their proposal. We also have to take into account mentor availability.
+
+We only review applicants who have been invited to submit a proposal and have submitted a proposal through GSOC by the official deadline.
+
+We follow the GSoC process and submit a ranked list of suitable projects to Google. Google will then assign us slots. It can happen that Google assigns us fewer slots than projects.
+
+
 [easy bugs]: https://github.com/MDAnalysis/mdanalysis/issues?q=is%3Aopen+is%3Aissue+label%3ADifficulty-easy
 [dev-guide]: https://www.mdanalysis.org/UserGuide/contributing_code.html
 
