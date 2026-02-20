@@ -139,7 +139,7 @@ Overall, your application should make us believe that you are capable of complet
 4. Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
 5. Submit a **[pre-proposal](#submitting-a-pre-proposal)** as soon as possible, but no later than **March 9, 2026**.
 6. Participate in a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. **Selected applicants (based on your pre-proposal)** will be invited to schedule the interview. The interview may be recorded.
-7. Submit a **[full proposal](#full-proposal)** for the final stage of the selection process. **Selected applicants from the interview stage** will be invited to submit a proposal. Full proposal applications from applicants who were not invited will not be reviewed.
+7. Submit a **[full application](#full-proposal)** for the final stage of the selection process. **Selected applicants from the interview stage** will be invited to submit a application. Full application applications from applicants who were not invited will not be reviewed.
 
 
 #### Interactions and Engagement with MDAnalysis
@@ -160,7 +160,7 @@ about setting up a development environment or how to contribute.
 
 #### Submitting a pre-proposal
 
-**We require GSoC applicants to submit a short pre-proposal** so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. The pre-proposal will help you gather some of the key information you will also need to include in a full GSoC proposal.
+**We require GSoC applicants to submit a short pre-proposal** so that we can evaluate your understanding of the proposed project. In this pre-proposal you tell us what project you’d like to work on, what you consider the major challenges, and how you plan to solve the problem. The pre-proposal will help you gather some of the key information you will also need to include in a full GSoC application.
 
 Applicants may only submit **one** pre-proposal.
 
@@ -188,14 +188,14 @@ Submit your pre-proposal via the [MDAnalysis GSOC pre-proposal submission form](
 
 Applicants who are invited for a video interview will be contacted no earlier than 72 hours after they submit their pre-proposal. During the interview (15 minutes), you will discuss your pre-proposal with 1-2 developers. The video may be recorded for evaluation by other developers/mentors. During the interview, you will be required to share your (full) screen and respond live to questions. The interview may involve live programming and discussions of code sections of MDAnalysis that are relevant for your project. The interview will be conducted using Google Chats or an equivalent video conferencing software.
 
-Within one week of your interview you will be informed if you are invited to submit the [Full Proposal](#full-proposal).
+Within one week of your interview you will be informed if you are invited to submit the [Full Application](#full-proposal).
 
 
-#### Full proposal
+#### Full application
 
-Your **full proposal** is submitted to Google via the GSoC site. In your proposal you select *MDAnalysis* as the organization.
+Your **full application** is submitted to Google via the GSoC site. In your proposal you select *MDAnalysis* as the organization.
 
-We will only review proposals that were invited after the interview.
+We will only review applications that were invited after the interview.
 
 | :exclamation: Do not use generative AI to develop or write your proposal. We need to hear <em>your</em> ideas and voice.  |
 |:-----------------------------------------|
@@ -234,7 +234,7 @@ We require that at the end of GSoC, all of our GSoC Contributors have at least o
 
 During your summer you'll encounter bugs in MDAnalysis or find code that can be refactored to help you implement your ideas. You can also immediately fix them in the develop branch and help us all out. This has several advantages. All your pull requests will only concentrate on specific features and are much better to review. And you'll also get direct feedback from other devs and user during the summer.
 
-Since this is a hard requirement, we as mentors will have an eye on that, check if your proposal incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
+Since this is a hard requirement, we as mentors will have an eye on that, check if your application incorporates it and also warn you ahead of time during the summer if we see that you might not make it. Communicating with us on a regular basis is vital for that, though. 
 
 
 ###### How to estimate time needed for development
@@ -246,7 +246,7 @@ To get a feeling for the code and get some experience with our code, you can go 
 #### Project selection
 Our ranking process is described in [[GSoC Proposal Review|GSoC-Proposal-Review]]. We take into account the applicant, their interactions with us, and their proposal. We also have to take into account mentor availability.
 
-We only review applicants who have been invited to submit a proposal and have submitted a proposal through GSOC by the official deadline.
+We only review applicants who have been invited to submit an application and have submitted an application through GSOC by the official deadline.
 
 We follow the GSoC process and submit a ranked list of suitable projects to Google. Google will then assign us slots. It can happen that Google assigns us fewer slots than projects.
 
