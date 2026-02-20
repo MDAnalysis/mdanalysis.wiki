@@ -12,7 +12,7 @@
 
 Hello, and welcome to MDAnalysis! 
 
-<!-- Please **read [our blog post](https://www.mdanalysis.org/UPDATE_ME)** for important official information. -->
+Please **read [our blog post](https://www.mdanalysis.org/2026/02/19/gsoc2026)** for important official information.
 
 Please see [[our Google Summer of Code wiki page|Google Summer of Code]] for general information, including advice on application writing, and [[our GSoC FAQ|GSoC-FAQ]] for commonly asked questions.
 
