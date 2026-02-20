@@ -166,10 +166,15 @@ Applicants may only submit **one** pre-proposal.
 
 MDAnalysis developers will review your pre-proposal and then either **invite you to a [video interview](#Video-Interview)** or tell you that we will **not consider your application**. *Please note that this decision is final.* A rejection is not a judgment on you or your abilities but an assessment of how well you fit the specific requirements of MDAnalysis as a scientific software package — we much rather you spend your energies on contributing to another exciting GSoC project than being rejected later by MDAnalysis.
 
-Submit your pre-proposal via the [MDAnalysis GSOC pre-proposal submission form](https://docs.google.com/forms/d/e/1FAIpQLSecYgZDLxSKHkHt0vSVwcfInDPG46xyHxb2XBIKl_KjZUHF4A/viewform?usp=publish-editor) **as soon as possible, but no later than March 9, 2026**. You should prepare the following information for your pre-proposal:
+| :exclamation: Do not use generative AI to develop or write your pre-proposal. We need to hear <em>your</em> ideas and voice.  |
+|:-----------------------------------------|
+| You are allowed to use AI tools for grammar and spell checking and for translation into English although we are more than happy to read your proposal in your own English words. |
+
+Submit your pre-proposal via the [MDAnalysis GSOC pre-proposal submission form](https://docs.google.com/forms/d/e/1FAIpQLSecYgZDLxSKHkHt0vSVwcfInDPG46xyHxb2XBIKl_KjZUHF4A/viewform?usp=publish-editor) **by March 9, 2026**. You should prepare the following information for your pre-proposal:
 * Email address
 * GitHub handle
 * Real name (optional)
+* Certify that you did not use AI tools to develop or produce the pre-proposal.
 * Basic information on your background (e.g., education, relevant experience with MDAnalysis/WESTPA/Molecular Nodes and molecular dynamics or computational physics/chemistry/materials, other relevant skills)
 * Project title
 * Project size (90h, 175h, 350h)
@@ -191,6 +196,10 @@ Within one week of your interview you will be informed if you are invited to sub
 Your **full proposal** is submitted to Google via the GSoC site. In your proposal you select *MDAnalysis* as the organization.
 
 We will only review proposals that were invited after the interview.
+
+| :exclamation: Do not use generative AI to develop or write your proposal. We need to hear <em>your</em> ideas and voice.  |
+|:-----------------------------------------|
+| You are allowed to use AI tools for grammar and spell checking and for translation into English although we are more than happy to read your proposal in your own English words. |
 
 Your application should include answers to the following questions; in the following we write "MDAnalysis" but if you want to work with one of the partner projects then you should also emphasize experience and work relevant to that project.
 
