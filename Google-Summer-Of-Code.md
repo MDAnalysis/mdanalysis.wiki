@@ -139,7 +139,7 @@ Overall, your application should make us believe that you are capable of complet
 4. Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
 5. Submit a **[pre-proposal](#submitting-a-pre-proposal)** as soon as possible, but no later than **March 9, 2026**.
 6. Participate in a short **15-minute [video interview](#video-interview)** with one or more developers/mentors. **Selected applicants (based on your pre-proposal)** will be invited to schedule the interview. The interview may be recorded.
-7. Submit a **[full application](#full-proposal)** for the final stage of the selection process. **Selected applicants from the interview stage** will be invited to submit a application. Full application applications from applicants who were not invited will not be reviewed.
+7. Submit a **[full application](#full-application)** for the final stage of the selection process. **Selected applicants from the interview stage** will be invited to submit a application. Full application applications from applicants who were not invited will not be reviewed.
 
 
 #### Interactions and Engagement with MDAnalysis
@@ -188,7 +188,7 @@ Submit your pre-proposal via the [MDAnalysis GSOC pre-proposal submission form](
 
 Applicants who are invited for a video interview will be contacted no earlier than 72 hours after they submit their pre-proposal. During the interview (15 minutes), you will discuss your pre-proposal with 1-2 developers. The video may be recorded for evaluation by other developers/mentors. During the interview, you will be required to share your (full) screen and respond live to questions. The interview may involve live programming and discussions of code sections of MDAnalysis that are relevant for your project. The interview will be conducted using Google Chats or an equivalent video conferencing software.
 
-Within one week of your interview you will be informed if you are invited to submit the [Full Application](#full-proposal).
+Within one week of your interview you will be informed if you are invited to submit the [Full Application](#full-application).
 
 
 #### Full application
