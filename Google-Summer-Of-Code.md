@@ -19,7 +19,7 @@ MDAnalysis is hosting  **[Google Summer of Code 2026](https://summerofcode.withg
 * The GSoC Contributor will be mentored by at least two experienced MDAnalysis developers and receive support from Google. 
 * The GSoC Contributor will contribute code to the [MDAnalysis Project](https://www.mdanalysis.org) or to one of the collaborating projects.
 
-Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/UPDATE_ME)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
+Start by **reading the [MDAnalysis GSoC blog post](https://www.mdanalysis.org/2026/02/19/gsoc2026)** (if you haven't done so already) and then come back here and read the whole page. We also have a **[GSoC@MDAnalysis Frequently Asked Questions](GSoC-FAQ)** page that we are updating as we get more questions.
 
 The application window opens on  **March 16, 2026 - 18:00 UTC** and closes on **March 31, 2026 - 18:00 UTC** (see the [timeline](https://developers.google.com/open-source/gsoc/timeline)).
 
