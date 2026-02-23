@@ -227,10 +227,19 @@ Check that the license is compatible with [GNU LGPL v3 (or higher)](https://www.
 
 
 ## Am I allowed to use AI (e.g., ChatGPT, Gemini, Claude, DeepSeek, etc.) generated content (e.g., text, code, etc.) in my proposal?
-**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) and disclose any use of AI generated content in your proposal.** In short, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared.** Read the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) in full to ensure any use of AI is compliant.
 
-We may be using tools to detect AI generated text and code, so it is important to us that you are upfront about whether and how AI generated content was used to develop your proposal. As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
+No, except for helping with grammar, spelling, and translation.
 
+**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)** and additionally for GSOC, you **must certify that you did not use AI to develop or write the proposal.** 
+
+As the GSoC program involves evaluations of your work, it is important that at the core, your proposal accurately reflects your original ideas and experiences to ensure your proposed work is feasible.
+
+
+-----
+
+In general, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared.** Read the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) in full to ensure any use of AI is compliant.
+
+We may be using tools to detect AI generated text and code.
 
 # Mentoring
 ## What do I have to do as a mentor for MDAnalysis?
