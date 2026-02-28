@@ -19,9 +19,11 @@ We grouped questions and answers in broad categories:
 1. [Contact](#contact)
 2. [Choosing projects](#choosing-projects)
 3. [Preparation](#preparation)
-4. [Proposal](#proposal)
-5. [Mentoring](#mentoring)
-6. [Acceptance](#acceptance)
+4. [Pre-proposal](#pre-proposal)
+5. [Interview](#interview)
+6. [Proposal](#proposal)
+7. [Mentoring](#mentoring)
+8. [Acceptance](#acceptance)
 
 If you have questions that are not answered here [contact](#contact) us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) - under the "Google Summer of Code" category - and ask. We are happy to answer your questions.
 
@@ -146,6 +148,31 @@ Our experience shows that the most successful GSoC Contributors are the ones who
 
 See also [Am I experienced enough?](Google-Summer-Of-Code#am-i-experienced-enough).
 
+# Pre-proposal
+
+## Will you comment on pre-proposals?
+
+* We will respond to specific questions in public forums (discussions or discord ⁠⁠gsoc).
+* We do not provide comments on pre-proposals themselves before submission.
+* We will strive to provide constructive feedback on pre-proposals that advance to interview, to help you with crafting the full proposal.
+
+Please note that we are not able to provide instantaneous comments and responses — please take into account before deadlines.
+
+## How do I submit the pre-proposal?
+
+The blog post for the this round of GSOC has all the relevant information.
+
+Submission is through a Google form so you have to enter text into simple text boxes. You cannot include graphics although you can embed links.
+
+# Interview
+
+## How do I get to the interview?
+You need to submit your pre-proposal and be invited for interview.
+
+## What happens during interview?
+You will be on a video call with one or two developers. They will ask you about your proposal and may ask technical questions, including parts of code that are relevant to your proposal. 
+
+We want to get to know you so we would like to see you via video and we may also ask you to screen-share, e.g., to highlight code.
 
 # Proposal
 GSoC applicants will have to submit a proposal (your written application that you submit through the GSoC website) for their planned work through Google. MDAnalysis mentors will evaluate proposals.
