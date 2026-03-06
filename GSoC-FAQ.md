@@ -269,6 +269,9 @@ In general, MDAnalysis does not accept any substantial uses of AI-generated cont
 We may be using tools to detect AI generated text and code.
 
 # Mentoring
+
+MDAnalysis does not have a set of rules on who can be a mentor as we pick mentors based on the projects that we are offering or anticipate contributors will participate in. Mentors' prior experience with MDAnalysis / molecular modelling / any specific subtool that might be involved in a GSoC project is very important. You're welcome to inquire through our public communication channels.
+
 ## What do I have to do as a mentor for MDAnalysis?
 
 As a mentor you will regularly interact with your GSoC mentee contributor, review their code, discuss problems and solutions, and monitor their progress. Ultimately you will be responsible for evaluating the contributors' overall work at the pass/fall level, as required by GSoC. You will also be involved in reviewing GSoC Contributor applications and choosing which contributors to mentor. 
@@ -282,6 +285,9 @@ As per recent years, MDAnalysis is welcoming both new mentors and experienced on
 
 We recognize that being a new mentor can be a daunting task with many new responsibilities. To alleviate this, we run a "mentor mentoring program" where we pair new mentors with no prior GSoC experience with at least one experienced mentor. In this way, the new mentor always has someone to ask if necessary and can benefit from the experiences from those that have taken part in the program before.
 
+## Will I get paid as a mentor?
+
+No, GSoC provides for a stipend for contributors and a stipend to the organization. However, you may get an opportunity to visit a GSoC summit (if Google runs it). Mentoring for MDAnalysis is a volunteer job.
 
 # Acceptance
 ## Can you tell me if I got accepted?
