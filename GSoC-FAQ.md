@@ -94,7 +94,7 @@ We suggest that you [discuss your idea with us](https://github.com/MDAnalysis/md
 
   Ask relevant questions on the [discussion forum](https://github.com/MDAnalysis/mdanalysis/discussions/categories/gsoc-discussions). For more information, see also [Will I be selected based on my proposal alone?](#will-i-be-selected-based-on-my-proposal-alone)).
   
-6. Applicants who pass the video interview will be invited to submit their GSOC proposal for full consideration. Read our [Application Requirements](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#requirements-for-an-application) for guidance on what is expected in a good proposal and the Q&A below.
+6. Applicants who pass the video interview will be invited to submit their GSOC proposal for full consideration. Read our [Application Requirements](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#application-requirements-and-timeline) for guidance on what is expected in a good proposal and the Q&A below.
 
 
 ## How do I find out how to contribute code?
@@ -184,7 +184,7 @@ No.
 If you don't submit a pre-proposal, pass the interview stage, and actively engage with us prior to submitting a full application, we will just reject your proposal, no matter how good it sounds. We need to know that we can communicate and work together.
 
 ## What needs to be in a proposal?
-See our **[How to write a great application](Google-Summer-Of-Code#how-to-write-a-great-application)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
+See our **[Application Requirements](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#application-requirements-and-timeline)** for our detailed requirements and familiarize yourself with our [evaluation criteria](#what-are-your-evaluation-criteria).
 
 See also Google's [GSoC Guide: Writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal).
 
