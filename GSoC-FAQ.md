@@ -271,7 +271,7 @@ We may be using tools to detect AI generated text and code.
 
 # Selection process
 
-At all stages of the process keep [#what-are-your-evaluation-criteria](our evaluation criteria) in mind.
+At all stages of the process keep [our evaluation criteria](#what-are-your-evaluation-criteria) in mind.
 
 ## What are the stages of the selection process?
 
