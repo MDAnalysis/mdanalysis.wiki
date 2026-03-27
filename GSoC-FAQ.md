@@ -271,13 +271,13 @@ We may be using tools to detect AI generated text and code.
 
 # Selection process
 
-At all stages of the process keep [#what-are-your-evaluation-criteria|our evaluation criteria] in mind.
+At all stages of the process keep [#what-are-your-evaluation-criteria](our evaluation criteria) in mind.
 
 ## What are the stages of the selection process?
 
-1. pre-proposal
-2. interview
-3. GSOC proposal
+1. [pre-proposal](#pre-proposal)
+2. [interview](#interview)
+3. [GSOC application](#proposal)
 
 See our blog post for the current year for essential details and this FAQ for additional answers. Don't hesitate to ask questions in our public communication channels.
 
