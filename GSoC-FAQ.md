@@ -248,7 +248,7 @@ Yes, absolutely. You need to include
 1. original source of the code (url, repository, …)
 2. the license under which the code can be used
 
-Check that the license is compatible with [GNU LGPL v3 (or higher)](https://www.gnu.org/licenses/lgpl-3.0.html) ( you may reference our [License Compatibility Matrix](https://www.mdanalysis.org/2023/09/22/licensing-update/#rationale-for-our-change-in-target-license) ) and state it in the proposal.
+Check that the license is compatible with [GNU LGPL v2.1 (or higher)](https://www.gnu.org/licenses/lgpl-2.1.html) ( you may reference our [License Compatibility Matrix](https://www.mdanalysis.org/2023/09/22/licensing-update/#rationale-for-our-change-in-target-license) ) and state it in the proposal.
 
 **Please discuss any potential licensing considerations with us in advance** — licensing is tricky business and it is very important to get it right, which can require the expert opinion of a lawyer. If your assessment of license compatibility is incorrect, we will have to ignore your proposal because we will determine that it cannot be executed. 
 
