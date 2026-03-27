@@ -22,8 +22,9 @@ We grouped questions and answers in broad categories:
 4. [Pre-proposal](#pre-proposal)
 5. [Interview](#interview)
 6. [Proposal](#proposal)
-7. [Mentoring](#mentoring)
-8. [Acceptance](#acceptance)
+7. [Selection process](#selection-process)
+8. [Mentoring](#mentoring)
+9. [Acceptance](#acceptance)
 
 If you have questions that are not answered here [contact](#contact) us on [GitHub Discussions](https://github.com/MDAnalysis/mdanalysis/discussions) - under the "Google Summer of Code" category - and ask. We are happy to answer your questions.
 
@@ -267,6 +268,25 @@ As the GSoC program involves evaluations of your work, it is important that at t
 In general, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared.** Read the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) in full to ensure any use of AI is compliant.
 
 We may be using tools to detect AI generated text and code.
+
+# Selection process
+
+At all stages of the process keep [#what-are-your-evaluation-criteria|our evaluation criteria] in mind.
+
+## What are the stages of the selection process?
+
+1. pre-proposal
+2. interview
+3. GSOC proposal
+
+See our blog post for the current year for essential details and this FAQ for additional answers. Don't hesitate to ask questions in our public communication channels.
+
+## Project selection
+Our ranking process is described in [[GSoC Proposal Review|GSoC-Proposal-Review]]. We take into account the applicant, their interactions with us, and their proposal. We also have to take into account mentor availability.
+
+We only review applicants who have been invited to submit an application and have submitted an application through GSOC by the official deadline.
+
+We follow the GSoC process and submit a ranked list of suitable projects to Google. Google will then assign us slots. It can happen that Google assigns us fewer slots than projects.
 
 # Mentoring
 
