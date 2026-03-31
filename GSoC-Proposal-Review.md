@@ -16,6 +16,9 @@ A Google spreadsheet with students and proposals is prepared and shared with all
     - presents own numerical evaluation  
 3. Everybody else then discusses and ranks the proposal (see **Criteria** below)
 
+### Conflict of interest management
+If a reviewer has a potential conflict of interest then the reviewer will excuse themselves from discussions and ranking related to the applicant for the which a COI may exist.
+
 ## Criteria
 scale: 10: best; 1: worst
 - **significance** (Does the proposal solve an important problem for us, are the objectives clear?)
