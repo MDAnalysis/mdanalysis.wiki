@@ -1,6 +1,6 @@
 For reviewing [[Google Summer of Code]] proposals, all [mentors](Mentoring-GSoC) are involved. Since 2020, we follow the review process outlined below. All communications regarding proposal review and selection are conducted in private using Discord (in 2020 and 2021 we used the [@gsoc-mentors team discussion](https://github.com/orgs/MDAnalysis/teams/gsoc-mentors) (in private mode)). 
 
-MDAnalysis typically receives on the order of 20 proposals. Not all are valid (e.g., not everyone read our requirements or follows our staged application process). Invalid proposals are removed from consideration by org admins. 
+MDAnalysis typically receives on the order of 50 proposals. Many are not valid (e.g., not everyone read our requirements or follows our staged application process). Invalid proposals are removed from consideration by org admins. 
 
 Valid proposals are reviewed similar to what is done on grants panels (e.g., at the NIH or NSF) during a teleconference. Budget about 15 minutes time per proposal. A week before the teleconference, proposals are assigned to primary and secondary reviewers (see below). 
 
