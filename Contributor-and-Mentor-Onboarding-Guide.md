@@ -40,7 +40,7 @@ Mentor-contributor groups should swap contact information between each other and
 
 ## Important Dates
 
-Here is a summary of important dates throughout the [GSoC program timeline](https://developers.google.com/open-source/gsoc/timeline).
+A summary of important dates throughout the GSoC program is available in the [GSoC program timeline](https://developers.google.com/open-source/gsoc/timeline).
 
 A summary of important dates throughout the Outreachy program is available in the [Outreachy Internship Guide](https://www.outreachy.org/docs/internship/).
 
