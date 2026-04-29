@@ -109,6 +109,10 @@ During the initial mentor-contributor meeting, you should establish a method wit
 
 Outreachy interns should also address the [Outreachy-specific blog prompts](https://www.outreachy.org/docs/internship/#blog) sent throughout the program.
 
+## AI Use Throughout the Program
+
+**You must abide by the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)**, and in the case of working with a project partner, you must also abide by their AI policy. In general, MDAnalysis does not accept any substantial uses of AI-generated content in its contributions. AI tools may be used in limited cases, for example in the cases of integrated development environments (IDEs) and language translation; **such uses must always be declared**. Although the [MDAnalysis AI policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) permits the use of LLMs to help with grammar, spelling, and translation, it is strongly preferred to communicate using your own words; this applies to all communication platforms, including interactions on the MDAnalysis Discord server or GitHub Discussions forum, as well as in comments and code pertaining to PRs and issues.
+
 ## Tips for Success
 
 ### Have Mini-Goals for Each Week
