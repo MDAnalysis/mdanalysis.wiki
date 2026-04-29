@@ -1,4 +1,4 @@
-This guide is meant to establish guidelines and provide important resources for contributors and mentors participating in the [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSoC), [Outreachy](https://www.outreachy.org/), and Station1 programs. Original text included in this onboarding guide is courtesy of the [GSoC Mentor Guide](https://google.github.io/gsocguides/mentor/) and [GSoC Contributor/Student Guide](https://google.github.io/gsocguides/student/) and is modified by MDAnalysis.
+This guide is meant to establish guidelines and provide important resources for contributors and mentors participating in the [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSoC) and [Outreachy](https://www.outreachy.org/) programs. Original text included in this onboarding guide is courtesy of the [GSoC Mentor Guide](https://google.github.io/gsocguides/mentor/) and [GSoC Contributor/Student Guide](https://google.github.io/gsocguides/student/) and is modified by MDAnalysis.
 
 **Table of contents**
 1. [General](#general) — **everyone** participating in a program with MDAnalysis *needs to read this section*
@@ -31,16 +31,16 @@ Although some people prefer text-only communication, mentor-contributor groups s
   3. after the feedback #1 deadline
   4. after the feedback #3 deadline
   5. after the final week
-* … at least three times throughout the Station1 program:
-  1. the first day of work
-  2. halfway through the program
-  3. before the capstone poster presentation
 
 Mentor-contributor groups should swap contact information between each other and the org admins right away. If your contact information changes, be sure to tell people. The org admins can always be reached through the MDAnalysis [Discord server](https://discord.com/channels/807348386012987462/) (jennaswa, highspeedmode, orbeckst), MDAnalysis [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions), or by email ([community@mdanalysis.org](mailto:community@mdanalysis.org), [ialibay@mdanalysis.org](mailto:ialibay@mdanalysis.org), [orbeckst@mdanalysis.org](orbeckst@mdanalysis.org)).
 
 ## Important Dates
 
+### GSoC
+
 A summary of important dates throughout the GSoC program is available in the [GSoC program timeline](https://developers.google.com/open-source/gsoc/timeline).
+
+### Outreachy
 
 A summary of important dates throughout the Outreachy program is available in the [Outreachy Internship Guide](https://www.outreachy.org/docs/internship/).
 
@@ -51,7 +51,6 @@ A summary of important dates throughout the Outreachy program is available in th
 * [GSoC Contributor/Student Guide](https://google.github.io/gsocguides/student/)
 * [Official Outreachy website](https://www.outreachy.org/)
 * [Outreachy Internship Guide](https://www.outreachy.org/docs/internship/)
-* [Official Station1 website](https://www.station1.org/)
 
 # For Contributors/Students
 
@@ -72,7 +71,7 @@ In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https
 
 #### Why haven’t I heard from my mentors?
 
-First, stop and remember that your mentors are volunteers and have non-GSoC, Outreachy or Station1 responsibilities. If you didn’t get an immediate response outside of scheduled meeting times either on Discord or email, be patient. If your mentors missed a meeting, then a gentle message along the lines of “did I mix up our meeting time” to your mentors is a great idea. If you don’t hear back, then contact the org admins.
+First, stop and remember that your mentors are volunteers and have non-GSoC or Outreachy responsibilities. If you didn’t get an immediate response outside of scheduled meeting times either on Discord or email, be patient. If your mentors missed a meeting, then a gentle message along the lines of “did I mix up our meeting time” to your mentors is a great idea. If you don’t hear back, then contact the org admins.
 
 Do not wait until the end of the evaluation period to let the org admins know that your mentors were not communicating with you. If for some reason your mentors haven’t responded to you within 5 days (and didn’t tell you they were going to be unavailable), then contact the org admins.
 
@@ -91,16 +90,12 @@ Please reference the GSoC Contributor/Student Guide for an overview of [how GSoC
 ## How Outreachy Works
 
 Please reference the Outreachy Internship Guide for an overview of [how Outreachy works](https://www.outreachy.org/docs/internship/), including information on expectations, resources available to you, blogging, and payments.
- 
-## How Station1 Works
-
-Please reference the Station1 Frontiers Fellowship website for an overview of [how Station1 works](https://www.station1.org/sff), including information on the different programmatic components.
 
 ## Communication
 
 ### Who to Communicate With
 
-In addition to your mentors and org admins for the GSoC, Outreachy or Station1 programs, you will likely interact with members of the wider MDAnalysis community through public forums and the code review process. This includes all developers that have expressed interest in mentoring for the [GSoC](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#available-mentors), [Outreachy](https://github.com/MDAnalysis/mdanalysis/wiki/Outreachy#available-mentors) or Station1 programs, as well as the MDAnalysis [core developers](https://www.mdanalysis.org/pages/governance/#mdanalysis-core-developers).
+In addition to your mentors and org admins for the GSoC or Outreachy programs, you will likely interact with members of the wider MDAnalysis community through public forums and the code review process. This includes all developers that have expressed interest in mentoring for the [GSoC](https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code#available-mentors) or [Outreachy](https://github.com/MDAnalysis/mdanalysis/wiki/Outreachy#available-mentors) programs, as well as the MDAnalysis [core developers](https://www.mdanalysis.org/pages/governance/#mdanalysis-core-developers).
 
 ### Giving Status Reports
 
@@ -150,7 +145,7 @@ Here are some general rules you can follow to make your code easier to integrate
 * Document exactly what kind of environment you wrote the code in, and whether certain things may be dependent on your operating system or platform.
 * Read through recent commits to the repository location that you would like your code to be in. You will often learn about something relevant to your code, such as a macro that makes your life easier or a special trick for avoiding bugs.
 * Commit often. You can always maintain a local branch of the code to which you keep committing regularly. This keeps you from losing work and gives you something concrete to show your mentors and get feedback on. Any code that you commit will be automatically tested on all platforms that MDAnalysis supports and so you’ll immediately get valuable feedback on the quality of your new code.
-* Take the feedback on your code positively. Appreciate the comments and suggestions you receive, and use them for your next commit. You can also ask other GSoC, Outreachy or Station1 contributors to review your code for you and give you feedback. Use other students in your community and the GSoC, Outreachy and Station1 programs as a resource.
+* Take the feedback on your code positively. Appreciate the comments and suggestions you receive, and use them for your next commit. You can also ask other GSoC or Outreachy contributors to review your code for you and give you feedback. Use other students in your community and the GSoC and Outreachy programs as a resource.
 
 ## Getting Started
 
@@ -166,7 +161,7 @@ Once you get your development environment setup, start practicing! Look through 
 
 ### Start Interacting
 
-Connect with your mentors and other GSoC, Outreachy or Station1 contributors. Set up a blog, get involved on the [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions) and the [Discord server](https://discord.com/channels/807348386012987462/) and in general, start interacting with the development community. Don’t be afraid to ask your questions, and don’t be afraid to answer!
+Connect with your mentors and other GSoC or Outreachy contributors. Set up a blog, get involved on the [GitHub Discussions forum](https://github.com/MDAnalysis/mdanalysis/discussions) and the [Discord server](https://discord.com/channels/807348386012987462/) and in general, start interacting with the development community. Don’t be afraid to ask your questions, and don’t be afraid to answer!
 
 We also look forward to introducing you to the wider community through the [MDAnalysis Blog](https://www.mdanalysis.org/blog/). After your initial meeting with your mentors, please contribute to the introductory blog post by making PRs to a skeleton blog post to fill in a short summary of your proposed project and a biography sketch. For inspiration, please have a look at our announcements for students from previous years: [2025](https://www.mdanalysis.org/2025/05/23/gsoc-students/#google-summer-of-code-students-2025), [2024](https://www.mdanalysis.org/2024/05/27/gsoc-outreachy-students/#google-summer-of-code-and-outreachy-students-2024), [2023](https://www.mdanalysis.org/2023/05/16/gsoc-students/#google-summer-of-code-students-2023), [2022](https://www.mdanalysis.org/2022/05/31/gsoc-students/#google-summer-of-code-students-2022), [2021](https://www.mdanalysis.org/2021/05/19/gsoc-students/#google-summer-of-code-students-2021), [2020](https://www.mdanalysis.org/2020/05/20/gsoc-students/#google-summer-of-code-students-2020), [2019](https://www.mdanalysis.org/2019/05/24/gsoc-students/#google-summer-of-code-student-2019), [2018](https://www.mdanalysis.org/2018/04/26/gsoc-students/#google-summer-of-code-students-2018), [2017](https://www.mdanalysis.org/2017/06/04/gsoc-students/#google-summer-of-code-student-2017).
 
@@ -182,7 +177,7 @@ The Community Bonding Period and/or first month of your program is when you work
 
 In addition to the guidelines laid out in the MDAnalysis [Code of Conduct](https://www.mdanalysis.org/conduct/), mentors should embrace the following principles, guidelines and actions to ensure the program is a welcoming and positive experience for all participants.
 
-1. **Be available.** GSoC and Station1 contributors are not experienced project members and will need more time and support to contribute code than the core team. Mentors should expect to spend 2-4 hours per week for each contributor. Some weeks may be more, some weeks may be less. More time spent during the community bonding period and the first few weeks of the program can lead to more successful and engaged contributors.
+1. **Be available.** GSoC and Outreachy contributors are not experienced project members and will need more time and support to contribute code than the core team. Mentors should expect to spend 2-4 hours per week for each contributor. Some weeks may be more, some weeks may be less. More time spent during the community bonding period and the first few weeks of the program can lead to more successful and engaged contributors.
 2. **Be responsive and communicative.** While it is important to give your contributor the independence to work through challenging tasks on their own, it is important to ensure your contributor is not left stuck. Be patient, communicate often and be sure to talk with contributors about roadblocks. Be sure to promptly (i.e., within 2 business days) respond to requests for information and or requests for comment on committed code. If you, the mentor, need to miss a deadline, make sure you communicate this to your contributor well in advance.
 3. **Be upfront about availability.** Be sure to keep the org admins, co-mentors, and your contributor(s) informed about when you may be unavailable for more than a few days or near milestones in the timeline. Coordinate beforehand to ensure contributors have sufficient work, co-mentors are available as a secondary mentor and co-mentors or org admins are able to complete evaluations while you are offline.
 4. **Provide a safe environment.** Create an environment in which your contributor feels comfortable enough to ask questions that may sound “stupid”. This will help the contributor to avoid getting stuck and foster positive mentor-contributor and contributor-community relationships. It’s likely the contributor will ask questions which are answered somewhere in the MDAnalysis documentation. However, do take a few moments extra to politely point to the information, or you’ll risk the contributor feeling reluctant to ask the next time they have a question. 
@@ -212,7 +207,7 @@ Even after requesting better documentation/commenting of code or providing clear
 
 When working with people for the first time, a best practice is to assume that they do not mean any harm. If your contributor makes a comment that offends another member of the community, it’s appropriate and constructive to speak up and address the issue. Assuming that the comment was the result of misunderstanding, language barriers or cultural differences, rather than a result of malice, allows you to ask questions and help your contributor adjust to the community’s communication style.  You can offer an explanation on how they could behave or phrase their comments differently in the future. 
 
-If your contributor has clearly made an intentional breach of ethics and violated the Code of Conduct (e.g., in the case of plagiarism or harassment), it is important to clearly explain to your contributor why the behavior is unethical and will not be tolerated. You should report the incident to the org admins and may follow the MDAnalysis [reporting guidelines](https://www.mdanalysis.org/conduct/#how-to-report) to report a Code of Conduct violation. In this case, the contributor should fail the GSoC program and be reported to the Google Summer of Code organizers (for GSoC contributors), Outreachy organizers (for Outreachy interns) or Station1 organizers (for Station1 contributors).
+If your contributor has clearly made an intentional breach of ethics and violated the Code of Conduct (e.g., in the case of plagiarism or harassment), it is important to clearly explain to your contributor why the behavior is unethical and will not be tolerated. You should report the incident to the org admins and may follow the MDAnalysis [reporting guidelines](https://www.mdanalysis.org/conduct/#how-to-report) to report a Code of Conduct violation. In this case, the contributor should fail the GSoC program and be reported to the Google Summer of Code organizers (for GSoC contributors) or Outreachy organizers (for Outreachy interns).
 
 #### I had to fail my contributor for reason X, Y or Z. Help!
 
@@ -242,7 +237,7 @@ Status reports are an important communication tool and important in making sure 
 
 ### Code Review and Giving Criticism
 
-GSoC or Station1 contributors may experience public critiques of their code for the first time through participation in the program. Here are some ways that you can help contributors prepare for code review:
+GSoC or Outreachy contributors may experience public critiques of their code for the first time through participation in the program. Here are some ways that you can help contributors prepare for code review:
 
 * Provide example mailing list threads or a list of the types of questions that are asked about code.
 * Direct contributors to review coding standards that apply to your project.
