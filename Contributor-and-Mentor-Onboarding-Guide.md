@@ -51,7 +51,7 @@ A summary of important dates throughout the Outreachy program is available in th
 * [GSoC Contributor/Student Guide](https://google.github.io/gsocguides/student/)
 * [Official Outreachy website](https://www.outreachy.org/)
 * [Outreachy Internship Guide](https://www.outreachy.org/docs/internship/)
-* [Official Station1 Frontiers Fellowship website](https://www.station1.org/sff)
+* [Official Station1 website](https://www.station1.org/)
 
 # For Contributors/Students
 
