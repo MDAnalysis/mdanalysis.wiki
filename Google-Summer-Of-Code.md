@@ -134,7 +134,7 @@ Overall, your application should make us believe that you are capable of complet
 2. Agree to be bound by the **AI Policy of the project that you want to work with**, namely
    - [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md)
    - [WESTPA AI Policy](https://github.com/westpa/westpa/blob/westpa2/AI_POLICY.md)
-   - MolecularNodes AI Policy (UPDATED POLICY WILL BE ADDED SOON, until then the [MDAnalysis AI Policy](https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md) applies)
+   - [Molecular Nodes AI Policy](https://github.com/BradyAJohnston/MolecularNodes/blob/main/AI_POLICY.md)
 3. Watch the [MDAnalysis trailer](https://www.youtube.com/watch?v=uMAfvwFkD3o); [install](https://userguide.mdanalysis.org/stable/installation.html) the MDAnalysis package; and work through the [Quick Start Guide](https://userguide.mdanalysis.org/stable/examples/quickstart.html) to understand how MDAnalysis is being used.
 4. Engage with the MDAnalysis community through [code/documentation contributions](#Interactions-and-Engagement-with-MDAnalysis) and discussions
 5. Submit a **[pre-proposal](#submitting-a-pre-proposal)** as soon as possible, but no later than **March 9, 2026**.
